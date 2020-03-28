@@ -1,4 +1,4 @@
-Saving any texture to the camera roll is fairly simple and can be accomplished with **ISN_PhotoAlbum** class. The example below adds the specified image to the user’s Camera Rol. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
+Saving any texture to the camera roll is fairly simple and can be accomplished with `ISN_PhotoAlbum` class. The example below adds the specified image to the user’s Camera Rol. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
 
 ```csharp
 using SA.iOS.UIKit;
