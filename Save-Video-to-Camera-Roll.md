@@ -5,13 +5,16 @@ Before calling this function, call the `UIVideoAtPathIsCompatibleWithSavedPhotos
 using SA.iOS.UIKit;
 ...
 string videoPath = GetMyVideoPath();
-if(UIVideoAtPathIsCompatibleWithSavedPhotosAlbum(videoPath)) {
-    ISN_PhotoAlbum.UISaveVideoAtPathToSavedPhotosAlbum(videoPath, (result) => {
-	if(result.IsSucceeded) 
-	    Debug.Log("Video saved.");
-	else 
-	    Debug.Log("Error: " + result.Error.Message);
-});
+if (ISN_PhotoAlbum.UIVideoAtPathIsCompatibleWithSavedPhotosAlbum(videoPath))
+{
+    ISN_PhotoAlbum.UISaveVideoAtPathToSavedPhotosAlbum(videoPath, result =>
+    {
+        if (result.IsSucceeded)
+            Debug.Log("Video saved.");
+        else
+            Debug.Log("Error: " + result.Error.Message);
+    });
+}
 ```
 
 Based on iOS [UIKit::UISaveVideoAtPathToSavedPhotosAlbum](https://developer.apple.com/documentation/uikit/1619162-uisavevideoatpathtosavedphotosal?language=objc)
