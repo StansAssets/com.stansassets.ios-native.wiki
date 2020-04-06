@@ -112,7 +112,7 @@ Once your application is launched, you can control badges number using the [ISN_
 
 If you want a local notification to play a sound when it is delivered, assign a value to the `[sound](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent)` property of your [ISN_UNNotificationContent](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) object. You specify sounds using a [ISN_UNNotificationSound](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationsound) object, which lets you play either a custom sound or the default notification sound. Custom sounds must be added to the XCode project before they can be played. Use the IOS Native settings as shown on the screenshot below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-de65d408-5b9ea4f931319.jpg)
+![SchedulingNotifications](https://user-images.githubusercontent.com/63166821/78609213-ed38a380-786a-11ea-91dd-1e37bcf76181.jpg)
 
 To play the default sound, create the sound file and assign it to your notification content. For example:
 ```csharp
