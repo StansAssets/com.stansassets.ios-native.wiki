@@ -1,0 +1,3 @@
+In iOS and macOS, PhotoKit provides classes that support building photo-editing extensions for the Photos app. In iOS and tvOS, PhotoKit also provides direct access to the photo and video assets managed by the Photos app.
+
+Before you can user Photo Kit with IOS Native Pro, make sure that Photos API is enabled. Activate the Photo Kit framework, under the [IOS Native Editor window](https://unionassets.com/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fhow-to-use-603%23manage-features). See the image below:
