@@ -34,11 +34,11 @@ The “apps” key in the apple-app-site-association file must be present and it
 
 The value of the “appID” key is the team ID and the bundle ID joined with a period. The team ID appears on Organization Profile > Account Summary on Apple’s Developer Portal. When you enter the Member Center on [http://developer.apple.com](/redirect?url=http%3A%2F%2Fdeveloper.apple.com%2F), click your name on the top right and select “View Account”:
 
-[![ViewAccount](https://www.appsflyer.com/wp-content/uploads/2015/10/ViewAccount.png)](/redirect?url=https%3A%2F%2Fwww.appsflyer.com%2Fwp-content%2Fuploads%2F2015%2F10%2FViewAccount.png)
+![UniversalLinks](https://user-images.githubusercontent.com/63166821/78606018-44d41080-7865-11ea-8d87-d505c52c0c74.png)
 
 The Team ID appears on the Developer Account Summary section:
 
-[![teamid](https://www.appsflyer.com/wp-content/uploads/2015/10/teamid.png)](/redirect?url=https%3A%2F%2Fwww.appsflyer.com%2Fwp-content%2Fuploads%2F2015%2F10%2Fteamid.png)
+![UniversalLinks2](https://user-images.githubusercontent.com/63166821/78606028-47366a80-7865-11ea-8b73-b4f5ac02b1e0.png)
 
 3\. Upload the apple-app-site-association file in the root of your HTTPS web server. The file should be accessible without redirects at http://<domain>/apple-app-site-association
 
@@ -47,7 +47,7 @@ The Team ID appears on the Developer Account Summary section:
 Creating provisioning profile  
 1\. Assuming your app has been already registered on Apple’s Developer Center, you will need to enable “Associated Domains” on your app’s Identifier. Go to Identifier->App IDs, select your app and enable “Associate Domains”:
 
-[![AppID](https://www.appsflyer.com/wp-content/uploads/2015/10/AppID.png)](/redirect?url=https%3A%2F%2Fwww.appsflyer.com%2Fwp-content%2Fuploads%2F2015%2F10%2FAppID.png)
+![UniversalLinks3](https://user-images.githubusercontent.com/63166821/78606026-469dd400-7865-11ea-86b6-af240cee3394.png)
 
 2\. Next, you need to generate your provisioning files for your app, download them and double click to install them on Xcode.
 
@@ -57,7 +57,7 @@ Creating provisioning profile
 
 You have to prefix each domain with “applinks:” (for example: **applinks:domain.com**) and also add any sub domain that you want to use with Universal Links. See the screenshot below
 
-[![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-1f6f6a1f-5c618a3d7aa6f.jpg)](/redirect?url=https%3A%2F%2Fwww.appsflyer.com%2Fwp-content%2Fuploads%2F2015%2F10%2Fxcode.png)
+![UniversalLinks4](https://user-images.githubusercontent.com/63166821/78606023-46053d80-7865-11ea-8d7a-df3d2dc3280c.png)
 
 ### Handling when app is opened by Universal Link.
 
@@ -65,7 +65,7 @@ To be able to subscribe for a native IOS App events you need to enable App Deleg
 
 Open Settings: _Stan's Assets -> iOS -> Services -> App delegate -> On_
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-0cd4f483-5c5971e321cde.png)
+![UniversalLinks5](https://user-images.githubusercontent.com/63166821/78606019-456ca700-7865-11ea-8264-2c339b6de566.png)
 
 Since IOS APP controllers (App Delegate) are started before Unity player, you need to check if an app was launched by a Universal Link. See the code snippet below:
 ```csharp
