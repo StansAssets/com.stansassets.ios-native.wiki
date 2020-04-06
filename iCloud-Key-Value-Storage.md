@@ -1,12 +1,12 @@
 The iCloud Key-Value Storage is the Apple analog to well-known unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) system. With the only one small difference, values that you place in key-value storage are available to every instance of your app on all of a user’s various devices. If one instance of your app changes a value, the other instances see that change and can use it to update their configuration.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-b47d25e1-5ae734927cd85.png)
+![icloud](https://user-images.githubusercontent.com/63166821/78584904-a08ca280-7841-11ea-8882-94b7f93a4d28.png)
 
 ## Enable Key-Value Storage
 
 Before you can use key-value storage you need to enable iCloud API under Foundation framework settings, as shown in a picture below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-b3929ef8-5ae735838e8cd.jpg)
+![icloud2](https://user-images.githubusercontent.com/63166821/78584906-a1253900-7841-11ea-8a41-7ac02044209d.png)
 
 And that is all the setup you need.
 
