@@ -21,7 +21,7 @@ Here’s a reasonable process to follow when designing a game that supports Game
 
     5.  Test to ensure you can build and sign your game using this profile.
 
-    6.  [Enable the Game Kit](https://unionassets.com/ios-native-pro/getting-started-657#enable%C2%A0game-kit) to your project.
+    6.  [Enable the Game Kit](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started) to your project.
 
     7.  Implement authentication.
 
