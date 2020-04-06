@@ -4,6 +4,8 @@ The app delegate works alongside the app object to ensure your app interacts pro
 
 To enable App Delegate you need to do the same set of actions as for any other API of IOS Native. Just go to the [IOS Native Setting Editor](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features) and enable the App Delegate feature.
 
+<img width="500" alt="AppDelegate" src="https://user-images.githubusercontent.com/63166821/78603251-77c7d580-7860-11ea-8f00-d3cd38238b40.png">
+
 
 
 **Note**: Disabling App Delegate, will also disable [User Notifications](https://unionassets.com/ios-native-pro/manual#user-notifications).
