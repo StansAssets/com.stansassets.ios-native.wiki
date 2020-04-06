@@ -18,7 +18,8 @@ Remote notifications are appropriate when some or all of the app’s data is man
 
 When you are ready to add remove or local notifications to your application, activate the User Notifications framework, under the [IOS Native Editor window](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features). See the image below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-89099d62-5aea3c3d88736.png)
+<img width="500" alt="UserNotifications" src="https://user-images.githubusercontent.com/63166821/78607752-579c1480-7868-11ea-8a48-2e6bf6aaec0c.png">
+
 
 **Note:** Enabling User Notification, will also enable [App Delegate](https://unionassets.com/ios-native-pro/manual#app-delegate).
 
