@@ -28,7 +28,8 @@ You may also add an icon to the **ISN_UIAlertAction** using the **SetImage** met
 ```
 Please note that the **Texture2D** you provide as an icon has to be [readable](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html). The code result will look similar to a screenshot below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-4c7ef946-5c1e608430a5d.png)
+![Popups Preloaders](https://user-images.githubusercontent.com/63166821/78595673-206f3880-7853-11ea-8734-69a4e56b4876.png)
+
 
 Next snippet show's hot to make a simple dialog:
 ```csharp
@@ -55,7 +56,7 @@ Feel free to also use different actions styles from [ISN_UIAlertActionStyle](htt
 
 If you are looking for popup similar to a picture below, take a look at [Store Review Controller](https://unionassets.com/ios-native-pro/store-review-controller-631).
 
-![StoreReviewController](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-e9142443-5aea3703afd53.png)
+<img width="250" alt="Popups Preloaders2" src="https://user-images.githubusercontent.com/63166821/78595687-2402bf80-7853-11ea-97ab-09e358d0b2c4.png">
 
 ## Preloader
 
@@ -66,4 +67,10 @@ To lock the screen simply use:
     using SA.iOS.UIKit;
     ...
     ISN_Preloader.LockScreen();
+```
+And when you need to unlock the screen and hide the preloader:
+```csharp
+    using SA.iOS.UIKit;
+    ...
+    ISN_Preloader.UnlockScreen();
 ```
