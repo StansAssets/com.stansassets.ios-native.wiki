@@ -12,7 +12,7 @@ See the example below:
 ```
 The result will be a popup similar to the one on a picture below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-050222b8-5aea36a846fa0.png)
+<img width="250" alt="StoreReviewController" src="https://user-images.githubusercontent.com/63166821/78592364-ad16f800-784d-11ea-8380-332cf5fdef6a.png">
 
 You can't get the result of the review request, or find out how many stars user has given your app. The reason is, Apple wants users to only do a fair review, and this is prohibited for app developers to give any kind of reward to users for a positive feedback.
 
