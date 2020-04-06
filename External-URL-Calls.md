@@ -6,7 +6,8 @@ In order to register URL schemes for your app. Follow the steps bellow
 2.  Open App Delegate Service
 3.  Add as many schemes as you want fro your app as shown on a screenshot below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-6aeff8c7-5af0bdeb15d8d.png)
+<img width="433" alt="ExternalURLCalls" src="https://user-images.githubusercontent.com/63166821/78604347-5b2c9d00-7862-11ea-9660-6766b132e8b4.png">
+
 
 ### When the application isn't running.
 
