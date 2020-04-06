@@ -79,7 +79,8 @@ For each URL scheme, you want your app to use with the [ISN_UIApplication.OpenUR
 2.  Choose UIKit module.
 3.  Add as much scheme's as you need using a plus button.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-82c7acea-5ae83b60244f5.png)
+<img width="400" alt="UsingURLSchemes" src="https://user-images.githubusercontent.com/63166821/78594715-7511b400-7851-11ea-81d2-e860a0bc3701.png">
+
 
 ## Implementing Custom URL Schemes
 
