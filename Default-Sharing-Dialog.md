@@ -54,7 +54,7 @@ Also, the most simple and most commonly used way of sharing and image will only 
 ```
 The operation result will be similar to the picture below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-2c0411ce-5876424c26040.png)
+![DefaultSharingDialog](https://user-images.githubusercontent.com/63166821/78599148-4992c780-7859-11ea-9684-13402abfec49.png)
 
 ### ISN_UIActivityType
 ```csharp
