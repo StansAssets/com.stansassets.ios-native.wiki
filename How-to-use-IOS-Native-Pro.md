@@ -8,7 +8,7 @@ In order to manage other features, you need to open an editor settings window
 
 **_Stan's Assets -> IOS Native -> Services_**
 
-**_![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-d4794fb5-5bc4f13dacf44.jpg)_**
+**![howtouse](https://user-images.githubusercontent.com/63166821/78583760-f06a6a00-783f-11ea-84cb-694df1825dbc.png)**
 
 You'll see all available modules list with a brief description of what it does. See the screenshot below:
 
@@ -24,7 +24,7 @@ By clicking on any framework you will be switched to that framework managing pag
 
 4) Platforms. Shows supported platforms for this block. **Unity Editor** platform means, that you can use API right in an editor. The fake data and callback will be generated, so you can test your implementation without deploying to a real device.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-27ede4f0-5aea3a04de402.png)
+<img width="432" alt="howtouse2" src="https://user-images.githubusercontent.com/63166821/78583768-f2342d80-783f-11ea-9565-d0db490222d3.png">
 
 Once you decided that you want to use one of the features from the list you see in the window, you are welcome to read the guides and enabled the feature you need. If you will try to use feature code without enabling it in the Editor Setting menu, it will simply do nothing at runtime.
 
@@ -32,4 +32,4 @@ Once you decided that you want to use one of the features from the list you see 
 
 The settings tab has no requirements to be used. But you are welcome to browse through it, just to see if there is something inside that could make better your experience of using the IOS Native Pro.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-2361995d-5aea3b5eef3ed.png)
+<img width="436" alt="howtouse3" src="https://user-images.githubusercontent.com/63166821/78583762-f19b9700-783f-11ea-9be2-7d58662ca363.png">
