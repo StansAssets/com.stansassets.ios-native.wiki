@@ -23,3 +23,5 @@ You can always check current authorization status as shown on a snippet below:
     Debug.Log("Photo Library Authorization Status: " + status);
 ```
 The **NSPhotoLibraryUsageDescription** canbe provided with the IOS Native Settings editor. See the picture below:
+
+<img width="400" alt="PhotosPermissions" src="https://user-images.githubusercontent.com/63166821/78602581-5e725980-785f-11ea-8b38-7e5f92752009.png">
