@@ -6,7 +6,7 @@ Before you begin, you need to enable StoreKit framework and add the same in-app 
 
 _Stan's Assets -> IOS Native -> Settings_
 
-_![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-37116374-5aea2b7bb7f21.png)_
+_<img width="400" alt="storekit" src="https://user-images.githubusercontent.com/63166821/78591682-82786f80-784c-11ea-9281-9ff4034e8efa.png">_
 
 **Note:** As you may notice you can fill in some initial product info. But as soon as products data delivered from Apple Server after you complete initialization process. That data will be overridden.
 
