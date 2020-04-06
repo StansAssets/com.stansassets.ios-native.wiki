@@ -16,6 +16,6 @@ _Stan's Assets -> IOS Native -> Editor Settings_
 
 Scroll down to the ReplayKit framework, and make sure it's enabled as shown with the image below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-ab564b6d-5ae7a0b5c2776.png)
+<img width="400" alt="GettingStarted" src="https://user-images.githubusercontent.com/63166821/78599474-e05f8400-7859-11ea-8f32-8909ed23867b.png">
 
 That's it, you are good to go now, and may proceed to a next article.
