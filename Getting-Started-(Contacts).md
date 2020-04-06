@@ -6,7 +6,8 @@ First of all, you need to enable Contacts API inside the plugin settings and spe
 
 See the image below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-3f8f0c36-5af0b321ed306.png)
+<img width="500" alt="Contacts1" src="https://user-images.githubusercontent.com/63166821/78600441-a0999c00-785b-11ea-8e7e-73bab1fed71d.png">
+
 
 Before using any Contacts API, you must requests access to the user's contacts. Users are able to grant or deny access to contact data on a per-application basis. The user will only be prompted the first time access is requested, any subsequent [ISN_CNContactStore](https://unionassets.com/ios-native-pro/api-reference-637#isn_cncontactstore) calls will use the existing permissions. If this method is not used, [ISN_CNContactStore](https://unionassets.com/ios-native-pro/api-reference-637#isn_cncontactstore) may block your application while the user is asked for access permission.
 ```csharp
