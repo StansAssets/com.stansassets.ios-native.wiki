@@ -22,4 +22,4 @@ You can always check current authorization status as shown on a snippet below:
 ```
 The **NSCameraUsageDescription** canbe provided with the IOS Native Settings editor. See the picture below:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-365b2ced-5bda13fc32bed.png)
+<img width="400" alt="CameraPermission" src="https://user-images.githubusercontent.com/63166821/78588494-6cb47b80-7847-11ea-93b3-6d2c4ad60e4e.png">
