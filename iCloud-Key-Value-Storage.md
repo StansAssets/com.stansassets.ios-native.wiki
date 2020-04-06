@@ -18,6 +18,7 @@ Any device running your app, and attached to a user’s iCloud account, can uplo
 
 The following code snippet shows how to prepare your app to use the iCloud key-value store. Place code like this within your app initialization flow:
 
+```csharp
     SA.iOS.Foundation
     ...
 
@@ -27,6 +28,7 @@ The following code snippet shows how to prepare your app to use the iCloud key-v
     });
 
     ISN_NSUbiquitousKeyValueStore.Synchronize();
+```
 
 In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsstoredidchangeexternallynotification) notification, examine the user info dictionary and determine if you want to write the changes to your app’s local user defaults database. It’s important to decide deliberately whether or not to change your app’s settings based on iCloud-originated changes, as explained next.
 
@@ -34,11 +36,12 @@ In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](http
 
 Early in your app launch process check for iCloud availability by getting the value of the UbiquityIdentityToken.
 
+```csharp
     using SA.IOSNative.Foundation;
     ...
     string token =  ISN_NSFileManager.UbiquityIdentityToken;
     Debug.Log(token);
-
+```
 Access this property from your app’s main thread. The value of the property is a unique token representing the currently active iCloud account. You can compare tokens to detect if the current account is different from the previously used one
 
 ## Resolving Key-Value Conflicts
@@ -63,6 +66,7 @@ Similar to Unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FSc
 
 And you can get [ISN_NSKeyValueObject](https://unionassets.com/ios-native-pro/api-reference-613#isn_nskeyvalueobject) with the [KeyValueStoreObjectForKey](http://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method. See some read / write examples below:
 
+```csharp
     SA.IOSNative.Foundation
     ...
 
@@ -81,9 +85,10 @@ And you can get [ISN_NSKeyValueObject](https://unionassets.com/ios-native-pro/ap
     ISN_NSUbiquitousKeyValueStore.SetBytes("bytes_key", data);
     ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("bytes_key");
     Debug.Log("key: " + kvObject.Key + " value: " + kvObject.BytesArrayValue);
-
+```
 It's also interesting how you can use [SetObject](http://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
 
+```csharp
     [Serializable]
     class PlayerInfo
     {
@@ -91,9 +96,10 @@ It's also interesting how you can use [SetObject](http://unionassets.com/ios-nat
        public int PlayerLevel;
        public List<string> PlaterFreinds;
     }
-
+```
 We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore), see the example
 
+```csharp
     SA.iOS.Foundation
     ...
 
@@ -102,15 +108,16 @@ We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](http
     ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("player");
     player = kvObject.GetObject<PlayerInfo >("player");
     Debug.Log("Player name: " + player.Name);
-
+```
 Consider this as the replacement to [setArray](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%2F1417721-setarray%3Flanguage%3Dobjc) & [setDictionary](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%2F1417155-setdictionary%3Flanguage%3Dobjc) method of Apple [NSUbiquitousKeyValueStore](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%3Flanguage%3Dobjc) class.
 
 You may also remove all the values from the iCloud Storage with the **Reset()** method. Use with caution.
 
+```csharp
     SA.iOS.Foundation
     ...
     ISN_NSUbiquitousKeyValueStore.Reset();
-
+```
 ## Data Size Limits for Key-Value Storage
 
 The total space available in your app’s iCloud key-value storage is 1 MB per user. The maximum number of keys you can specify is 1024, and the size limit for each value associated with a key is 1 MB. For example, if you store a single large value of exactly 1 MB for a single key, that fully consumes your quota for a given user of your app. If you store 1 KB of data for each key, you can use 1000 key-value pairs.
