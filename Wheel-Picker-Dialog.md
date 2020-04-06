@@ -25,6 +25,6 @@ Then just call `Show()` to show your picker:
 ```
 It will be looking like this:
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-eee3d719-5d1f32961055f.png)
+![WheelPickerDialog](https://user-images.githubusercontent.com/63166821/78597280-e81d2980-7855-11ea-959f-fe4d4dfceb83.png)
 
 Also, don't forget to check if you using iOS platform as current build.
