@@ -4,7 +4,7 @@
 
 The workaround is to allow all the orientations (or at least add one portrait option).
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-d74f0e27-5d522926e36ec.png)
+<img width="518" alt="PickCaptureaVideo" src="https://user-images.githubusercontent.com/63166821/78596918-41d12400-7855-11ea-8a25-10844729389a.png">
 
 Then if you want your game to be locked in a landscape, you can lock orientation when the game starts:
 ```csharp
