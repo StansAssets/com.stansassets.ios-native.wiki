@@ -14,7 +14,7 @@ You may notice that **"iCloud Capability"** is added to the XCode requirements. 
 
 ## Prepare Your App to Use the iCloud Key-Value Store
 
-Any device running your app, and attached to a user’s iCloud account, can upload key-value changes to that account. To keep track of such changes, register for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) event of the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class during app launch. Then, to ensure your app starts off with the newest available data, obtain the keys and values from iCloud by calling the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. (You never need to call the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method again during your app’s life cycle, unless your app design requires fast-as-possible upload to iCloud after you change a value.)
+Any device running your app, and attached to a user’s iCloud account, can upload key-value changes to that account. To keep track of such changes, register for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_StoreDidChangeExternallyNotification) event of the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class during app launch. Then, to ensure your app starts off with the newest available data, obtain the keys and values from iCloud by calling the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_Synchronize) method. (You never need to call the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_Synchronize) method again during your app’s life cycle, unless your app design requires fast-as-possible upload to iCloud after you change a value.)
 
 The following code snippet shows how to prepare your app to use the iCloud key-value store. Place code like this within your app initialization flow:
 
@@ -46,9 +46,9 @@ Access this property from your app’s main thread. The value of the property is
 
 ## Resolving Key-Value Conflicts
 
-When a device attached to an iCloud account tries to write a value to key-value storage, iCloud checks to see if any recent changes have been made to the key-value store by other devices. If no changes have been made recently, the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) writes the pending local changes to the server. If changes have been made recently, it does not write the local values to the server. Instead, it generates a [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) notification to force your app to update itself based on the updated server values.
+When a device attached to an iCloud account tries to write a value to key-value storage, iCloud checks to see if any recent changes have been made to the key-value store by other devices. If no changes have been made recently, the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) writes the pending local changes to the server. If changes have been made recently, it does not write the local values to the server. Instead, it generates a [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_StoreDidChangeExternallyNotification) notification to force your app to update itself based on the updated server values.
 
-When your handler for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) notification runs, validate the new values coming from the server to be sure that they make sense. If the new data does not match the local state of your app, consider whether data coming from another device might be out of date. For example, if the user is on level 13 of a game on one device and on level 1 on another one, the instance of the game set to level 13 might want to write its changes again.
+When your handler for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_StoreDidChangeExternallyNotification) notification runs, validate the new values coming from the server to be sure that they make sense. If the new data does not match the local state of your app, consider whether data coming from another device might be out of date. For example, if the user is on level 13 of a game on one device and on level 1 on another one, the instance of the game set to level 13 might want to write its changes again.
 
 ## Read and Write Data to Key-Value Storage
 
@@ -64,7 +64,7 @@ Similar to Unity [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPr
 *   [SetDateTime](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetDateTime_System_String_DateTime_)
 *   [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetObject_System_String_System_Object_)
 
-And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSKeyValueObject.html) with the [KeyValueStoreObjectForKey](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. See some read / write examples below:
+And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSKeyValueObject.html) with the [KeyValueStoreObjectForKey](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_KeyValueStoreObjectForKey_System_String_) method. See some read / write examples below:
 
 ```csharp
     SA.IOSNative.Foundation
@@ -86,7 +86,7 @@ And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA
     ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("bytes_key");
     Debug.Log("key: " + kvObject.Key + " value: " + kvObject.BytesArrayValue);
 ```
-It's also interesting how you can use [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
+It's also interesting how you can use [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetObject_System_String_System_Object_) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
 
 ```csharp
     [Serializable]
