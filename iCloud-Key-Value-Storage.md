@@ -1,4 +1,4 @@
-The iCloud Key-Value Storage is the Apple analog to well-known unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) system. With the only one small difference, values that you place in key-value storage are available to every instance of your app on all of a user’s various devices. If one instance of your app changes a value, the other instances see that change and can use it to update their configuration.
+The iCloud Key-Value Storage is the Apple analog to well-known unity [PlayerPrefs](https://github.com/redirect?url=https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) system. With the only one small difference, values that you place in key-value storage are available to every instance of your app on all of a user’s various devices. If one instance of your app changes a value, the other instances see that change and can use it to update their configuration.
 
 ![icloud](https://user-images.githubusercontent.com/63166821/78584904-a08ca280-7841-11ea-8882-94b7f93a4d28.png)
 
@@ -14,7 +14,7 @@ You may notice that **"iCloud Capability"** is added to the XCode requirements. 
 
 ## Prepare Your App to Use the iCloud Key-Value Store
 
-Any device running your app, and attached to a user’s iCloud account, can upload key-value changes to that account. To keep track of such changes, register for the [StoreDidChangeExternallyNotification](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) event of the [ISN_NSUbiquitousKeyValueStore](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) class during app launch. Then, to ensure your app starts off with the newest available data, obtain the keys and values from iCloud by calling the [`Synchronize`](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method. (You never need to call the [`Synchronize`](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method again during your app’s life cycle, unless your app design requires fast-as-possible upload to iCloud after you change a value.)
+Any device running your app, and attached to a user’s iCloud account, can upload key-value changes to that account. To keep track of such changes, register for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) event of the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class during app launch. Then, to ensure your app starts off with the newest available data, obtain the keys and values from iCloud by calling the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. (You never need to call the [`Synchronize`](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method again during your app’s life cycle, unless your app design requires fast-as-possible upload to iCloud after you change a value.)
 
 The following code snippet shows how to prepare your app to use the iCloud key-value store. Place code like this within your app initialization flow:
 
@@ -30,7 +30,7 @@ The following code snippet shows how to prepare your app to use the iCloud key-v
     ISN_NSUbiquitousKeyValueStore.Synchronize();
 ```
 
-In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsstoredidchangeexternallynotification) notification, examine the user info dictionary and determine if you want to write the changes to your app’s local user defaults database. It’s important to decide deliberately whether or not to change your app’s settings based on iCloud-originated changes, as explained next.
+In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSStoreDidChangeExternallyNotification.html) notification, examine the user info dictionary and determine if you want to write the changes to your app’s local user defaults database. It’s important to decide deliberately whether or not to change your app’s settings based on iCloud-originated changes, as explained next.
 
 ## Ubiquity Identity Token
 
