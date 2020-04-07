@@ -54,15 +54,15 @@ When your handler for the [StoreDidChangeExternallyNotification](https://api.sta
 
 Similar to Unity [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) you write data using the following methods of [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class:
 
-*   SetString
-*   SetInt
-*   SetBool
-*   SetFloat
-*   SetLong
-*   SetULong
-*   SetBytes
-*   SetDateTime
-*   SetObject
+*   [SetString](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetString_System_String_System_String_)
+*   [SetInt](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetInt_System_String_System_Int32_)
+*   [SetBool](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetBool_System_String_System_Boolean_)
+*   [SetFloat](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetFloat_System_String_System_Single_)
+*   [SetLong](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetLong_System_String_System_Int64_)
+*   [SetULong](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetULong_System_String_System_UInt64_)
+*   [SetBytes](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetBytes_System_String_System_Byte___)
+*   [SetDateTime](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetDateTime_System_String_DateTime_)
+*   [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetObject_System_String_System_Object_)
 
 And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSKeyValueObject.html) with the [KeyValueStoreObjectForKey](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. See some read / write examples below:
 
