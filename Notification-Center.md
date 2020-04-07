@@ -1,4 +1,4 @@
-The NotificationCenter provides a notification dispatch mechanism that enables the broadcast of information to registered observers. Most likely you will be using **ISN_NSNotificationCenter** object to subscribe to some Media, Social or System events.
+The NotificationCenter provides a notification dispatch mechanism that enables the broadcast of information to registered observers. Most likely you will be using [**ISN_NSNotificationCenter**](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSNotificationCenter.html) object to subscribe to some Media, Social or System events.
 
 ## Default Center
 
