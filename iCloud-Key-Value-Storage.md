@@ -10,7 +10,7 @@ Before you can use key-value storage you need to enable iCloud API under Foundat
 
 And that is all the setup you need.
 
-You may notice that **"iCloud Capability"** is added to the XCode requirements. If you want to understand more of what is happening "under the hood" you can read more about [Request Access to iCloud Using Xcode Capabilities](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Fdocumentation%2FGeneral%2FConceptual%2FiCloudDesignGuide%2FChapters%2FiCloudFundametals.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40012094-CH6-SW13).
+You may notice that **"iCloud Capability"** is added to the XCode requirements. If you want to understand more of what is happening "under the hood" you can read more about [Request Access to iCloud Using Xcode Capabilities](https://developer.apple.com/library/content/documentation/General/Conceptual/iCloudDesignGuide/Chapters/iCloudFundametals.html#//apple_ref/doc/uid/TP40012094-CH6-SW13).
 
 ## Prepare Your App to Use the iCloud Key-Value Store
 
