@@ -6,4 +6,4 @@ However, you do not have to use it. IOS Native plugin will use it internally and
 
 Open the XCode tab of plugin editor settings to find see all the variety of features. You will find a more detailed description of the plugin XCode API & features inside [XCode](https://unionassets.com/ios-native-pro/manual#xcode) documentation Section.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-2c46b80f-5bb907810a11a.jpg)
+![Overview](https://user-images.githubusercontent.com/63166821/78679944-8b704c00-78f3-11ea-90f3-957dbd547532.jpg)
