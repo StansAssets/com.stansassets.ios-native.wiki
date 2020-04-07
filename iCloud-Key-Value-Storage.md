@@ -52,7 +52,7 @@ When your handler for the [StoreDidChangeExternallyNotification](https://api.sta
 
 ## Read and Write Data to Key-Value Storage
 
-Similar to Unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) you write data using the following methods of [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class:
+Similar to Unity [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) you write data using the following methods of [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class:
 
 *   SetString
 *   SetInt
