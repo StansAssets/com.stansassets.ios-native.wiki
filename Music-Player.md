@@ -1,10 +1,10 @@
 Before you begin, make sure that Media Plater service is enabled under the plugin [Settings](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features).
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-61a8d384-5c320624cbc98.png)
+<img width="534" alt="MusicPlayer" src="https://user-images.githubusercontent.com/63166821/78679652-2e749600-78f3-11ea-8c86-33c344035cc5.png">
 
 You also need to enable Music Player Controller API and fill in the Media Library Usage Descitbiont.
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-788abf9b-5c3206ad0802d.png)
+<img width="524" alt="MusicPlayer2" src="https://user-images.githubusercontent.com/63166821/78679659-2fa5c300-78f3-11ea-8565-dee7a30e9037.png">
 
 ### Overview
 
