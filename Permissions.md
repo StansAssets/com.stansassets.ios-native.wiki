@@ -4,20 +4,20 @@ Currently, plugin provides permissions API for:
 
 Contacts:
 
-[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Contacts)]
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Contacts)
 
 Camera:
 
-[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission]
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission
 
 Photos:
 
-[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions]
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions
 
 Notifications:
 
-[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(User-Notifications)]
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(User-Notifications)
 
 Location:
 
-[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location)]
+https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location)
