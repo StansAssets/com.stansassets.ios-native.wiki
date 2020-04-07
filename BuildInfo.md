@@ -1,4 +1,4 @@
-You can obtain build version and number using the [ISN_NSBundle](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsbundle) class. It's much better to relay on this values vs unity [Application](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FApplication.html)[.version](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FApplication-version.html) - since it pretty much holds what you have set inside the Player Build Settings. And maybe not the same as real build version & number.
+You can obtain build version and number using the [ISN_NSBundle](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSBundle.html) class. It's much better to relay on this values vs unity [Application](https://docs.unity3d.com/ScriptReference/Application.html)[.version](https://docs.unity3d.com/ScriptReference/Application-version.html) - since it pretty much holds what you have set inside the Player Build Settings. And maybe not the same as real build version & number.
 
 See the code snippet below:
 ```csharp
