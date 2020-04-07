@@ -22,7 +22,7 @@ Apps without required entitlements are rejected during the App Store review proc
 
 With IOS Native plugin all you need to do is enable the ANS API under the User Notification settings
 
-![](https://d19oqafiwfkr0c.cloudfront.net/content-image/original-7007ce36-5af0afa90e870.png)
+<img width="440" alt="RemoteNotifications" src="https://user-images.githubusercontent.com/63166821/78679016-5c0d0f80-78f2-11ea-9ab8-bac8e6441e65.png">
 
 ### Development Environment
 
