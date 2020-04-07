@@ -4,4 +4,4 @@ The only restriction is the [App Delegate](https://unionassets.com/ios-native-pr
 
 ### Dependencies
 
-The IOS Native Pro plugin is part of Stan's Asset Native Plugins family. Just keep this in mind when [update](https://unionassets.com/ios-native-pro/how-to-update-654).
+The IOS Native Pro plugin is part of Stan's Asset Native Plugins family. Just keep this in mind when [update](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-update).
