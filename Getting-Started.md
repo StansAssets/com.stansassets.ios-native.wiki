@@ -13,6 +13,6 @@ Before you can user Game Kit with IOS Native Pro, make sure that Game Kit API is
 
 ## Enable Game Kit
 
-When you are ready to add Game Kit features to your application, activate the Game Kit framework, under the [IOS Native Editor window](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features). See the image below:
+When you are ready to add Game Kit features to your application, activate the Game Kit framework, under the [IOS Native Editor window](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro). See the image below:
 
 <img width="600" alt="GettingStarted" src="https://user-images.githubusercontent.com/63166821/78588907-0c720980-7848-11ea-8e4a-d7f605844dc5.png">
