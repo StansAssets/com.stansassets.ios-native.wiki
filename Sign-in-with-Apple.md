@@ -2,7 +2,7 @@ As you may already know, if you are using third-party or social login service (s
 
 AppStore review guidelines:
 
-[https://developer.apple.com/app-store/review/guidelines/#sign-in-with-apple](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fapp-store%2Freview%2Fguidelines%2F%23sign-in-with-apple)
+https://developer.apple.com/app-store/review/guidelines/#sign-in-with-apple
 
 **4.8 Sign in with Apple**
 
@@ -44,7 +44,7 @@ Code snippet how to start sign-in flow below. You can begin sing-in as soon as t
     authorizationController.SetDelegate(@delegate);
     authorizationController.PerformRequests();
 ```
-The result delivered into the delegate you set to **ISN_ASAuthorizationController**. Here is **AuthorizationDelegateExample** class implementation that was used as a delegate instance in the previous snippet.
+The result delivered into the delegate you set to [**ISN_ASAuthorizationController**](https://api.stansassets.com/ios-native/SA.iOS.AuthenticationServices.ISN_ASAuthorizationController.html). Here is [**AuthorizationDelegateExample**](https://api.stansassets.com/ios-native/SA.iOS.AuthenticationServices.ISN_IASAuthorizationControllerDelegate.html) class implementation that was used as a delegate instance in the previous snippet.
 ```csharp
     using SA.Foundation.Templates;
     using SA.iOS.AuthenticationServices;
