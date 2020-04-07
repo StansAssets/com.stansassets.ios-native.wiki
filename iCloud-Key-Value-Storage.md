@@ -1,4 +1,4 @@
-The iCloud Key-Value Storage is the Apple analog to well-known unity [PlayerPrefs](https://github.com/redirect?url=https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) system. With the only one small difference, values that you place in key-value storage are available to every instance of your app on all of a user’s various devices. If one instance of your app changes a value, the other instances see that change and can use it to update their configuration.
+The iCloud Key-Value Storage is the Apple analog to well-known unity [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html) system. With the only one small difference, values that you place in key-value storage are available to every instance of your app on all of a user’s various devices. If one instance of your app changes a value, the other instances see that change and can use it to update their configuration.
 
 ![icloud](https://user-images.githubusercontent.com/63166821/78584904-a08ca280-7841-11ea-8882-94b7f93a4d28.png)
 
