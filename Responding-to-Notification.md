@@ -1,4 +1,4 @@
-oWhen your app is not running or is in the background, the system automatically delivers local and remote notifications using the interactions you specified. If your app is running in the foreground, notifications are delivered directly to your app. You can then decide whether to handle the notification quietly or alert the user.
+When your app is not running or is in the background, the system automatically delivers local and remote notifications using the interactions you specified. If your app is running in the foreground, notifications are delivered directly to your app. You can then decide whether to handle the notification quietly or alert the user.
 
 To respond to the delivery of notifications, you must subscribe to the [ISN_UNUserNotificationCenterDelegate](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenterdelegate) events.
 
