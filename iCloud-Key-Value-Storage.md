@@ -46,13 +46,13 @@ Access this property from your app’s main thread. The value of the property is
 
 ## Resolving Key-Value Conflicts
 
-When a device attached to an iCloud account tries to write a value to key-value storage, iCloud checks to see if any recent changes have been made to the key-value store by other devices. If no changes have been made recently, the [ISN_NSUbiquitousKeyValueStore](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) writes the pending local changes to the server. If changes have been made recently, it does not write the local values to the server. Instead, it generates a [StoreDidChangeExternallyNotification](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) notification to force your app to update itself based on the updated server values.
+When a device attached to an iCloud account tries to write a value to key-value storage, iCloud checks to see if any recent changes have been made to the key-value store by other devices. If no changes have been made recently, the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) writes the pending local changes to the server. If changes have been made recently, it does not write the local values to the server. Instead, it generates a [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) notification to force your app to update itself based on the updated server values.
 
-When your handler for the [StoreDidChangeExternallyNotification](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) notification runs, validate the new values coming from the server to be sure that they make sense. If the new data does not match the local state of your app, consider whether data coming from another device might be out of date. For example, if the user is on level 13 of a game on one device and on level 1 on another one, the instance of the game set to level 13 might want to write its changes again.
+When your handler for the [StoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) notification runs, validate the new values coming from the server to be sure that they make sense. If the new data does not match the local state of your app, consider whether data coming from another device might be out of date. For example, if the user is on level 13 of a game on one device and on level 1 on another one, the instance of the game set to level 13 might want to write its changes again.
 
 ## Read and Write Data to Key-Value Storage
 
-Similar to Unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) you write data using the following methods of [ISN_NSUbiquitousKeyValueStore](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) class:
+Similar to Unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FPlayerPrefs.html) you write data using the following methods of [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) class:
 
 *   SetString
 *   SetInt
@@ -64,7 +64,7 @@ Similar to Unity [PlayerPrefs](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FSc
 *   SetDateTime
 *   SetObject
 
-And you can get [ISN_NSKeyValueObject](https://unionassets.com/ios-native-pro/api-reference-613#isn_nskeyvalueobject) with the [KeyValueStoreObjectForKey](http://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method. See some read / write examples below:
+And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSKeyValueObject.html) with the [KeyValueStoreObjectForKey](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. See some read / write examples below:
 
 ```csharp
     SA.IOSNative.Foundation
@@ -86,7 +86,7 @@ And you can get [ISN_NSKeyValueObject](https://unionassets.com/ios-native-pro/ap
     ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("bytes_key");
     Debug.Log("key: " + kvObject.Key + " value: " + kvObject.BytesArrayValue);
 ```
-It's also interesting how you can use [SetObject](http://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
+It's also interesting how you can use [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
 
 ```csharp
     [Serializable]
@@ -97,7 +97,7 @@ It's also interesting how you can use [SetObject](http://unionassets.com/ios-nat
        public List<string> PlaterFreinds;
     }
 ```
-We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](https://unionassets.com/ios-native-pro/api-reference-613#isn_nsubiquitouskeyvaluestore), see the example
+We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html), see the example
 
 ```csharp
     SA.iOS.Foundation
@@ -109,7 +109,7 @@ We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](http
     player = kvObject.GetObject<PlayerInfo >("player");
     Debug.Log("Player name: " + player.Name);
 ```
-Consider this as the replacement to [setArray](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%2F1417721-setarray%3Flanguage%3Dobjc) & [setDictionary](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%2F1417155-setdictionary%3Flanguage%3Dobjc) method of Apple [NSUbiquitousKeyValueStore](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Ffoundation%2Fnsubiquitouskeyvaluestore%3Flanguage%3Dobjc) class.
+Consider this as the replacement to [setArray](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/1417721-setarray?language=objc) & [setDictionary](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/1417155-setdictionary?language=objc) method of Apple [NSUbiquitousKeyValueStore](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore?language=objc) class.
 
 You may also remove all the values from the iCloud Storage with the **Reset()** method. Use with caution.
 
