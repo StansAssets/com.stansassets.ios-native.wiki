@@ -4,20 +4,20 @@ Currently, plugin provides permissions API for:
 
 Contacts:
 
-[https://unionassets.com/ios-native-pro/getting-started-636](https://unionassets.com/ios-native-pro/getting-started-636)
+[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Contacts))
 
 Camera:
 
-[https://unionassets.com/ios-native-pro/camera-permission-757](https://unionassets.com/ios-native-pro/camera-permission-757)
+[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission)
 
 Photos:
 
-[https://unionassets.com/ios-native-pro/permissions-request-755](https://unionassets.com/ios-native-pro/permissions-request-755)
+[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions)
 
 Notifications:
 
-[https://unionassets.com/ios-native-pro/getting-started-612#requesting-authorization-to-interact-with-the-user](https://unionassets.com/ios-native-pro/getting-started-612#requesting-authorization-to-interact-with-the-user)
+[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(User-Notifications)
 
 Location:
 
-[https://unionassets.com/ios-native-pro/getting-started-754](https://unionassets.com/ios-native-pro/getting-started-754)
+[https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
