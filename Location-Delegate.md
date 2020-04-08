@@ -1,4 +1,4 @@
-In order to respond to the location manager events, you must implement the `ISN_iCLLocationManagerDelegate` , and set your delegate instance to the location manager using the `SetDelegate` method. See the sample delegate implementation below:
+In order to respond to the location manager events, you must implement the `ISN_iCLLocationManagerDelegate` , and set your delegate instance to the location manager using the [`SetDelegate`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_SetDelegate_SA_iOS_CoreLocation_ISN_ICLLocationManagerDelegate_) method. See the sample delegate implementation below:
 ```csharp
     using UnityEngine;
     using SA.iOS.CoreLocation;
@@ -64,7 +64,7 @@ In order to respond to the location manager events, you must implement the `ISN_
         }
     }
 ```
-And the example of how to set the delegate to the `ISN_CLLocationManager`
+And the example of how to set the delegate to the [`ISN_CLLocationManager`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html)
 ```csharp
     using SA.iOS.CoreLocation;
     ...
@@ -78,25 +78,25 @@ The **status** parameter The new authorization status for the application.
 
 This method is called whenever the application’s ability to use location services changes. Changes can occur because the user allowed or denied the use of location services for your application or for the system as a whole.
 
-If the authorization status is already known when you call the `[RequestWhenInUseAuthorization](https://unionassets.com/ios-native-pro/getting-started-754#requesting-permission-to-use-location-services)` or `[RequestAlwaysAuthorization](https://unionassets.com/ios-native-pro/getting-started-754#requesting-permission-to-use-location-services)` method, the location manager does not report the current authorization status to this method. The location manager only reports changes to the authorization status. For example, it calls this method when the status changes from **NotDetermined** to **AuthorizedWhenInUse**.
+If the authorization status is already known when you call the [`RequestWhenInUseAuthorization`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_RequestWhenInUseAuthorization) or [`RequestAlwaysAuthorization`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_RequestAlwaysAuthorization) method, the location manager does not report the current authorization status to this method. The location manager only reports changes to the authorization status. For example, it calls this method when the status changes from **NotDetermined** to **AuthorizedWhenInUse**.
 
 ### DidUpdateLocations
 
-Tells the delegate that new location data is available. The `ISN_CLLocationArray` parameter containing the location data. This array always contains at least one object representing the current location. If updates were deferred or if multiple locations arrived before they could be delivered, the array may contain additional entries. The objects in the array are organized in the order in which they occurred. Therefore, the most recent location update is at the end of the array.
+Tells the delegate that new location data is available. The [`ISN_CLLocationArray`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationArray.html) parameter containing the location data. This array always contains at least one object representing the current location. If updates were deferred or if multiple locations arrived before they could be delivered, the array may contain additional entries. The objects in the array are organized in the order in which they occurred. Therefore, the most recent location update is at the end of the array.
 
 ### DidFailWithError
 
-Tells the delegate that the location manager was unable to retrieve a location value. The **`error`**param contains the reason the location or heading could not be retrieved.
+Tells the delegate that the location manager was unable to retrieve a location value. The `error` param contains the reason the location or heading could not be retrieved.
 
 If you do not implement this method, Core Location throws an exception when attempting to use location services.
 
-The location manager calls this method when it encounters an error trying to get the location or heading data. If the location service is unable to retrieve a location right away, it reports a [`kCLErrorLocationUnknown`](https://unionassets.com/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fcorelocation%2Fclerror%2Fkclerrorlocationunknown%3Flanguage%3Dobjc) error and keeps trying. In such a situation, you can simply ignore the error and wait for a new event. If a heading could not be determined because of strong interference from nearby magnetic fields, this method returns [`kCLErrorHeadingFailure`](https://unionassets.com/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fcorelocation%2Fclerror%2Fkclerrorheadingfailure%3Flanguage%3Dobjc).
+The location manager calls this method when it encounters an error trying to get the location or heading data. If the location service is unable to retrieve a location right away, it reports a [`kCLErrorLocationUnknown`](https://developer.apple.com/documentation/corelocation/clerror/kclerrorlocationunknown?language=objc) error and keeps trying. In such a situation, you can simply ignore the error and wait for a new event. If a heading could not be determined because of strong interference from nearby magnetic fields, this method returns [`kCLErrorHeadingFailure`](https://developer.apple.com/documentation/corelocation/clerror/kclerrorheadingfailure?language=objc).
 
-If the user denies your application’s use of the location service, this method reports a [`kCLErrorDenied`](https://unionassets.com/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fcorelocation%2Fclerror%2Fkclerrordenied%3Flanguage%3Dobjc) error. Upon receiving such an error, you should stop the location service.
+If the user denies your application’s use of the location service, this method reports a [`kCLErrorDenied`](https://developer.apple.com/documentation/corelocation/clerror/kclerrordenied?language=objc) error. Upon receiving such an error, you should stop the location service.
 
 ### DidFinishDeferredUpdatesWithError
 
-Tells the delegate that updates will no longer be deferred. The **`error` **param contains the reason deferred location updates could not be delivered.
+Tells the delegate that updates will no longer be deferred. The `error` param contains the reason deferred location updates could not be delivered.
 
 The location manager object calls this method to let you know that it has stopped deferring the delivery of location events. The manager may call this method for any number of reasons. For example, it calls it when you stop location updates altogether, when you ask the location manager to disallow deferred updates, or when a condition for deferring updates (such as exceeding a timeout or distance parameter) is met.
 
@@ -110,4 +110,4 @@ After a pause occurs, it is your responsibility to restart location services aga
 
 ### DidResumeLocationUpdates
 
-When you restart location services after an automatic pause, Core Location calls this method to notify your app that services have resumed. You are responsible for restarting location services in your app. Core Location does not resume updates automatically after it pauses them. For tips on how to restart location services when a pause occurs, see the discussion of the [`DidPauseLocationUpdates`](https://unionassets.com/ios-native-pro/location-delegate-832#didpauselocationupdates) method describtion.
+When you restart location services after an automatic pause, Core Location calls this method to notify your app that services have resumed. You are responsible for restarting location services in your app. Core Location does not resume updates automatically after it pauses them. For tips on how to restart location services when a pause occurs, see the discussion of the [`DidPauseLocationUpdates`](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didpauselocationupdates) method describtion.
