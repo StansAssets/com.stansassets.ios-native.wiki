@@ -1,4 +1,4 @@
-Save any texture to camera roll is fairly simple, and can be accomplished with [ISN_UIImagePickerController](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller) class. The example below adds the specified image to the user’s Camera Roll album. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
+Save any texture to camera roll is fairly simple, and can be accomplished with [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) class. The example below adds the specified image to the user’s Camera Roll album. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
 ```csharp
     using SA.iOS.UIKit;
     ...
