@@ -10,7 +10,7 @@ Use a trusted server to communicate with the App Store. Using your own server le
 
 Communication with the App Store is structured as JSON dictionaries, as defined in RFC 4627\. Binary data is base64 encoded, as defined in RFC 4648.
 
-To retrieve the receipt data, use the [AppStoreReceipt](http://unionassets.com/ios-native-pro/api-reference-610#isn_skpaymentqueue) property of [ISN_SKPaymentQueue](https://unionassets.com/ios-native-pro/api-reference-610#isn_skpaymentqueue) to locate the app’s receipt, and then read the entire file. Send this data to your server—as with all interactions with your server, the details are your responsibility.
+To retrieve the receipt data, use the [AppStoreReceipt](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html) property of [ISN_SKPaymentQueue](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html) to locate the app’s receipt, and then read the entire file. Send this data to your server—as with all interactions with your server, the details are your responsibility.
 ```csharp
     using SA.iOS.StoreKit;
     ...
@@ -18,13 +18,13 @@ To retrieve the receipt data, use the [AppStoreReceipt](http://unionassets.com/i
     Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
     Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
 ```
-Learn [here](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Farchive%2Freleasenotes%2FGeneral%2FValidateAppStoreReceipt%2FChapters%2FValidateRemotely.html) how to properly build the communication between your and apple server after you have obtained the receipt.
+Learn [here](https://developer.apple.com/library/archive/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html) how to properly build the communication between your and apple server after you have obtained the receipt.
 
 ### Refreshing the App Receipt
 
-Use the [ISN_SKReceiptRefreshRequest](https://unionassets.com/ios-native-pro/api-reference-610#isn_skreceiptrefreshrequest) object to request a new receipt if the receipt is invalid or missing. In the sandbox environment, you can request a receipt with any combination of properties to test the state transitions related to Volume Purchase Plan receipts. Make sure to leave [ISN_SKReceiptDictionary](https://unionassets.com/ios-native-pro/api-reference-610#isn_skreceiptdictionary) as null for a production environment.
+Use the [ISN_SKReceiptRefreshRequest](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKReceiptRefreshRequest.html) object to request a new receipt if the receipt is invalid or missing. In the sandbox environment, you can request a receipt with any combination of properties to test the state transitions related to Volume Purchase Plan receipts. Make sure to leave [ISN_SKReceiptDictionary](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKReceiptDictionary.html) as null for a production environment.
 
-For the available receipt properties, see the values of [ISN_SKReceiptProperty](https://unionassets.com/ios-native-pro/api-reference-610#isn_skreceiptproperty).
+For the available receipt properties, see the values of [ISN_SKReceiptProperty](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKReceiptProperty.html).
 
 Use example for sandbox environment:
 ```csharp
