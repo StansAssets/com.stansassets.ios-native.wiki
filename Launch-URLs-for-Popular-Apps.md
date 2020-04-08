@@ -4,54 +4,54 @@ Keep in mind that developers may change the URL scheme names for their apps at a
 
 ## Apple-Branded Apps & Services
 
-*   **[Apple Music](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fapple-music%2Fid1108187390%3Fmt%3D8%26at%3D1l3vs3K)** — music:// or musics:// or audio-player-event://
-*   [Apple Music](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fapple-music%2Fid1108187390%3Fmt%3D8%26at%3D1l3vs3K) (Radio) — itsradio:// or itsradios:// or itunesradio:// or itunesradios:// (just opens Music)
-*   **[Apple News](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fapple-news%2Fid1066498020%3Fmt%3D8%26at%3D1l3vs3K)** — applenews:// or applenewss://
+*   **[Apple Music](https://itunes.apple.com/us/app/apple-music/id1108187390?mt=8&at=1l3vs3K)** — music:// or musics:// or audio-player-event://
+*   [Apple Music](https://itunes.apple.com/us/app/apple-music/id1108187390?mt=8&at=1l3vs3K) (Radio) — itsradio:// or itsradios:// or itunesradio:// or itunesradios:// (just opens Music)
+*   **[Apple News](https://itunes.apple.com/us/app/apple-news/id1066498020?mt=8&at=1l3vs3K)** — applenews:// or applenewss://
 *   **App Store** — itms-apps://itunes.apple.com (add /app/id for specific apps)
 *   **App Store (Search)** — itms-apps://search.itunes.apple.com/WebObjects/MZSearch.woa/wa/search?media=software&term=
 *   **App Store (Top Charts)** — itms-apps://itunes.apple.com/WebObjects/MZStore.woa/wa/viewTop?genreId=36&popId=30
-*   **[Apple TV](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fapple-tv%2Fid1174078549%3Fmt%3D8%26at%3D1l3vs3K)** — videos://
-*   **[Calendar](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcalendar%2Fid1108185179%3Fmt%3D8%26at%3D1l3vs3K)** — calshow:// or x-apple-calevent://
-*   **[Calendar](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcalendar%2Fid1108185179%3Fmt%3D8%26at%3D1l3vs3K) (Add Calendar)** — webcal://suscribelinkforcalendar
-*   **[Clips](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fclips%2Fid1212699939%3Fmt%3D8%26at%3D1l3vs3K)** — clips://
-*   [Contacts](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcontacts%2Fid1069512615%3Fmt%3D8%26at%3D1l3vs3K) — contacts://
+*   **[Apple TV](https://itunes.apple.com/us/app/apple-tv/id1174078549?mt=8&at=1l3vs3K)** — videos://
+*   **[Calendar](https://itunes.apple.com/us/app/calendar/id1108185179?mt=8&at=1l3vs3K)** — calshow:// or x-apple-calevent://
+*   **[Calendar](https://itunes.apple.com/us/app/calendar/id1108185179?mt=8&at=1l3vs3K) (Add Calendar)** — webcal://suscribelinkforcalendar
+*   **[Clips](https://itunes.apple.com/us/app/clips/id1212699939?mt=8&at=1l3vs3K)** — clips://
+*   [Contacts](https://itunes.apple.com/us/app/contacts/id1069512615?mt=8&at=1l3vs3K) — contacts://
 *   **Diagnostics** — diagnostics:// or diags://
-*   **[FaceTime](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffacetime%2Fid1110145091%3Fmt%3D8%26at%3D1l3vs3K) (Audio)** — facetime-audio://_phoneoremail_ or facetime-audio-prompt://_phoneoremail_
-*   **[FaceTime](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffacetime%2Fid1110145091%3Fmt%3D8%26at%3D1l3vs3K) (Video)** — facetime://_phoneoremail_ or facetime-prompt://_phoneoremail_
+*   **[FaceTime](https://itunes.apple.com/us/app/facetime/id1110145091?mt=8&at=1l3vs3K) (Audio)** — facetime-audio://_phoneoremail_ or facetime-audio-prompt://_phoneoremail_
+*   **[FaceTime](https://itunes.apple.com/us/app/facetime/id1110145091?mt=8&at=1l3vs3K) (Video)** — facetime://_phoneoremail_ or facetime-prompt://_phoneoremail_
 *   **Feedback** — applefeedback://
-*   **[Find My Friends](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffind-my-friends%2Fid466122094%3Fmt%3D8%26at%3D1l3vs3K)** — findmyfriends:// or fmf1:// or grenada://
-*   **[Find My iPhone](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffind-my-iphone%2Fid376101648%3Fmt%3D8%26at%3D1l3vs3K)** — fmip1://
+*   **[Find My Friends](https://itunes.apple.com/us/app/find-my-friends/id466122094?mt=8&at=1l3vs3K)** — findmyfriends:// or fmf1:// or grenada://
+*   **[Find My iPhone](https://itunes.apple.com/us/app/find-my-iphone/id376101648?mt=8&at=1l3vs3K)** — fmip1://
 *   Game Center — gamecenter:// or itms-gc:// or itms-gcs:// (pre-iOS 11)
-*   **[GarageBand](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgarageband%2Fid408709785%3Fmt%3D8%26at%3D1l3vs3K)** — garageband://
-*   **[iBooks](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fibooks%2Fid364709193%3Fmt%3D8%26at%3D1l3vs3K)** — ibooks:// or itms-books:// or itms-bookss://
-*   [iCloud Drive](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ficloud-drive%2Fid1070072560%3Fmt%3D8%26at%3D1l3vs3K) — appleiclouddrive:// (pre-iOS 11)
-*   **[iMovie](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fimovie%2Fid377298193%3Fmt%3D8%26at%3D1l3vs3K)** — imovie://
-*   **[iTunes Remote](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fitunes-remote%2Fid284417350%3Fmt%3D8%26at%3D1l3vs3K)** — remote://
-*   **[iTunes Store](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fitunes-store%2Fid915061235%3Fmt%3D8%26at%3D1l3vs3K)** — itms:// or itmss://
-*   **[iTunes U](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fitunes-u%2Fid490217893%3Fmt%3D8%26at%3D1l3vs3K)** — itms-itunesu://
-*   **[Maps](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fmaps%2Fid915056765%3Fmt%3D8%26at%3D1l3vs3K)** — map:// or maps:// or mapitem://
-*   **[Mail](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fmail%2Fid1108187098%3Fmt%3D8%26at%3D1l3vs3K)** — message:// or mailto://_emailaddress_
+*   **[GarageBand](https://itunes.apple.com/us/app/garageband/id408709785?mt=8&at=1l3vs3K)** — garageband://
+*   **[iBooks](https://itunes.apple.com/us/app/ibooks/id364709193?mt=8&at=1l3vs3K)** — ibooks:// or itms-books:// or itms-bookss://
+*   [iCloud Drive](https://itunes.apple.com/us/app/icloud-drive/id1070072560?mt=8&at=1l3vs3K) — appleiclouddrive:// (pre-iOS 11)
+*   **[iMovie](https://itunes.apple.com/us/app/imovie/id377298193?mt=8&at=1l3vs3K)** — imovie://
+*   **[iTunes Remote](https://itunes.apple.com/us/app/itunes-remote/id284417350?mt=8&at=1l3vs3K)** — remote://
+*   **[iTunes Store](https://itunes.apple.com/us/app/itunes-store/id915061235?mt=8&at=1l3vs3K)** — itms:// or itmss://
+*   **[iTunes U](https://itunes.apple.com/us/app/itunes-u/id490217893?mt=8&at=1l3vs3K)** — itms-itunesu://
+*   **[Maps](https://itunes.apple.com/us/app/maps/id915056765?mt=8&at=1l3vs3K)** — map:// or maps:// or mapitem://
+*   **[Mail](https://itunes.apple.com/us/app/mail/id1108187098?mt=8&at=1l3vs3K)** — message:// or mailto://_emailaddress_
 *   **Messages** — sms://_phonenumber_
-*   **[Notes](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fnotes%2Fid1110145109%3Fmt%3D8%26at%3D1l3vs3K)** — mobilenotes://
+*   **[Notes](https://itunes.apple.com/us/app/notes/id1110145109?mt=8&at=1l3vs3K)** — mobilenotes://
 *   **Phone** — tel://_phonenumber_ or telprompt://_phonenumber_
 *   **Photos** — photos-redirect://
-*   **[Podcasts](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fpodcasts%2Fid525463029%3Fmt%3D8%26at%3D1l3vs3K) (Add Feed By URL)** — feed:// or podcast:// (you can also add a feed URL after to auto-populate it)
-*   [Podcasts](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fpodcasts%2Fid525463029%3Fmt%3D8%26at%3D1l3vs3K) (Browse) — pcast:// or itms-pcast:// or itms-pcasts:// or podcasts:// or itms-podcast:// or itms-podcasts:// (displays a "can't connect" error)
-*   **[Reminders](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Freminders%2Fid1108187841%3Fmt%3D8%26at%3D1l3vs3K)** — x-apple-reminder://
+*   **[Podcasts](https://itunes.apple.com/us/app/podcasts/id525463029?mt=8&at=1l3vs3K) (Add Feed By URL)** — feed:// or podcast:// (you can also add a feed URL after to auto-populate it)
+*   [Podcasts](https://itunes.apple.com/us/app/podcasts/id525463029?mt=8&at=1l3vs3K) (Browse) — pcast:// or itms-pcast:// or itms-pcasts:// or podcasts:// or itms-podcast:// or itms-podcasts:// (displays a "can't connect" error)
+*   **[Reminders](https://itunes.apple.com/us/app/reminders/id1108187841?mt=8&at=1l3vs3K)** — x-apple-reminder://
 *   **Safari** — x-web-search://
 *   **Safari (FTP)** — ftp://_locationtofileonftpserver_
 *   **Safari (HTTP)** — http://_websiteurl_
 *   **Safari (HTTPS)** — https://_websiteurl_
 *   **Settings** — App-prefs://
-*   [Voice Memos](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fvoice-memos%2Fid1069512134%3Fmt%3D8%26at%3D1l3vs3K) — voicememos:// (could work in the Notification Center)
+*   [Voice Memos](https://itunes.apple.com/us/app/voice-memos/id1069512134?mt=8&at=1l3vs3K) — voicememos:// (could work in the Notification Center)
 *   **Wallet** — shoebox://
-*   **[Watch](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fwatch%2Fid1069511734%3Fmt%3D8%26at%3D1l3vs3K)** — itms-watch:// or itms-watchs://
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K)** — workflow://
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K) (Create Workflow)** — workflow://create-workflow
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K) (Open Workflow)** — workflow://open-workflow?name=_name_
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K) (Run Workflow)** — workflow://run-workflow?name=_name_&input=_input_
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K) (Open Gallery)** — workflow://gallery
-*   **[Workflow](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fworkflow%2Fid915249334%3Fmt%3D8%26at%3D1l3vs3K) (Search Gallery)** — workflow://gallery/search?query=_query_
+*   **[Watch](https://itunes.apple.com/us/app/watch/id1069511734?mt=8&at=1l3vs3K)** — itms-watch:// or itms-watchs://
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K)** — workflow://
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K) (Create Workflow)** — workflow://create-workflow
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K) (Open Workflow)** — workflow://open-workflow?name=_name_
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K) (Run Workflow)** — workflow://run-workflow?name=_name_&input=_input_
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K) (Open Gallery)** — workflow://gallery
+*   **[Workflow](https://itunes.apple.com/us/app/workflow/id915249334?mt=8&at=1l3vs3K) (Search Gallery)** — workflow://gallery/search?query=_query_
 
 ## Facebook
 
@@ -76,72 +76,72 @@ Also you can use `me` as an id to post to the signed-in user's profile.
 
 ## Popular Apps & Services
 
-*   **[Achievement - Reward Health](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fachievement-reward-health%2Fid793039965%3Fmt%3D8%26at%3D1l3vs3K)** — achievement://
-*   **[Age of Solitaire : Build City](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fage-of-solitaire-build-city%2Fid1243351872%3Fmt%3D8%26at%3D1l3vs3K)** — fb1431194636974533://
-*   **[AMC Theatres](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Famc-theatres%2Fid509199715%3Fmt%3D8%26at%3D1l3vs3K)** — amc://
-*   **[Alpha Omega](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Falpha-omega%2Fid748048441%3Fmt%3D8%26at%3D1l3vs3K)** — fb1414385748867269suffix://
-*   **[AmpliFi WiFi](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Famplifi-wifi%2Fid1115225220%3Fmt%3D8%26at%3D1l3vs3K)** — fb1761190244145574amplifi://
-*   **[Ancestry](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fancestry%2Fid349554263%3Fmt%3D8%26at%3D1l3vs3K)** — ancestry://
-*   **[Anchor](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fanchor%2Fid1056182234%3Fmt%3D8%26at%3D1l3vs3K)** — anchorfm:// or anchorfmspotify://
-*   **[Bejeweled Blitz](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fbejeweled-blitz%2Fid469960709%3Fmt%3D8%26at%3D1l3vs3K)** — com.popcap.ios.BejBlitz:// or com.popcap.ios.BejBlitz.From.Bej3:// or com.popcap.ios.BejBlitz.From.Bej2:// or ea850758:// or ea47862://
-*   **[Brushstroke](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fbrushstroke%2Fid824421012%3Fmt%3D8%26at%3D1l3vs3K)** — brushstroke://
-*   **[Cake Browser](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcake-browser%2Fid1163553130%3Fmt%3D8%26at%3D1l3vs3K)** — cakeslice:// or havecake://
-*   **[Camera+](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcamera%2Fid329670577%3Fmt%3D8%26at%3D1l3vs3K)** — cameraplus://
-*   **[Cash App](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fcash-app%2Fid711923939%3Fmt%3D8%26at%3D1l3vs3K)** — squarecash:// or cashme://
-*   **[Clash of Clans](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fclash-of-clans%2Fid529479190%3Fmt%3D8%26at%3D1l3vs3K)** — clashofclans:// or wxfa242abf8cdd841a:// or tencent1105771533:// or tencentlaunch1105771533://
-*   **[DoorDash - Food Delivery](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fdoordash-food-delivery%2Fid719972451%3Fmt%3D8%26at%3D1l3vs3K)** — doordash://
-*   **[Draw Something](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fdraw-something%2Fid488627858%3Fmt%3D8%26at%3D1l3vs3K)** — fb225826214141508paid://
-*   **[DropBox](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fdropbox%2Fid327630330%3Fmt%3D8%26at%3D1l3vs3K)** — dbapi-1://
-*   **[DuckDuckGo Privacy Browser](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fduckduckgo-privacy-browser%2Fid663592361%3Fmt%3D8%26at%3D1l3vs3K)** — ddgLaunch:// or ddgQuickLink://
-*   **[Duolingo](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fduolingo%2Fid570060128%3Fmt%3D8%26at%3D1l3vs3K)** — duolingo:// or com.duolingo.DuolingoMobile
-*   **[Facetune](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffacetune%2Fid606310581%3Fmt%3D8%26at%3D1l3vs3K)** — facetune://
-*   **[Fandango](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffandango-showtimes-tickets%2Fid307906541%3Fmt%3D8%26at%3D1l3vs3K)** — fandango://
-*   **[Fitbit](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffitbit%2Fid462638897%3Fmt%3D8%26at%3D1l3vs3K)** — fitbit://
-*   **[Flickr](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fflickr%2Fid328407587%3Fmt%3D8%26at%3D1l3vs3K)** — flickr://
-*   **[Gboard](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgboard%2Fid1091700242%3Fmt%3D8%26at%3D1l3vs3K)** — gboard://
-*   **[Gmail - Email by Google](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgmail-email-by-google%2Fid422689480%3Fmt%3D8%26at%3D1l3vs3K)** — googlegmail://
-*   **[Goodreads: Book Reviews](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoodreads-book-reviews%2Fid355833469%3Fmt%3D8%26at%3D1l3vs3K)** — goodreads://
-*   **[Google](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle%2Fid284815942%3Fmt%3D8%26at%3D1l3vs3K)** — google://
-*   **[Google Assistant](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-assistant%2Fid1220976145%3Fmt%3D8%26at%3D1l3vs3K)** — googleassistant://
-*   **[Google Calendar](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-calendar%2Fid909319292%3Fmt%3D8%26at%3D1l3vs3K)** — googlecalendar://
-*   **[Google Docs](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-docs%2Fid842842640%3Fmt%3D8%26at%3D1l3vs3K)** — googledocs:// or googledocs-v2:// or com.google.sso.263492796725://
-*   **[Google Chrome](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-chrome%2Fid535886823%3Fmt%3D8%26at%3D1l3vs3K)** — googlechrome://
-*   **[Google Drive](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-drive%2Fid507874739%3Fmt%3D8%26at%3D1l3vs3K)** — googledrive://
-*   **[Google Earth](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-earth%2Fid293622097%3Fmt%3D8%26at%3D1l3vs3K)** — googleearth:// or comgoogleearth://
-*   **[Google Keep](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-keep%2Fid1029207872%3Fmt%3D8%26at%3D1l3vs3K)** — comgooglekeep://
-*   **[Google Maps - GPS Navigation](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-maps-gps-navigation%2Fid585027354%3Fmt%3D8%26at%3D1l3vs3K)** — googlemaps://
-*   **[Google Photos](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-photos%2Fid962194608%3Fmt%3D8%26at%3D1l3vs3K)** — googlephotos://
-*   **[Google Sheets](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-sheets%2Fid842849113%3Fmt%3D8%26at%3D1l3vs3K)** — googlesheets://
-*   **[Google Translate](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-translate%2Fid414706506%3Fmt%3D8%26at%3D1l3vs3K)** — googletranslate://
-*   **[Google Voice](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fgoogle-voice%2Fid318698524%3Fmt%3D8%26at%3D1l3vs3K)** — googlevoice://
-*   **[Halide Camera](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fhalide-camera%2Fid885697368%3Fmt%3D8%26at%3D1l3vs3K)** — halide://
-*   [HBO GO](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fhbo-go-stream-with-tv-package%2Fid429775439%3Fmt%3D8%26at%3D1l3vs3K) — hbogo://
-*   **[HBO NOW](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fhbo-now-stream-tv-movies%2Fid971265422%3Fmt%3D8%26at%3D1l3vs3K)** — hbonow://
-*   **[Hulu: Watch TV Shows & Movies](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fhulu-watch-tv-shows-movies%2Fid376510438%3Fmt%3D8%26at%3D1l3vs3K)** — hulu://
-*   **[Hyperlapse from Instagram](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fhyperlapse-from-instagram%2Fid740146917%3Fmt%3D8%26at%3D1l3vs3K)** — hyperlapse://
-*   **[IMDb Movies & TV](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fimdb-movies-tv%2Fid342792525%3Fmt%3D8%26at%3D1l3vs3K)** — imdb://
-*   **[Instagram](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Finstagram%2Fid389801252%3Fmt%3D8%26at%3D1l3vs3K)** — instagram://
-*   **[LastPass Password Manager](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Flastpass-password-manager%2Fid324613447%3Fmt%3D8%26at%3D1l3vs3K)** — lastpass://
-*   [Launch Center Pro](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Flaunch-center-pro%2Fid532016360%3Fmt%3D8%26at%3D1l3vs3K) — launch://
-*   **[Litely](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Flitely%2Fid850707754%3Fmt%3D8%26at%3D1l3vs3K)** — litely://
-*   **[Messenger](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fmessenger%2Fid454638411%3Fmt%3D8%26at%3D1l3vs3K)** — fb-messenger://
-*   **[MoviePass](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fmoviepass%2Fid556183291%3Fmt%3D8%26at%3D1l3vs3K)** — moviepass://
-*   **[Netflix](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fnetflix%2Fid363590051%3Fmt%3D8%26at%3D1l3vs3K)** — nflx://
-*   **[PayPal: Mobile Cash](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fpaypal-mobile-cash%2Fid283646709%3Fmt%3D8%26at%3D1l3vs3K)** — paypal://
-*   **[PhotoScan by Google Photos](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fphotoscan-by-google-photos%2Fid1165525994%3Fmt%3D8%26at%3D1l3vs3K)** — photoscan://
-*   **[Pinterest](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fpinterest%2Fid429047995%3Fmt%3D8%26at%3D1l3vs3K)** — pinterest://
-*   **[Signal - Private Messenger](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fsignal-private-messenger%2Fid874139669%3Fmt%3D8%26at%3D1l3vs3K)** — sgnl://
-*   **[Skype for iPhone](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fskype-for-iphone%2Fid304878510%3Fmt%3D8%26at%3D1l3vs3K)** — skype://
-*   **[Snapchat](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fsnapchat%2Fid447188370%3Fmt%3D8%26at%3D1l3vs3K)** — snapchat://
-*   **[Speedtest by Ookla](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fspeedtest-by-ookla%2Fid300704847%3Fmt%3D8%26at%3D1l3vs3K)** — speedtest://
-*   **[Spotify Music](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fspotify-music%2Fid324684580%3Fmt%3D8%26at%3D1l3vs3K)** — spotify://
-*   **[Steller](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fsteller%2Fid785128002%3Fmt%3D8%26at%3D1l3vs3K)** — steller://
-*   [Tumblr](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ftumblr%2Fid305343404%3Fmt%3D8%26at%3D1l3vs3K) – tumblr://
-*   **[Twitch](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ftwitch%2Fid460177396%3Fmt%3D8%26at%3D1l3vs3K)** — twitch://
-*   **[Twitter](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ftwitter%2Fid333903271%3Fmt%3D8%26at%3D1l3vs3K)** — twitter://
-*   [TweetBot for Twitter](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ftweetbot-4-for-twitter%2Fid1018355599%3Fmt%3D8%26at%3D1l3vs3K) — tweetbot://
-*   [Vimeo](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fvimeo%2Fid425194759%3Fmt%3D8%26at%3D1l3vs3K) — vimeo://
-*   **[VSCO](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fvsco%2Fid588013838%3Fmt%3D8%26at%3D1l3vs3K)** — vsco://
-*   **[Waze Navigation & Live Traffic](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fwaze-navigation-live-traffic%2Fid323229106%3Fmt%3D8%26at%3D1l3vs3K)** — waze://
-*   **[WhatsApp Messenger](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fwhatsapp-messenger%2Fid310633997%3Fmt%3D8%26at%3D1l3vs3K)** — whatsapp://
-*   **[YouTube: Watch, Listen, Stream](/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Fyoutube-watch-listen-stream%2Fid544007664%3Fmt%3D8%26at%3D1l3vs3K)** — youtube://
+*   **[Achievement - Reward Health](https://itunes.apple.com/us/app/achievement-reward-health/id793039965?mt=8&at=1l3vs3K)** — achievement://
+*   **[Age of Solitaire : Build City](https://itunes.apple.com/us/app/age-of-solitaire-build-city/id1243351872?mt=8&at=1l3vs3K)** — fb1431194636974533://
+*   **[AMC Theatres](https://itunes.apple.com/us/app/amc-theatres/id509199715?mt=8&at=1l3vs3K)** — amc://
+*   **[Alpha Omega](https://itunes.apple.com/us/app/alpha-omega/id748048441?mt=8&at=1l3vs3K)** — fb1414385748867269suffix://
+*   **[AmpliFi WiFi](https://itunes.apple.com/us/app/amplifi-wifi/id1115225220?mt=8&at=1l3vs3K)** — fb1761190244145574amplifi://
+*   **[Ancestry](https://itunes.apple.com/us/app/ancestry/id349554263?mt=8&at=1l3vs3K)** — ancestry://
+*   **[Anchor](https://itunes.apple.com/us/app/anchor/id1056182234?mt=8&at=1l3vs3K)** — anchorfm:// or anchorfmspotify://
+*   **[Bejeweled Blitz](https://itunes.apple.com/us/app/bejeweled-blitz/id469960709?mt=8&at=1l3vs3K)** — com.popcap.ios.BejBlitz:// or com.popcap.ios.BejBlitz.From.Bej3:// or com.popcap.ios.BejBlitz.From.Bej2:// or ea850758:// or ea47862://
+*   **[Brushstroke](https://itunes.apple.com/us/app/brushstroke/id824421012?mt=8&at=1l3vs3K)** — brushstroke://
+*   **[Cake Browser](https://itunes.apple.com/us/app/cake-browser/id1163553130?mt=8&at=1l3vs3K)** — cakeslice:// or havecake://
+*   **[Camera+](https://itunes.apple.com/us/app/camera/id329670577?mt=8&at=1l3vs3K)** — cameraplus://
+*   **[Cash App](https://itunes.apple.com/us/app/cash-app/id711923939?mt=8&at=1l3vs3K)** — squarecash:// or cashme://
+*   **[Clash of Clans](https://itunes.apple.com/us/app/clash-of-clans/id529479190?mt=8&at=1l3vs3K)** — clashofclans:// or wxfa242abf8cdd841a:// or tencent1105771533:// or tencentlaunch1105771533://
+*   **[DoorDash - Food Delivery](https://itunes.apple.com/us/app/doordash-food-delivery/id719972451?mt=8&at=1l3vs3K)** — doordash://
+*   **[Draw Something](https://itunes.apple.com/us/app/draw-something/id488627858?mt=8&at=1l3vs3K)** — fb225826214141508paid://
+*   **[DropBox](https://itunes.apple.com/us/app/dropbox/id327630330?mt=8&at=1l3vs3K)** — dbapi-1://
+*   **[DuckDuckGo Privacy Browser](https://itunes.apple.com/us/app/duckduckgo-privacy-browser/id663592361?mt=8&at=1l3vs3K)** — ddgLaunch:// or ddgQuickLink://
+*   **[Duolingo](https://itunes.apple.com/us/app/duolingo/id570060128?mt=8&at=1l3vs3K)** — duolingo:// or com.duolingo.DuolingoMobile
+*   **[Facetune](https://itunes.apple.com/us/app/facetune/id606310581?mt=8&at=1l3vs3K)** — facetune://
+*   **[Fandango](https://itunes.apple.com/us/app/fandango-showtimes-tickets/id307906541?mt=8&at=1l3vs3K)** — fandango://
+*   **[Fitbit](https://itunes.apple.com/us/app/fitbit/id462638897?mt=8&at=1l3vs3K)** — fitbit://
+*   **[Flickr](https://itunes.apple.com/us/app/flickr/id328407587?mt=8&at=1l3vs3K)** — flickr://
+*   **[Gboard](https://itunes.apple.com/us/app/gboard/id1091700242?mt=8&at=1l3vs3K)** — gboard://
+*   **[Gmail - Email by Google](https://itunes.apple.com/us/app/gmail-email-by-google/id422689480?mt=8&at=1l3vs3K)** — googlegmail://
+*   **[Goodreads: Book Reviews](https://itunes.apple.com/us/app/goodreads-book-reviews/id355833469?mt=8&at=1l3vs3K)** — goodreads://
+*   **[Google](https://itunes.apple.com/us/app/google/id284815942?mt=8&at=1l3vs3K)** — google://
+*   **[Google Assistant](https://itunes.apple.com/us/app/google-assistant/id1220976145?mt=8&at=1l3vs3K)** — googleassistant://
+*   **[Google Calendar](https://itunes.apple.com/us/app/google-calendar/id909319292?mt=8&at=1l3vs3K)** — googlecalendar://
+*   **[Google Docs](https://itunes.apple.com/us/app/google-docs/id842842640?mt=8&at=1l3vs3K)** — googledocs:// or googledocs-v2:// or com.google.sso.263492796725://
+*   **[Google Chrome](https://itunes.apple.com/us/app/google-chrome/id535886823?mt=8&at=1l3vs3K)** — googlechrome://
+*   **[Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739?mt=8&at=1l3vs3K)** — googledrive://
+*   **[Google Earth](https://itunes.apple.com/us/app/google-earth/id293622097?mt=8&at=1l3vs3K)** — googleearth:// or comgoogleearth://
+*   **[Google Keep](https://itunes.apple.com/us/app/google-keep/id1029207872?mt=8&at=1l3vs3K)** — comgooglekeep://
+*   **[Google Maps - GPS Navigation](https://itunes.apple.com/us/app/google-maps-gps-navigation/id585027354?mt=8&at=1l3vs3K)** — googlemaps://
+*   **[Google Photos](https://itunes.apple.com/us/app/google-photos/id962194608?mt=8&at=1l3vs3K)** — googlephotos://
+*   **[Google Sheets](https://itunes.apple.com/us/app/google-sheets/id842849113?mt=8&at=1l3vs3K)** — googlesheets://
+*   **[Google Translate](https://itunes.apple.com/us/app/google-translate/id414706506?mt=8&at=1l3vs3K)** — googletranslate://
+*   **[Google Voice](https://itunes.apple.com/us/app/google-voice/id318698524?mt=8&at=1l3vs3K)** — googlevoice://
+*   **[Halide Camera](https://itunes.apple.com/us/app/halide-camera/id885697368?mt=8&at=1l3vs3K)** — halide://
+*   [HBO GO](https://itunes.apple.com/us/app/hbo-go-stream-with-tv-package/id429775439?mt=8&at=1l3vs3K) — hbogo://
+*   **[HBO NOW](https://itunes.apple.com/us/app/hbo-now-stream-tv-movies/id971265422?mt=8&at=1l3vs3K)** — hbonow://
+*   **[Hulu: Watch TV Shows & Movies](https://itunes.apple.com/us/app/hulu-watch-tv-shows-movies/id376510438?mt=8&at=1l3vs3K)** — hulu://
+*   **[Hyperlapse from Instagram](https://itunes.apple.com/us/app/hyperlapse-from-instagram/id740146917?mt=8&at=1l3vs3K)** — hyperlapse://
+*   **[IMDb Movies & TV](https://itunes.apple.com/us/app/imdb-movies-tv/id342792525?mt=8&at=1l3vs3K)** — imdb://
+*   **[Instagram](https://itunes.apple.com/us/app/instagram/id389801252?mt=8&at=1l3vs3K)** — instagram://
+*   **[LastPass Password Manager](https://itunes.apple.com/us/app/lastpass-password-manager/id324613447?mt=8&at=1l3vs3K)** — lastpass://
+*   [Launch Center Pro](https://itunes.apple.com/us/app/launch-center-pro/id532016360?mt=8&at=1l3vs3K) — launch://
+*   **[Litely](https://itunes.apple.com/us/app/litely/id850707754?mt=8&at=1l3vs3K)** — litely://
+*   **[Messenger](https://itunes.apple.com/us/app/messenger/id454638411?mt=8&at=1l3vs3K)** — fb-messenger://
+*   **[MoviePass](https://itunes.apple.com/us/app/moviepass/id556183291?mt=8&at=1l3vs3K)** — moviepass://
+*   **[Netflix](https://itunes.apple.com/us/app/netflix/id363590051?mt=8&at=1l3vs3K)** — nflx://
+*   **[PayPal: Mobile Cash](https://itunes.apple.com/us/app/paypal-mobile-cash/id283646709?mt=8&at=1l3vs3K)** — paypal://
+*   **[PhotoScan by Google Photos](https://itunes.apple.com/us/app/photoscan-by-google-photos/id1165525994?mt=8&at=1l3vs3K)** — photoscan://
+*   **[Pinterest](https://itunes.apple.com/us/app/pinterest/id429047995?mt=8&at=1l3vs3K)** — pinterest://
+*   **[Signal - Private Messenger](https://itunes.apple.com/us/app/signal-private-messenger/id874139669?mt=8&at=1l3vs3K)** — sgnl://
+*   **[Skype for iPhone](https://itunes.apple.com/us/app/skype-for-iphone/id304878510?mt=8&at=1l3vs3K)** — skype://
+*   **[Snapchat](https://itunes.apple.com/us/app/snapchat/id447188370?mt=8&at=1l3vs3K)** — snapchat://
+*   **[Speedtest by Ookla](https://itunes.apple.com/us/app/speedtest-by-ookla/id300704847?mt=8&at=1l3vs3K)** — speedtest://
+*   **[Spotify Music](https://itunes.apple.com/us/app/spotify-music/id324684580?mt=8&at=1l3vs3K)** — spotify://
+*   **[Steller](https://itunes.apple.com/us/app/steller/id785128002?mt=8&at=1l3vs3K)** — steller://
+*   [Tumblr](https://itunes.apple.com/us/app/tumblr/id305343404?mt=8&at=1l3vs3K) – tumblr://
+*   **[Twitch](https://itunes.apple.com/us/app/twitch/id460177396?mt=8&at=1l3vs3K)** — twitch://
+*   **[Twitter](https://itunes.apple.com/us/app/twitter/id333903271?mt=8&at=1l3vs3K)** — twitter://
+*   [TweetBot for Twitter](https://itunes.apple.com/us/app/tweetbot-4-for-twitter/id1018355599?mt=8&at=1l3vs3K) — tweetbot://
+*   [Vimeo](https://itunes.apple.com/us/app/vimeo/id425194759?mt=8&at=1l3vs3K) — vimeo://
+*   **[VSCO](https://itunes.apple.com/us/app/vsco/id588013838?mt=8&at=1l3vs3K)** — vsco://
+*   **[Waze Navigation & Live Traffic](https://itunes.apple.com/us/app/waze-navigation-live-traffic/id323229106?mt=8&at=1l3vs3K)** — waze://
+*   **[WhatsApp Messenger](https://itunes.apple.com/us/app/whatsapp-messenger/id310633997?mt=8&at=1l3vs3K)** — whatsapp://
+*   **[YouTube: Watch, Listen, Stream](https://itunes.apple.com/us/app/youtube-watch-listen-stream/id544007664?mt=8&at=1l3vs3K)** — youtube://
