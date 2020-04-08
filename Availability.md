@@ -10,7 +10,7 @@ Not all Core Location services are available on every device, and services may b
 
 *   Background App Refresh is disabled and you are monitoring regions or using the significant-change location service, which requires that feature.
 
-Before using any specific location service, check the availability of that service using the methods of **ISN_CLLocationManager.**
+Before using any specific location service, check the availability of that service using the methods of [**ISN_CLLocationManager.**](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html)
 
 ### LocationServicesEnabled
 
@@ -23,4 +23,4 @@ Tells whether you can get the geographic coordinate for the user's current locat
 ```
 **Note**
 
-Apps should fail gracefully and offer other useful capabilities when services are not available. If the absence of a service renders your app useless, you can indicate the requirement of that service in your app's `Info.plist`. For more information, see [Requiring the Presence of Specific Location Services](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fcorelocation%2Fdetermining_the_availability_of_location_services%2Frequiring_the_presence_of_specific_location_services%3Flanguage%3Dobjc).
+Apps should fail gracefully and offer other useful capabilities when services are not available. If the absence of a service renders your app useless, you can indicate the requirement of that service in your app's `Info.plist`. For more information, see [Requiring the Presence of Specific Location Services](https://developer.apple.com/documentation/corelocation/determining_the_availability_of_location_services/requiring_the_presence_of_specific_location_services?language=objc).
