@@ -1,6 +1,6 @@
 First of all, you need to register In-App purchases for your application.
 
-*   Sing into the [iTunesConnect](https://unionassets.com/redirect?url=https%3A%2F%2Fitunesconnect.apple.com)
+*   Sing into the [iTunesConnect](https://itunesconnect.apple.com)
 *   Choose My Apps category
 *   Open an app you want to create InApp products for (or create an app, if you haven't done it before)
 *   Add products for your application under the **Features** tab as shown on a screenshot below:
