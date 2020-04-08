@@ -35,9 +35,9 @@ Your game should authenticate the player as early as possible after launching, i
 
 If the device does not have an authenticated player, Game Kit passes a view controller to your authenticate handler. When presented, this view controller displays the authentication user interface. Your game should pause other activities that require user interaction (such as your game loop), present this view controller and then return. When the player finishes interacting with it, the view controller is dismissed automatically.
 
-If the authentication process succeeded, the [ISN_GKLocalPlayer](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) singleton object’s [Authenticated](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) property is set to **`TRUE`** and the object’s other properties are set to match those of the connected player.
+If the authentication process succeeded, the [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) singleton object’s [Authenticated](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_Authenticated) property is set to **`TRUE`** and the object’s other properties are set to match those of the connected player.
 
-If the authentication process failed, the [ISN_GKLocalPlayer](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) singleton object’s [Authenticated](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) property is set to **`FALSE`** and the object’s other properties are cleared.
+If the authentication process failed, the [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) singleton object’s [Authenticated](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_Authenticated) property is set to **`FALSE`** and the object’s other properties are cleared.
 
 See an example of how to authenticate the local player:
 ```csharp
@@ -52,10 +52,10 @@ See an example of how to authenticate the local player:
 ```
 Two common errors that can be received by your game are worth describing in more detail:
 
-*   Receiving a [`GKErrorGameUnrecognized`](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fgamekit%2Fgkerrorcode%2Fgkerrorgameunrecognized%3Flanguage%3Dobjc) error means that you have not enabled Game Center for your app in iTunes Connect. Sign in to your iTunes Connect account and verify that your app has Game Center enabled. Also, confirm that the bundle identifier in your Xcode project matches the bundle identifier you assigned to your app in iTunes Connect.
-*   Receiving a [`GKErrorNotSupported`](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fgamekit%2Fgkerrorcode%2Fgkerrornotsupported%3Flanguage%3Dobjc) error means that the device your game is running on does not support Game Center. You should disable all Game Center related features.
+*   Receiving a [`GKErrorGameUnrecognized`](https://developer.apple.com/documentation/gamekit/gkerrorcode/gkerrorgameunrecognized?language=objc) error means that you have not enabled Game Center for your app in iTunes Connect. Sign in to your iTunes Connect account and verify that your app has Game Center enabled. Also, confirm that the bundle identifier in your Xcode project matches the bundle identifier you assigned to your app in iTunes Connect.
+*   Receiving a [`GKErrorNotSupported`](https://developer.apple.com/documentation/gamekit/gkerrorcode/gkerrornotsupported?language=objc) error means that the device your game is running on does not support Game Center. You should disable all Game Center related features.
 
-**Warning**: The Authenticate method above is deprecated. Use the **setAuthenticateHandler** instead.
+**Warning**: The Authenticate method above is deprecated. Use the [**setAuthenticateHandler**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) instead.
 ```csharp
     ISN_GKLocalPlayer.setAuthenticateHandler(HandlerUserAuthentication);
 
@@ -122,7 +122,7 @@ Nex scenario.
 
 You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Authg HAndler, you will get an update every time it happens.
 
-So you only need to be aware that **HandlerUserAuthentication** (see the snippet above) may be called several times per session and act accordingly.
+So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
 1.  Game lunched and setAuthenticateHandler called.
 2.  The user auth is failed.
@@ -191,7 +191,7 @@ The only thing you can do is to show the dialog with the explanation that the us
 
 You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Authg HAndler, you will get an update every time it happens.
 
-So you only need to be aware that **HandlerUserAuthentication** (see the snippet above) may be called several times per session and act accordingly.
+So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
 1.  Game lunched and setAuthenticateHandler called.
 2.  The user auth is failed.
@@ -217,7 +217,7 @@ That's about it.
 *   Be prepared to receive handler callback at any time and even a few times per session. User auth state or user info may change.
 *   Make sure you can update your app UI / State accordingly when the callback is received.
 
-After successful authentication, you may use any of the local player fileds. The local player is represented as [ISN_GKLocalPlayer](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) singleton object. See the example below how to print local player info after authentication:
+After successful authentication, you may use any of the local player fileds. The local player is represented as [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) singleton object. See the example below how to print local player info after authentication:
 ```csharp
     using SA.iOS.GameKit;
     ...
@@ -230,7 +230,7 @@ After successful authentication, you may use any of the local player fileds. The
 ```
 ### Player Photo
 
-You can also grab the player photo using the **LoadPhoto** method. See the example below:
+You can also grab the player photo using the [**LoadPhoto**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKPlayer.html#SA_iOS_GameKit_ISN_GKPlayer_LoadPhoto_SA_iOS_GameKit_GKPhotoSize_Action_SA_iOS_GameKit_ISN_GKImageLoadResult__) method. See the example below:
 ```csharp
     using SA.iOS.GameKit;
     ...
@@ -245,17 +245,17 @@ You can also grab the player photo using the **LoadPhoto** method. See the examp
 ```
 ### Third party server authentication
 
-The [GenerateIdentityVerificationSignature](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) generates a signature that allows a third party server to authenticate the local player.
+The [GenerateIdentityVerificationSignature](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_GenerateIdentityVerificationSignatureWithCompletionHandler_Action_SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult__) generates a signature that allows a third party server to authenticate the local player.
 
 When this method is called, it creates a new background task to handle the request. The method then returns control to your game. Later, when the task is complete, Game Kit calls your completion handler. The completion handler is always called on the main thread.
 
 Invoke this method to verify the identity of the local player. Use the following steps to generate a signature on your server:
 
-1.  Call [ISN_GKLocalPlayer.LocalPlayer.GenerateIdentityVerificationSignature](https://unionassets.com/ios-native-pro/api-reference-656#isn_gklocalplayer) in your app.
+1.  Call [ISN_GKLocalPlayer.LocalPlayer.GenerateIdentityVerificationSignature](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html) in your app.
 
-2.  Send the `publicKeyURL`, `signature`, `salt`, and `timestamp` parameters to the third party server used for authentication.
+2.  Send the [`publicKeyURL`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_PublicKeyUrl), [`signature`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Signature), [`salt`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Salt), and [`timestamp`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Timestamp) parameters to the third party server used for authentication.
 
-3.  Use the `publicKeyURL` on the third party server to download the public key.
+3.  Use the [`publicKeyURL`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_PublicKeyUrl) on the third party server to download the public key.
 
 4.  Verify with the appropriate signing authority that the public key is signed by Apple.
 
