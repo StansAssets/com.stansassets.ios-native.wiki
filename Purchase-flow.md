@@ -1,4 +1,4 @@
-Your application should add an observer to the payment queue during application initialization. If there are no observers attached to the queue, the payment queue does not synchronize its list of pending transactions with the Apple App Store, because there is no observer to respond to updated transactions. If an application quits when transactions are still being processed, those transactions are not lost. The next time the application launches, the payment queue will resume processing the transactions. Your application should always expect to be notified of completed transactions. If more than one transaction observer is attached to the payment queue, no guarantees are made as to the order they will be called in. It is safe for multiple observers to call [FinishTransaction](https://unionassets.com/ios-native-pro/api-reference-610#isn_skpaymentqueue), but not recommended. It is recommended that you use a single observer to process and finish the transaction.
+Your application should add an observer to the payment queue during application initialization. If there are no observers attached to the queue, the payment queue does not synchronize its list of pending transactions with the Apple App Store, because there is no observer to respond to updated transactions. If an application quits when transactions are still being processed, those transactions are not lost. The next time the application launches, the payment queue will resume processing the transactions. Your application should always expect to be notified of completed transactions. If more than one transaction observer is attached to the payment queue, no guarantees are made as to the order they will be called in. It is safe for multiple observers to call [FinishTransaction](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_FinishTransaction_SA_iOS_StoreKit_ISN_iSKPaymentTransaction_), but not recommended. It is recommended that you use a single observer to process and finish the transaction.
 
 The code snippet below shows how to create simple transaction observer, attach it to a payment queue and respond to observer events:
 
@@ -135,7 +135,7 @@ Observer implementation example. Please read comments inside the example.
 ```
 ## Add Payment Request
 
-When a payment request is added to the queue, the payment queue processes that request with the Apple App Store and arranges for payment from the user. When that transaction is complete or if a failure occurs, the payment queue sends the [ISN_SKPaymentTransaction](https://unionassets.com/ios-native-pro/api-reference-610#isn_skpaymenttransaction) object that encapsulates the request to all transaction observers.
+When a payment request is added to the queue, the payment queue processes that request with the Apple App Store and arranges for payment from the user. When that transaction is complete or if a failure occurs, the payment queue sends the [ISN_SKPaymentTransaction](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentTransactionState.html) object that encapsulates the request to all transaction observers.
 
 Example how to add payment request:
 ```csharp
@@ -144,7 +144,7 @@ Example how to add payment request:
     string SMALL_PACK = "your.product.id1.here";
     ISN_SKPaymentQueue.AddPayment(ISN_PaymentManagerExample.SMALL_PACK);
 ```
-Warning. Once your observer processes the transaction, you **NEED** to call **FinishTransaction** despite was it was successful or not. If you do not call the **FinishTransaction** method, when a user tries to purchase the same product, you will not get any callbacks during a currently active session. Only during the next application session when you will add your observer again, you will be notified about thew unfinished transaction.
+Warning. Once your observer processes the transaction, you **NEED** to call [FinishTransaction](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_FinishTransaction_SA_iOS_StoreKit_ISN_iSKPaymentTransaction_) despite was it was successful or not. If you do not call the [FinishTransaction](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_FinishTransaction_SA_iOS_StoreKit_ISN_iSKPaymentTransaction_) method, when a user tries to purchase the same product, you will not get any callbacks during a currently active session. Only during the next application session when you will add your observer again, you will be notified about thew unfinished transaction.
 
 ## Restore Completed Transactions
 
