@@ -1,4 +1,4 @@
-After you filled up all your app in-game products with iTunesConnect, as was shown in the previous [article](https://unionassets.com/ios-native-pro/itunesconnect-setup-627), you can now implement it in your game.
+After you filled up all your app in-game products with iTunesConnect, as was shown in the previous [article](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iTunes-Connect-Setup), you can now implement it in your game.
 
 ## Enabling StoreKit
 
@@ -14,7 +14,7 @@ Ther is just a few things you should know:
 
 *   Apple does not provide an image to a product, so we added that filed just for your connivance.
 *   Pirce Tires you see is only an editor filed. Do not use it runtime.
-*   Feel free to use any property of [ISN_SKProduct](https://unionassets.com/ios-native-pro/api-reference-610#isn_skproduct) once initialization is done.
+*   Feel free to use any property of [ISN_SKProduct](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKProduct.html) once initialization is done.
 
 ## Connecting to Payment Server
 
@@ -44,4 +44,4 @@ StoreKit initialization example:
     	Debug.Log("result.InvalidProductIdentifiers.Count " + result.InvalidProductIdentifiers.Count);
     });
 ```
-The initialization result is represented as the [ISN_SKInitResult](https://unionassets.com/ios-native-pro/api-reference-610#isn_skinitresult) object instance. You can only interact with products that were a part of [ISN_SKInitResult](https://unionassets.com/ios-native-pro/api-reference-610#isn_skinitresult) object [Products](http://unionassets.com/ios-native-pro/api-reference-610#isn_skinitresult) array. Products that weren't recognized by Apple will be listed inside [InvalidProductIdentifiers](http://unionassets.com/ios-native-pro/api-reference-610#isn_skinitresult) array.
+The initialization result is represented as the [ISN_SKInitResult](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKInitResult.html) object instance. You can only interact with products that were a part of [ISN_SKInitResult](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKInitResult.html) object [Products](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKInitResult.html#SA_iOS_StoreKit_ISN_SKInitResult_Products) array. Products that weren't recognized by Apple will be listed inside [InvalidProductIdentifiers](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKInitResult.html#SA_iOS_StoreKit_ISN_SKInitResult_InvalidProductIdentifiers) array.
