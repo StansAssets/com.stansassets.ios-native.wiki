@@ -4,7 +4,7 @@ Calling this method several times in succession does not automatically result in
 
 If you start this service and your app is suspended, the system stops the delivery of events until your app starts running again (either in the foreground or background). If your app is terminated, the delivery of new location events stops altogether. Therefore, if your app needs to receive location events while in the background, it must include the `UIBackgroundModes` key (with the `location` value) in its `Info.plist` file.
 
-In addition to your delegate object implementing the `DidUpdateLocations` method, it should also implement the [DidFailWithError](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didfailwitherror) method to respond to potential errors.
+In addition to your delegate object implementing the [`DidUpdateLocations`](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didupdatelocations) method, it should also implement the [DidFailWithError](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didfailwitherror) method to respond to potential errors.
 ```csharp
     using SA.iOS.CoreLocation;
     ... 
