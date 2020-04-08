@@ -6,19 +6,19 @@ If your app is not running, or if it is in the background, the system displays l
 
 The steps for configuring a local notification are as follows:
 
-1.  Create and configure a [ISN_UNNotificationContent](http://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) object with the notification details.
+1.  Create and configure a [ISN_UNNotificationContent](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html) object with the notification details.
 
-2.  Create a [ISN_](http://unionassets.com/ios-native-pro/api-reference-614#isn_uncalendarnotificationtrigger)[UNCalendarNotificationTrigger](http://unionassets.com/ios-native-pro/api-reference-614#isn_uncalendarnotificationtrigger), [ISN_UNTimeIntervalNotificationTrigger](/redirect?url=http%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fusernotifications%2Funtimeintervalnotificationtrigger), or [ISN_UNLocationNotificationTrigger](http://unionassets.com/ios-native-pro/api-reference-614#isn_unlocationnotificationtrigger) object to describe the conditions under which the notification is delivered.
+2.  Create a [ISN_UNCalendarNotificationTrigger](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNCalendarNotificationTrigger.html), [ISN_UNTimeIntervalNotificationTrigger](http://developer.apple.com/documentation/usernotifications/untimeintervalnotificationtrigger), or [ISN_UNLocationNotificationTrigger](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNLocationNotificationTrigger.html) object to describe the conditions under which the notification is delivered.
 
-3.  Create a [ISN_UNNotificationRequest](http://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationrequest) object with the content and trigger information.
+3.  Create a [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object with the content and trigger information.
 
-4.  Call the [AddNotificationRequest](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter) method to schedule the notification; see [Scheduling Local Notifications for Delivery](https://unionassets.com/ios-native-pro/scheduling-notifications-633#scheduling-local-notifications-for-delivery)
+4.  Call the [AddNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_AddNotificationRequest_SA_iOS_UserNotifications_ISN_UNNotificationRequest_Action_SA_Result__) method to schedule the notification; see [Scheduling Local Notifications for Delivery](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Scheduling-Notifications#scheduling-local-notifications-for-delivery)
 
-When creating the content for a notification, fill in the properties of the [ISN_UNNotificationContent](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) object that reflect the type of interaction you want with the user. For example, fill in the [`title`](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) and [`body`](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) properties when you want to display an alert. The system uses the information you provide to determine how to interact with the user. You can also use the data in this object when handling a local notification that has been delivered to your app.
+When creating the content for a notification, fill in the properties of the [ISN_UNNotificationContent](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html) object that reflect the type of interaction you want with the user. For example, fill in the [`title`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html#SA_iOS_UserNotifications_ISN_UNNotificationContent_Title) and [`body`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html#SA_iOS_UserNotifications_ISN_UNNotificationContent_Body) properties when you want to display an alert. The system uses the information you provide to determine how to interact with the user. You can also use the data in this object when handling a local notification that has been delivered to your app.
 
-After creating the notification content, create a trigger object that defines when to deliver the notification. The User Notifications framework provides both time-based and location-based triggers. Configure the trigger with the required conditions and use that object plus your content to create the [ISN_UNNotificationRequest](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationrequest) object.
+After creating the notification content, create a trigger object that defines when to deliver the notification. The User Notifications framework provides both time-based and location-based triggers. Configure the trigger with the required conditions and use that object plus your content to create the [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object.
 
-The code snippet below shows how to create and configure a local notification related to an alarm. The use of a [ISN_](http://unionassets.com/ios-native-pro/api-reference-614#isn_uncalendarnotificationtrigger)[UNCalendarNotificationTrigger](http://unionassets.com/ios-native-pro/api-reference-614#isn_uncalendarnotificationtrigger) causes the notification to be delivered at a specific date or time, which in this example is the next time the clock reaches 7:00 in the morning.
+The code snippet below shows how to create and configure a local notification related to an alarm. The use of a [ISN_UNCalendarNotificationTrigger](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNCalendarNotificationTrigger.html) causes the notification to be delivered at a specific date or time, which in this example is the next time the clock reaches 7:00 in the morning.
 ```csharp
     using SA.iOS.Foundation;
     using SA.iOS.UserNotifications;
@@ -54,7 +54,7 @@ Or there is another example of how you may trigger a notification that will be f
     string identifier = "IntervalAlarm";
     var request = new ISN_UNNotificationRequest(identifier, content, trigger);
 ```
-You may also use location as a Trigger. Make sure that [Core](https://unionassets.com/ios-native-pro/manual#core-location) [Location](https://unionassets.com/ios-native-pro/manual#core-location) framework is enabled with the plugin settings before using this type of trigger.
+You may also use location as a Trigger. Make sure that Core Location framework is enabled with the plugin settings before using this type of trigger.
 ```csharp
     using SA.iOS.CoreLocation;
     using SA.iOS.UserNotifications;
@@ -81,11 +81,11 @@ You may also use location as a Trigger. Make sure that [Core](https://unionasset
         Debug.Log("AddNotificationRequest: " + result.IsSucceeded);
     });
 ```
-Providing an identifier for the [ISN_UNNotificationRequest](http://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationrequest) object gives you a way to identify local notifications after they have been scheduled. You can use identifiers to look up pending requests later and to cancel them before they are delivered. For more information on scheduling and canceling requests, see [Scheduling Local Notifications for Delivery](https://unionassets.com/ios-native-pro/scheduling-notifications-633#scheduling-local-notifications-for-delivery).
+Providing an identifier for the [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object gives you a way to identify local notifications after they have been scheduled. You can use identifiers to look up pending requests later and to cancel them before they are delivered. For more information on scheduling and canceling requests, see [Scheduling Local Notifications for Delivery](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Scheduling-Notifications#scheduling-local-notifications-for-delivery).
 
 ### Add a badge to notification
 
-Use `badge` property of the `ISN_UNNotificationContent`. When the number is greater than `0`, the system displays the badge with the specified number. When the value in this property is `0`, the system leaves the current badge unchanged.
+Use [`badge`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html#SA_iOS_UserNotifications_ISN_UNNotificationContent_Badge) property of the [`ISN_UNNotificationContent`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html). When the number is greater than `0`, the system displays the badge with the specified number. When the value in this property is `0`, the system leaves the current badge unchanged.
 ```csharp
     using SA.iOS.UserNotifications;
     ...
@@ -110,7 +110,7 @@ Once your application is launched, you can control badges number using the [ISN_
 
 ### Adding a Sound to the Notification Content
 
-If you want a local notification to play a sound when it is delivered, assign a value to the [`sound`](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) property of your [ISN_UNNotificationContent](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationcontent) object. You specify sounds using a [ISN_UNNotificationSound](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationsound) object, which lets you play either a custom sound or the default notification sound. Custom sounds must be added to the XCode project before they can be played. Use the IOS Native settings as shown on the screenshot below:
+If you want a local notification to play a sound when it is delivered, assign a value to the [`sound`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html#SA_iOS_UserNotifications_ISN_UNNotificationContent_Sound) property of your [ISN_UNNotificationContent](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationContent.html) object. You specify sounds using a [ISN_UNNotificationSound](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationSound.html) object, which lets you play either a custom sound or the default notification sound. Custom sounds must be added to the XCode project before they can be played. Use the IOS Native settings as shown on the screenshot below:
 
 ![SchedulingNotifications](https://user-images.githubusercontent.com/63166821/78609213-ed38a380-786a-11ea-91dd-1e37bcf76181.jpg)
 
@@ -124,7 +124,7 @@ When specifying custom sounds, specify only the filename of the sound file that 
 ```
 ### Scheduling Local Notifications for Delivery
 
-To schedule a local notification for delivery, create your [ISN_UNNotificationRequest](http://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationrequest) object and call the AddNotificationRequest method of [ISN_UNUserNotificationCenter](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter). The system schedules local notifications asynchronously, calling your callback block when scheduling is complete or when an error occurs. The code snippet below shows how to schedule a local notification for delivery. The code in this example completes the scheduling of the notification created in the previous chapter.
+To schedule a local notification for delivery, create your [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object and call the AddNotificationRequest method of [ISN_UNUserNotificationCenter](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html). The system schedules local notifications asynchronously, calling your callback block when scheduling is complete or when an error occurs. The code snippet below shows how to schedule a local notification for delivery. The code in this example completes the scheduling of the notification created in the previous chapter.
 ```csharp
     using SA.iOS.UserNotifications;
     ...
@@ -142,7 +142,7 @@ Scheduled local notifications remain active until they are unscheduled by the sy
 
 It's good practice to cancel all pending notifications once your app is launched and re-schedule new ones. By implementing this little trick, you can make sure that the user will not get notifications while your application running. There are several methods you can operate.
 
-If you need to remove already delivered notification. You may use the **RemoveDeliveredNotification(int Identifier)** method for that purpose:
+If you need to remove already delivered notification. You may use the [**RemoveDeliveredNotification(int Identifier)**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemoveDeliveredNotifications_System_String___) method for that purpose:
 ```csharp
     using SA.iOS.UserNotifications;;
     ...
@@ -160,7 +160,7 @@ Or you can remove all of the delivered notifications with the **RemoveAllDeliver
 
     ISN_UNUserNotificationCenter.RemoveAllDeliveredNotifications();
 ```
-To cancel an individual notification before it is delivered, or to cancel a repeating notification, call the **RemovePendingNotificationRequests** method of [ISN_UNUserNotificationCenter](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter). The notification being canceled must have an **identifier** assigned to its [ISN_UNNotificationRequest](http://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationrequest) object. use **RemovePendingNotification(int Identifier)** method
+To cancel an individual notification before it is delivered, or to cancel a repeating notification, call the **RemovePendingNotificationRequests** method of [ISN_UNUserNotificationCenter](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html). The notification being canceled must have an **identifier** assigned to its [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object. use [**RemovePendingNotification(int Identifier)**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemovePendingNotificationRequests_SA_iOS_UserNotifications_ISN_UNNotificationRequest___) method
 ```csharp
     using SA.iOS.UserNotifications;;
     ...
@@ -171,7 +171,7 @@ To cancel an individual notification before it is delivered, or to cancel a repe
     //or multiple ids
     ISN_UNUserNotificationCenter.RemovePendingNotificationRequests(10, 101, 504);
 ```
-To cancel all pending local notifications, regardless of whether they have a request identifier, call the **RemoveAllPendingNotificationRequests** method instead.
+To cancel all pending local notifications, regardless of whether they have a request identifier, call the [**RemoveAllPendingNotificationRequests**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemoveAllPendingNotificationRequests) method instead.
 ```csharp
     using SA.iOS.UserNotifications;;
     ...
