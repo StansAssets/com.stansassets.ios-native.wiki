@@ -18,7 +18,7 @@ Ther is just a few things you should know:
 
 ## Connecting to Payment Server
 
-Before you can start any purchase flow, you need to connect to the Apple Payment server. Also keep in mind, that an iPhone can be restricted from accessing the Apple App Store. For example, parents can restrict their children’s ability to purchase additional content. Your application should confirm that the user is allowed to authorize payments before adding a payment to the queue. Your application may also want to alter its behavior or appearance when the user is not allowed to authorize payments. You can check if a user is allowed to make payments with the **CanMakePayments** property.
+Before you can start any purchase flow, you need to connect to the Apple Payment server. Also keep in mind, that an iPhone can be restricted from accessing the Apple App Store. For example, parents can restrict their children’s ability to purchase additional content. Your application should confirm that the user is allowed to authorize payments before adding a payment to the queue. Your application may also want to alter its behavior or appearance when the user is not allowed to authorize payments. You can check if a user is allowed to make payments with the [**CanMakePayments**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_CanMakePayments) property.
 ```csharp
     using SA.iOS.StoreKit;
     ...
