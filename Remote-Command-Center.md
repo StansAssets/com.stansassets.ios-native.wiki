@@ -1,4 +1,4 @@
-The **ISN_MPRemoteCommandCenter** object that responds to remote control events sent by external accessories and system controls.
+The [**ISN_MPRemoteCommandCenter**](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPRemoteCommandCenter.html) object that responds to remote control events sent by external accessories and system controls.
 
 See the example how to listen for most popular events below:
 ```csharp
