@@ -1,4 +1,4 @@
-Create a new event with the [`EKEventStore.Instance.SaveEvent()`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html#SA_iOS_EventKit_ISN_EKEventStore_SaveEvent_System_String_DateTime_DateTime_Action_SA_iOS_EventKit_ISN_EKSaveResult__) method of the [`EKEventStore`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html) class.
+Create a new event with the [`ISN_EKEventStore.Instance.SaveEvent()`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html#SA_iOS_EventKit_ISN_EKEventStore_SaveEvent_System_String_DateTime_DateTime_Action_SA_iOS_EventKit_ISN_EKSaveResult__) method of the [`ISN_EKEventStore`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html) class.
 
 You can set some of the details include:
 
@@ -18,7 +18,7 @@ To add `recurrenceRules` parameter to your event you need to create new [`ISN_EK
 ```csharp
     ISN_RecurrenceRuleRequest recurrenceRule = new ISN_RecurrenceRuleRequest(ISN_RecurrenceFrequencies.Monthly, 2);
 ```
-Next to save event you need to call `EKEventStore.Instance.SaveEvent()` method:
+Next to save event you need to call [`ISN_EKEventStore.Instance.SaveEvent()`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html#SA_iOS_EventKit_ISN_EKEventStore_SaveEvent_System_String_DateTime_DateTime_Action_SA_iOS_EventKit_ISN_EKSaveResult__) method:
 ```csharp
     EKEventStore.Instance.SaveEvent("Test event", System.DateTime.Now, System.DateTime.Now, alarm, recurrenceRule, (request)=>
     {
