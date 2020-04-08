@@ -1,8 +1,8 @@
-Use **ISN_UIApplication.OpenURL** method to open the specified resource. If the specified URL scheme is handled by another app, iOS launches that app and passes the URL to it. To determine whether an app is installed that is capable of handling the URL, call the **ISN_UIApplication.CanOpenURL**. method before calling this one. Be sure to read the description of that method for an important note about registering the schemes you want to employ.
+Use [**ISN_UIApplication.OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) method to open the specified resource. If the specified URL scheme is handled by another app, iOS launches that app and passes the URL to it. To determine whether an app is installed that is capable of handling the URL, call the [**ISN_UIApplication.CanOpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_CanOpenURL_System_String_). method before calling this one. Be sure to read the description of that method for an important note about registering the schemes you want to employ.
 
 ## Open App Settings Page.
 
-The **OpenSettingsURLString** can be Used to create a URL that you can pass to the **ISN_UIApplication.OpenURL** method. When you open the URL built from this string, the system launches the Settings app and displays the app’s custom settings, if it has any. See the example below.
+The [**OpenSettingsURLString**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenSettingsURLString) can be Used to create a URL that you can pass to the [**ISN_UIApplication.OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) method. When you open the URL built from this string, the system launches the Settings app and displays the app’s custom settings, if it has any. See the example below.
 ```csharp
     using SA.iOS.UIKit;
     ...
@@ -24,4 +24,4 @@ You can also use iOS related system urls, there is plenty of predefined systems,
 ```
 ## Using URL Schemes
 
-The **OpenURL** also used with [URL Schemes](https://unionassets.com/ios-native-pro/url-queries-schemes-607) API.
+The [**OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) also used with [URL Schemes](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Using-URL-Schemes) API.
