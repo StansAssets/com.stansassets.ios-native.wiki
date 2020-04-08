@@ -1,4 +1,4 @@
-Create a new event with the `EKEventStore.Instance.SaveEvent()` method of the `EKEventStore` class.
+Create a new event with the [`EKEventStore.Instance.SaveEvent()`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html#SA_iOS_EventKit_ISN_EKEventStore_SaveEvent_System_String_DateTime_DateTime_Action_SA_iOS_EventKit_ISN_EKSaveResult__) method of the [`EKEventStore`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html) class.
 
 You can set some of the details include:
 
