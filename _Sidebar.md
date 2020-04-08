@@ -1,11 +1,9 @@
 #### About
-
 * [How to use IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro)
 * [How to update](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-update)
 * [Compatibility](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Compatibility)
 
-**Foundation**
-
+#### Foundation
 * [iCloud Key-Value Storage](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iCloud-Key-Value-Storage)
 * [BuildInfo](https://github.com/StansAssets/com.stansassets.ios-native/wiki/BuildInfo)
 * [Time Zone](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Time-Zone)
@@ -13,13 +11,11 @@
 * [Notification Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Notification-Center)
 * [Locale](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Locale)
 
-**AV Foundation**
-
+#### AV Foundation
 * [Camera Permission](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission)
 * [Audio Session](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Audio-Session)
 
-**Game Kit**
-
+#### Game Kit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started)
 * [Authentication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication)
 * [Game Center UI](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Game-Center-UI)
@@ -27,8 +23,7 @@
 * [Achievements](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Achievements)
 * [Saving A Game](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Saving-A-Game)
 
-**Store Kit**
-
+#### Store Kit
 * [iTunes Connect Setup](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iTunes-Connect-Setup)
 * [StoreKit Initialization](https://github.com/StansAssets/com.stansassets.ios-native/wiki/StoreKit-Initialization)
 * [Purchase flow](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Purchase-flow)
@@ -36,8 +31,7 @@
 * [Store Review Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Store-Review-Controller)
 * [Storefront API](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Storefront-API)
 
-**UIKit**
-
+#### UIKit
 * [UIApplication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIApplication)
 * [Date Time Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Date-Time-Picker)
 * [Calendar](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Calendar)
@@ -54,8 +48,7 @@
 * [Guided Access](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Guided-Access)
 * [Dark Mode](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Dark-Mode)
 
-**Social**
-
+#### Social
 * [Facebook](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Facebook)
 * [Twitter](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Twitter)
 * [Instagram](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Instagram)
@@ -64,76 +57,63 @@
 * [Text Message](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Text-Message)
 * [Default Sharing Dialog](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Default-Sharing-Dialog)
 
-**Replay Kit**
-
+#### Replay Kit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Replay-Kit))
 * [Capturing & Sharing](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Capturing-&-Sharing)
 
-**Contacts**
-
+#### Contacts
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Contacts))
 * [Contacts Store](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Contacts-Store)
 * [Contacts Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Contacts-Picker)
 
-**AVKit**
-
+#### AVKit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(AVKit))
 * [AVPlayerViewController](https://github.com/StansAssets/com.stansassets.ios-native/wiki/AVPlayerViewController)
 
-**Photos**
-
+#### Photos
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Photos))
 * [Photos Permissions](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions)
 
-**App Delegate**
-
+#### App Delegate
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(App-Delegate))
 * [System Events](https://github.com/StansAssets/com.stansassets.ios-native/wiki/System-Events)
 * [Force Touch Menu](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Force-Touch-Menu)
 * [External URL Calls](https://github.com/StansAssets/com.stansassets.ios-native/wiki/External-URL-Calls)
 * [Universal Links](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Universal-Links)
 
-**User Notifications**
-
+#### User Notifications
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(User-Notifications))
 * [Scheduling Notifications](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Scheduling-Notifications)
 * [Responding to Notification](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Responding-to-Notification)
 * [Remote Notifications](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Notifications)
 
-**MediaPlayer**
-
+####MediaPlayer
 * [Remote Command Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Command-Center)
 * [Music Player](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Music-Player)
 
-**XCode**
-
+####XCode
 * [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
 * [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
 
-**Knowledge Base**
-
+####Knowledge Base
 * [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
 
-**Core Location**
-
+####Core Location
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
 * [Availability](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Availability)
 * [Location Updates](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Updates)
 * [Location Delegate](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate)
 
-**AdSupport**
-
+####AdSupport
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(AdSupport))
 * [ASIdentifierManager API.](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ASIdentifierManager-API.)
 
-**EventKit**
-
+####EventKit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(EventKit))
 * [Accessing the Event Store](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Accessing-the-Event-Store)
 * [Events](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Events)
 * [Reminders](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Reminders)
 
-**Authentication Services**
-
+####Authentication Services
 * [Sign in with Apple](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Sign-in-with-Apple)
 
