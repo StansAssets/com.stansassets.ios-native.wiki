@@ -279,7 +279,7 @@ Invoke this method to verify the identity of the local player. Use the following
 
 7.  Generate a SHA-256 hash value for the buffer.
 
-8.  Using the public key downloaded in step 3, verify that the hash value generated in step 7 matches the `signature` parameter provided by the API.
+8.  Using the public key downloaded in step 3, verify that the hash value generated in step 7 matches the [`signature`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Signature) parameter provided by the API.
 
 If the generated and retrieved signatures match, the local player has been authenticated.
 
