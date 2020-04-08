@@ -6,7 +6,7 @@ When you add leaderboards to your game, you define what a score means in your ga
 
 To add leaderboards to your game, you need to take the following steps:
 
-1.  Before you add leaderboards, add code to [authenticate](https://unionassets.com/ios-native-pro/connecting-to-game-cneter-658) the local player.
+1.  Before you add leaderboards, add code to [authenticate](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication) the local player.
 2.  Decide how you want to use leaderboards in your game. You choose how many leaderboards to use and how each leaderboard interprets its score data. You are free to design a different scoring mechanism for each leaderboard. See [Leaderboards Require a Scoring Mechanism](https://unionassets.com/ios-native-pro/leaderboards-660#leaderboards-require-a-scoring-mechanism).
 3.  Go to iTunes Connect and configure the leaderboards for your game. For each leaderboard, you configure the kind of score recorded and how the score is formatted for display. Leaderboard formatting can be localized for different languages and regions. See [Working with Leaderboards in iTunes Connect](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Fdocumentation%2FNetworkingInternet%2FConceptual%2FGameKit_Guide%2FAchievements%2FAchievements.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40008304-CH7-SW10).
 4.  Add code to report scores to Game Center. See [Reporting Scores to Game Center](https://unionassets.com/ios-native-pro/leaderboards-660#reporting-scores-to-game-center).
