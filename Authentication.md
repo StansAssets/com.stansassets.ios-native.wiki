@@ -263,13 +263,13 @@ Invoke this method to verify the identity of the local player. Use the following
 
 6.  Concatenate into a data buffer the following information, in the order listed:
 
-    *   The `playerID` parameter in UTF-8 format
+    *   The [`playerID`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKPlayer.html#SA_iOS_GameKit_ISN_GKPlayer_PlayerID) parameter in UTF-8 format
 
     *   The `bundleID` parameter in UTF-8 format
 
-    *   The `timestamp` parameter in Big-Endian UInt-64 format
+    *   The [`timestamp`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Timestamp) parameter in Big-Endian UInt-64 format
 
-    *   The `salt` parameter
+    *   The [`salt`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Salt) parameter
 
 7.  Generate a SHA-256 hash value for the buffer.
 
