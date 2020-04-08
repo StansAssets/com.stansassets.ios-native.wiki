@@ -24,7 +24,7 @@ Today’s games are played on multiple devices depending on where the user happe
 
 It is up to you to decide how and when users can save a game. If you want your player’s to consider each action before performing that action, then you might want to only allow a single saved game file. However, if you don’t mind your players going back and trying different actions, then allow the player to name and create several different saved game files. In either case, it is up to you to create a save game mechanism for your app.
 
-After the player creates a newly saved game file, use the **SavedGame** method of [ISN_GKLocalPlayer](/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fapi-reference-656%23isn_gklocalplayer) class to save the game data to iCloud. If there is already a saved game object with the same name, the new saved game data overwrites the old saved game data. Otherwise, a new [ISN_GKSavedGame](/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fapi-reference-656%23isn_gksavedgame) object is created and saved.
+After the player creates a newly saved game file, use the [**SavedGame**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_SavedGame_System_String_System_Byte___Action_SA_iOS_GameKit_ISN_GKSavedGameSaveResult__) method of [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) class to save the game data to iCloud. If there is already a saved game object with the same name, the new saved game data overwrites the old saved game data. Otherwise, a new [ISN_GKSavedGame](https://unionassets.com/ios-native-pro/api-reference-656#isn_gksavedgame) object is created and saved.
 ```csharp
     using SA.IOSNative.GameKit;
     ...
@@ -41,7 +41,7 @@ After the player creates a newly saved game file, use the **SavedGame** method o
 ```
 ## Retrieving a saved game
 
-Players want to continue to play games they have saved, whether they saved the game on their current device or another device. To retrieve the list of games the player has saved from a device, your app calls the **FetchSavedGames** method to retrieve the list of games for the player. This method returns a list of [ISN_GKSavedGame](/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fapi-reference-656%23isn_gksavedgame) objects that contains the identifying information for each saved game. Before presenting the list of saved games to the player, you must ensure that none of the saved games have the same name. If more than one saved game has the same name, you must resolve the name conflict before you present the list of saved games to the player.
+Players want to continue to play games they have saved, whether they saved the game on their current device or another device. To retrieve the list of games the player has saved from a device, your app calls the [**FetchSavedGames**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_FetchSavedGames_Action_SA_iOS_GameKit_ISN_GKSavedGameFetchResult__) method to retrieve the list of games for the player. This method returns a list of [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) objects that contains the identifying information for each saved game. Before presenting the list of saved games to the player, you must ensure that none of the saved games have the same name. If more than one saved game has the same name, you must resolve the name conflict before you present the list of saved games to the player.
 ```csharp
     using SA.IOSNative.GameKit;
     ...
@@ -60,7 +60,7 @@ Players want to continue to play games they have saved, whether they saved the g
         }
     });
 ```
-After you have resolved any conflicts, present the list of saved games to the player, if applicable. The player then selects the saved game file they wish to continue playing. Call the **LoadGameData** method to retrieve the data associated with the [ISN_GKSavedGame](/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fapi-reference-656%23isn_gksavedgame) object chosen by the player.
+After you have resolved any conflicts, present the list of saved games to the player, if applicable. The player then selects the saved game file they wish to continue playing. Call the [**LoadGameData**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_LoadGameData_SA_iOS_GameKit_ISN_GKSavedGame_Action_SA_iOS_GameKit_ISN_GKSavedGameLoadResult__) method to retrieve the data associated with the [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) object chosen by the player.
 ```csharp
     using SA.IOSNative.GameKit;
     ...
@@ -79,7 +79,7 @@ After you have resolved any conflicts, present the list of saved games to the pl
 
 With users having multiple devices, it is not unusual for a player to be playing the same game on different devices at the same time. Because of this, it is possible to have multiple saved games with the same name and from different devices. It is up to your app to find any conflicting games and fix the conflict.
 
-After determining that there is a conflict between saved games, you need to create an array containing only the [ISN_GKSavedGame](/redirect?url=https%3A%2F%2Funionassets.com%2Fios-native-pro%2Fapi-reference-656%23isn_gksavedgame) objects for the conflicting games. You then send the array to the **ResolveConflictingSavedGames** method. This method resolves any saved game conflicts and modifies the array so that it does not contain any saved game conflicts.
+After determining that there is a conflict between saved games, you need to create an array containing only the [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) objects for the conflicting games. You then send the array to the [**ResolveConflictingSavedGames**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_ResolveConflictingSavedGames_List_System_String__System_Byte___Action_SA_iOS_GameKit_ISN_GKSavedGameFetchResult__) method. This method resolves any saved game conflicts and modifies the array so that it does not contain any saved game conflicts.
 ```csharp
     ISN_GKLocalPlayer.ResolveConflictingSavedGames(m_conflictedSavedGames, data, (ISN_GKSavedGameFetchResult result) => {
         if (result.IsSucceeded) {
