@@ -109,11 +109,11 @@ When you design a game that reports scores to Game Center, you should also consi
 
 ## Displaying the Standard Leaderboard
 
-In addition to sending scores to Game Center, you should also allow players to view scores within your game. The simplest way to do this is with a [ISN_GKGameCenterViewController](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKGameCenterViewController.html) object. You can adjust the behavior of a Game Center view controller so the initial content it displays is the leaderboard page. Configure the other properties to show the leaderboard page, displaying only scores earned in the last day. You then present the view controller. Display the view controller, as described in [Displaying Game Center User Interface Elements](https://unionassets.com/ios-native-pro/game-center-ui-661#leaderboards-page)
+In addition to sending scores to Game Center, you should also allow players to view scores within your game. The simplest way to do this is with a [ISN_GKGameCenterViewController](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKGameCenterViewController.html) object. You can adjust the behavior of a Game Center view controller so the initial content it displays is the leaderboard page. Configure the other properties to show the leaderboard page, displaying only scores earned in the last day. You then present the view controller. Display the view controller, as described in [Displaying Game Center User Interface Elements](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Game-Center-UI#leaderboards-page)
 
 ## Retrieving Score Data
 
-There are times when you want to retrieve score data from Game Center. The most common reason to download the score data is when you want to create a custom leaderboard user interface. Your game uses a [ISN_GKLeaderboard](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkleaderboard) object to retrieve score data. In this case, the leaderboard object represents a query on the data stored on Game Center. You set properties on the [ISN_GKLeaderboard](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkleaderboard) object to filter which scores are returned to your game, then tell the object to load the scores.
+There are times when you want to retrieve score data from Game Center. The most common reason to download the score data is when you want to create a custom leaderboard user interface. Your game uses a [ISN_GKLeaderboard](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLeaderboard.html) object to retrieve score data. In this case, the leaderboard object represents a query on the data stored on Game Center. You set properties on the [ISN_GKLeaderboard](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLeaderboard.html) object to filter which scores are returned to your game, then tell the object to load the scores.
 
 See the example how to query the leaderboard score:
 ```csharp
@@ -150,11 +150,11 @@ See the example how to query the leaderboard score:
 ```
 ## Extending Leaderboards Using Score Contexts
 
-Although the score and formatting system allows you to create interesting leaderboards, you may want to extend the leaderboard system to include other information specific to your game. You do this using _score contexts_. A [ISN_GKScore](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkscore)object has a **Context** property that holds a 64-bit integer. The value stored in this property is stored along with the score. Game Center doesn’t use this value at all, nor does it affect score formatting. Your game is free to use this integer to store whatever information you want.
+Although the score and formatting system allows you to create interesting leaderboards, you may want to extend the leaderboard system to include other information specific to your game. You do this using _score contexts_. A [ISN_GKScore](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html) object has a [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property that holds a 64-bit integer. The value stored in this property is stored along with the score. Game Center doesn’t use this value at all, nor does it affect score formatting. Your game is free to use this integer to store whatever information you want.
 
 Here are a few possibilities:
 
-*   You can use the **Context** property to store flags that provide additional content. For example, in a racing game, use the flags to store what kind of car the person completed the racetrack with. Then, in your own custom leaderboard user interface, you could display the appropriate car image next to each score.
+*   You can use the [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property to store flags that provide additional content. For example, in a racing game, use the flags to store what kind of car the person completed the racetrack with. Then, in your own custom leaderboard user interface, you could display the appropriate car image next to each score.
 
 *   Record the user’s actions and other data into a file. You then design your game engine to be able to replay the contents of that file. You store the file on your own server and use the context field as an index to reference the file. Your custom leaderboard user interface can then offer the ability to see exactly how someone earned the score.
 
