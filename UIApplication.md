@@ -39,7 +39,7 @@ A set of methods that are called in response to important events in the lifetime
 ```
 ## Open URL
 
-Attempts to open the resource at the specified URL asynchronously. Use this method to open the specified resource. If the specified URL scheme is handled by another app, iOS launches that app and passes the URL to it.To determine whether an app is installed that is capable of handling the URL, call the **CanOpenURL** method before calling this one. Be sure to read the description of that method for an important note about registering the schemes you want to employ.
+Attempts to open the resource at the specified URL asynchronously. Use this method to open the specified resource. If the specified URL scheme is handled by another app, iOS launches that app and passes the URL to it.To determine whether an app is installed that is capable of handling the URL, call the [**CanOpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_CanOpenURL_System_String_) method before calling this one. Be sure to read the description of that method for an important note about registering the schemes you want to employ.
 ```csharp
     using SA.iOS.UIKit;
     ...
@@ -59,7 +59,7 @@ Returns a Boolean value indicating whether or not the URL’s scheme can be hand
 ```
 ## Open Settings URL String
 
-Used to create a URL that you can pass to the **OpenURL** method. When you open the URL built from this string, the system launches the Settings app and displays the app’s custom settings, if it has any.
+Used to create a URL that you can pass to the [**OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) method. When you open the URL built from this string, the system launches the Settings app and displays the app’s custom settings, if it has any.
 ```csharp
     using SA.iOS.UIKit;
     ...
