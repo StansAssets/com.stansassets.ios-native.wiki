@@ -32,7 +32,7 @@ Here’s an example of the apple-app-site-association file:
 ```
 The “apps” key in the apple-app-site-association file must be present and its value must be an empty array.
 
-The value of the “appID” key is the team ID and the bundle ID joined with a period. The team ID appears on Organization Profile > Account Summary on Apple’s Developer Portal. When you enter the Member Center on [http://developer.apple.com](/redirect?url=http%3A%2F%2Fdeveloper.apple.com%2F), click your name on the top right and select “View Account”:
+The value of the “appID” key is the team ID and the bundle ID joined with a period. The team ID appears on Organization Profile > Account Summary on Apple’s Developer Portal. When you enter the Member Center on http://developer.apple.com/, click your name on the top right and select “View Account”:
 
 ![UniversalLinks](https://user-images.githubusercontent.com/63166821/78606018-44d41080-7865-11ea-8d87-d505c52c0c74.png)
 
@@ -76,7 +76,7 @@ Since IOS APP controllers (App Delegate) are started before Unity player, you ne
         Debug.Log("ALaunch Universal Link Detecetd: " + url);
     }
 ```
-To handle app restored from a background with Universal Link you need to subscribe to **OnContinueUserActivity** action.
+To handle app restored from a background with Universal Link you need to subscribe to [**OnContinueUserActivity**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplicationDelegate.html#SA_iOS_UIKit_ISN_UIApplicationDelegate_ContinueUserActivity) action.
 ```csharp
     namespace SA.iOS.UIKit 
     ...
