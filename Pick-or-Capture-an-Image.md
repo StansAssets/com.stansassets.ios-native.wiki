@@ -1,6 +1,6 @@
 **Warnign:** Please note that iOS Camera view does not support landscape orientation. So if your application/game is locked to the landscaper mode, your application may crash when attempting to present camera view:
 
-    Terminating app due to uncaught exception 'UIApplicationInvalidInterfaceOrientation', reason: 'Supported orientations has no common orientation with the application, and [CAMViewfinderViewController shouldAutorotate] is returning YES'
+Terminating app due to uncaught exception 'UIApplicationInvalidInterfaceOrientation', reason: 'Supported orientations has no common orientation with the application, and [CAMViewfinderViewController shouldAutorotate] is returning YES'
 
 The workaround is to allow all the orientations (or at least add one portrait option).
 
@@ -24,7 +24,7 @@ And once you are done with the camera, you can lock back to the landscape orient
 
 ### Image Capture Sample
 
-The samples below show how to quickly configure [ISN_UIImagePickerController](https://unionassets.com/ios-native-pro/uiimage-picker-controller-621) for common operations with an image.
+The samples below show how to quickly configure [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) for common operations with an image.
 
 ### Pick an Image from Photo Library
 ```csharp
@@ -75,9 +75,9 @@ The samples below show how to quickly configure [ISN_UIImagePickerController](ht
 ```
 ### Additional Options
 
-You can also define the **ModalPresentationStyle** if you like:
+You can also define the [**ModalPresentationStyle**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html#SA_iOS_UIKit_ISN_UIImagePickerController_ModalPresentationStyle) if you like:
 ```csharp
     ISN_UIImagePickerController picker = new ISN_UIImagePickerController();
     picker.ModalPresentationStyle = ISN_UIModalPresentationStyle.FullScreen;
 ```
-You can check the available styles [here](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Fdocumentation%2Fuikit%2Fuimodalpresentationstyle%3Flanguage%3Dobjc)
+You can check the available styles [here](https://developer.apple.com/documentation/uikit/uimodalpresentationstyle?language=objc)
