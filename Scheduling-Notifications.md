@@ -106,7 +106,7 @@ Use [`badge`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.IS
         //Check permissions request result here
     });
 ```
-Once your application is launched, you can control badges number using the [ISN_UIApplication.ApplicationBagesNumber](https://unionassets.com/ios-native-pro/applicationicon-badge-number-609)
+Once your application is launched, you can control badges number using the [ISN_UIApplication.ApplicationBagesNumber](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_ApplicationIconBadgeNumber)
 
 ### Adding a Sound to the Notification Content
 
