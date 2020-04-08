@@ -24,7 +24,7 @@ Before you can start any purchase flow, you need to connect to the Apple Payment
     ...
     bool canMakePayments = ISN_SKPaymentQueue.CanMakePayments;
 ```
-To Initializes the Store Kit with the set of previously defined products inside IOS Native Setting Window us the **Init** method. In case you want to define product via code, use the **RegisterProduct** method. You need to do this prior calling the **Init** method.
+To Initializes the Store Kit with the set of previously defined products inside IOS Native Setting Window us the [**Init**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_Init_Action_SA_iOS_StoreKit_ISN_SKInitResult__) method. In case you want to define product via code, use the [**RegisterProduct**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_RegisterProduct_SA_iOS_StoreKit_ISN_SKProduct_) method. You need to do this prior calling the [**Init**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html#SA_iOS_StoreKit_ISN_SKPaymentQueue_Init_Action_SA_iOS_StoreKit_ISN_SKInitResult__) method.
 
 Example how to define products via code:
 ```csharp
