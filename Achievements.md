@@ -8,11 +8,11 @@ When you add an achievement to your game, you configure how the achievement is g
 
 To add achievements to your game, you need to take the following steps:
 
-1.  Before you add achievements, add code to [authenticate](https://unionassets.com/ios-native-pro/connecting-to-game-cneter-658) the local player.
-2.  Design your game’s achievements. See [Designing an Achievement](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Fdocumentation%2FNetworkingInternet%2FConceptual%2FGameKit_Guide%2FAchievements%2FAchievements.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40008304-CH7-SW7).
-3.  Go to iTunes Connect and configure the achievements for your game. You provide all of the data needed to display achievements to the player. See [Configuring Achievements in iTunes Connect](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Fdocumentation%2FNetworkingInternet%2FConceptual%2FGameKit_Guide%2FAchievements%2FAchievements.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40008304-CH7-SW15).
-4.  Add code to report the local player’s progress to Game Center. By storing the progress on Game Center, you also make the player’s progress visible in the Game Center app. See [Reporting Achievement Progress to Game Center](https://unionassets.com/ios-native-pro/achievements-659#reporting-achievement-progress-to-game-center).
-5.  Add code to load the local player’s previous progress on achievements from Game Center. The local player’s progress should be loaded shortly after the player is successfully authenticated. See [Loading Achievement Progress](https://unionassets.com/ios-native-pro/achievements-659#loading-achievement-progress).
+1.  Before you add achievements, add code to [authenticate](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication) the local player.
+2.  Design your game’s achievements. See [Designing an Achievement](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/GameKit_Guide/Achievements/Achievements.html#//apple_ref/doc/uid/TP40008304-CH7-SW7).
+3.  Go to iTunes Connect and configure the achievements for your game. You provide all of the data needed to display achievements to the player. See [Configuring Achievements in iTunes Connect](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/GameKit_Guide/Achievements/Achievements.html#//apple_ref/doc/uid/TP40008304-CH7-SW15).
+4.  Add code to report the local player’s progress to Game Center. By storing the progress on Game Center, you also make the player’s progress visible in the Game Center app. See [Reporting Achievement Progress to Game Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Achievements#reporting-achievement-progress-to-game-center).
+5.  Add code to load the local player’s previous progress on achievements from Game Center. The local player’s progress should be loaded shortly after the player is successfully authenticated. See [Loading Achievement Progress](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Achievements#loading-achievement-progress).
 
 ## Reporting Achievement Progress to Game Center
 
@@ -22,7 +22,7 @@ Your game should report progress to Game Center whenever the player makes progre
 
 *   If a player has multiple devices, your game on another device can retrieve the player’s progress towards achievements.
 
-You store the a user’s progress towards an achievement using the **PercentComplete** property of [ISN_GKAchievement](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkachievement) object. When you report progress to Game Center, two things happen:
+You store the a user’s progress towards an achievement using the [**PercentComplete**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_PercentComplete) property of [ISN_GKAchievement](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html) object. When you report progress to Game Center, two things happen:
 
 *   If the achievement was previously hidden, it is revealed to the player. The achievement is revealed even if your player has made no actual progress on the achievement (a percentage of `0.0`).
 
@@ -56,7 +56,7 @@ See the example how to report a single achievement progress in a code snippet be
     	}
     });
 ```
-Whenever you need to submit more achievement updates at the same time, you may use the **ReportAchievements** method. Calling this method reports each of the achievements in the array Processing multiple achievements at once allows the entire operation to be processed more efficiently.
+Whenever you need to submit more achievement updates at the same time, you may use the [**ReportAchievements**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_ReportAchievements_List_SA_iOS_GameKit_ISN_GKAchievement__Action_SA_Result__) method. Calling this method reports each of the achievements in the array Processing multiple achievements at once allows the entire operation to be processed more efficiently.
 
 See the example below:
 ```csharp
@@ -80,7 +80,7 @@ See the example below:
 ```
 ## Loading Achievement Progress
 
-You load the local player’s current progress information from Game Center by calling the **LoadAchievements** method. If the operation completes successfully, it returns an array of [ISN_GKAchievement](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkachievement) objects, one object for each achievement your game previously reported progress for.
+You load the local player’s current progress information from Game Center by calling the [**LoadAchievements**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_LoadAchievements_Action_SA_iOS_GameKit_ISN_GKAchievementsResult__) method. If the operation completes successfully, it returns an array of [ISN_GKAchievement](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html) objects, one object for each achievement your game previously reported progress for.
 ```csharp
     using SA.iOS.GameKit;
     ...
@@ -99,7 +99,7 @@ You load the local player’s current progress information from Game Center by c
 ```
 ### Resetting Achievement Progress
 
-You may want to allow the player to reset their progress on achievements in your game. See **ResetAchievements** for information on how to reset the player’s progress.
+You may want to allow the player to reset their progress on achievements in your game. See [**ResetAchievements**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_ResetAchievements_Action_SA_Result__) for information on how to reset the player’s progress.
 
 When your game resets a player’s progress on achievements, all progress information is lost. Hidden achievements, if previously shown, are hidden again until your game reports progress on them. For example, if the only reason those achievements were originally hidden was that they were associated with an In-App Purchase, then you would reveal those achievements again.
 ```csharp
