@@ -43,9 +43,9 @@ You may also choose DateTime picker mode, the available modes are:
 ```
 Once you choose the mode, you can also customize the appearance of date time picker. Using the following properties.
 
-[**MinuteInterval -**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDateTimePicker.html#SA_iOS_UIKit_ISN_UIDateTimePicker_MinuteInterval) Use this property to set the interval displayed by the minute's wheel (for example, 15 minutes). The interval value must be evenly divided into 60; if it is not, the default value is used. The default and minimum values are 1; the maximum value is 30.
+[**MinuteInterval**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDateTimePicker.html#SA_iOS_UIKit_ISN_UIDateTimePicker_MinuteInterval) - Use this property to set the interval displayed by the minute's wheel (for example, 15 minutes). The interval value must be evenly divided into 60; if it is not, the default value is used. The default and minimum values are 1; the maximum value is 30.
 
-[**SetDate -**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDateTimePicker.html#SA_iOS_UIKit_ISN_UIDateTimePicker_SetDate_DateTime_) Sets the date to display in the date picker.
+[**SetDate**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDateTimePicker.html#SA_iOS_UIKit_ISN_UIDateTimePicker_SetDate_DateTime_) - Sets the date to display in the date picker.
 
 Here are more code samples for you.
 
