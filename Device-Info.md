@@ -1,4 +1,4 @@
-Use a [`ISN_UIDevice`](https://unionassets.com/ios-native-pro/api-reference-606#isn_uidevice) to get information about the device such as assigned name, device model, and operating-system name and version.
+Use a [`ISN_UIDevice`](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDevice.html) to get information about the device such as assigned name, device model, and operating-system name and version.
 
 This is how you may print basic device info:
 ```csharp
@@ -13,7 +13,7 @@ This is how you may print basic device info:
 ```
 ## User Interface Idiom
 
-For universal applications, you can use [UserInterfaceIdiom](https://unionassets.com/ios-native-pro/api-reference-606#isn_uidevice) property
+For universal applications, you can use [UserInterfaceIdiom](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDevice.html#SA_iOS_UIKit_ISN_UIDevice_UserInterfaceIdiom) property
 
 To tailor the behavior of your application for a specific type of device. For example, iPhone and iPad devices have different screen sizes, so you might want to create different views and controls based on the type of the current device.
 ```csharp
