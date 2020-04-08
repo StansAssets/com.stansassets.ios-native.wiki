@@ -16,13 +16,13 @@ iPhone apps can also specify their own custom URL scheme (for example, myapp://d
 *   To allow other apps (or even web pages) to call your app (and send data to it)
 *   To handle callbacks for custom authentication (such as OAuth) and third party API's
 
-The handlers for these schemes are fixed and cannot be changed. If your URL type includes a scheme that is identical to one defined by Apple, the Apple-provided app is launched instead of your app. For information about the schemes supported by apple, see _[Apple URL Scheme Reference](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Ffeaturedarticles%2FiPhoneURLScheme_Reference%2FIntroduction%2FIntroduction.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40007899)_.
+The handlers for these schemes are fixed and cannot be changed. If your URL type includes a scheme that is identical to one defined by Apple, the Apple-provided app is launched instead of your app. For information about the schemes supported by apple, see _[Apple URL Scheme Reference](https://developer.apple.com/library/content/featuredarticles/iPhoneURLScheme_Reference/Introduction/Introduction.html#//apple_ref/doc/uid/TP40007899)_.
 
 ## How to check programmatically if App is installed
 
 It's not possible to open or check if an app is installed by application bundle or Apple id. But you can operate with URL Schemes. If the app has registered a custom URL scheme, you can check if this scheme was registered on a current device and open this application by it's scheme.
 
-For example, [Facebook](https://unionassets.com/redirect?url=https%3A%2F%2Fitunes.apple.com%2Fus%2Fapp%2Ffacebook%2Fid284882215%3Fmt%3D8) app has **fb://** Custom URL Scheme. And here is an example how you can check if this scheme is registered on a current device.
+For example, [Facebook](https://itunes.apple.com/us/app/facebook/id284882215?mt=8) app has **fb://** Custom URL Scheme. And here is an example how you can check if this scheme is registered on a current device.
 ```csharp
     using SA.iOS.UIKit;
     ...
@@ -32,7 +32,7 @@ If the result is _TRUE,_ it means that application that supports this scheme is 
 
 ## Using URL Schemes to Communicate with Apps
 
-When you want to send data to an app that implements a custom URL scheme, create an appropriately formatted URL and call the [ISN_UIApplication.OpenURL](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiapplication) method of the app object. The [ISN_UIApplication.OpenURL](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiapplication) method launches the app with the registered scheme and passes your URL to it. At that point, control passes to the new app.
+When you want to send data to an app that implements a custom URL scheme, create an appropriately formatted URL and call the [ISN_UIApplication.OpenURL](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) method of the app object. The [ISN_UIApplication.OpenURL](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) method launches the app with the registered scheme and passes your URL to it. At that point, control passes to the new app.
 
 The following code fragment illustrates how one app can ask the Facebook app to open a feed page.
 ```csharp
@@ -53,7 +53,7 @@ For example here is a known Facebook app supported schemes:
 *   `fb://notes` – Open Facebook app to the Notes page.
 *   `fb://albums` – Open Facebook app to Photo Albums list.
 
-You can also find a lot more URL schemes supported by another app on the internet. We collected some of them in this [article](https://unionassets.com/ios-native-pro/launch-urls-for-popular-apps-608). You can also learn in a next article how to add URL scheme support by our app.
+You can also find a lot more URL schemes supported by another app on the internet. We collected some of them in this [article](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps). You can also learn in a next article how to add URL scheme support by our app.
 
 Here are some useful examples of predefined schemes:
 
@@ -69,11 +69,11 @@ Example:
 ```csharp
     ISN_UIApplication.OpenURL("tel:" + number);
 ```
-[Link for Apple documentation on the tel: url scheme](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fios%2Ffeaturedarticles%2FiPhoneURLScheme_Reference%2FPhoneLinks%2FPhoneLinks.html)
+[Link for Apple documentation on the tel: url scheme](https://developer.apple.com/library/ios/featuredarticles/iPhoneURLScheme_Reference/PhoneLinks/PhoneLinks.html)
 
 ## Registering URL Schemes
 
-For each URL scheme, you want your app to use with the [ISN_UIApplication.OpenURL](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiapplication) or [ISN_UIApplication.CanOpenURL](http://unionassets.com/ios-native-pro/api-reference-606#isn_uiapplication) method, you need to add scheme to the **_LSApplicationQueriesSchemes_** Array**.** Luckily, with the IOS Native Pro plugin you can do following 3 simple steps.
+For each URL scheme, you want your app to use with the [ISN_UIApplication.OpenURL](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_OpenURL_System_String_) or [ISN_UIApplication.CanOpenURL](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplication.html#SA_iOS_UIKit_ISN_UIApplication_CanOpenURL_System_String_) method, you need to add scheme to the **_LSApplicationQueriesSchemes_** Array**.** Luckily, with the IOS Native Pro plugin you can do following 3 simple steps.
 
 1.  Open an Editor Setting under: _Stan's Assets -> IOS Native Pro -> Settings_
 2.  Choose UIKit module.
@@ -84,4 +84,4 @@ For each URL scheme, you want your app to use with the [ISN_UIApplication.OpenUR
 
 ## Implementing Custom URL Schemes
 
-If your app can receive specially formatted URLs, you should register the corresponding URL schemes with the system. Apps often use custom URL schemes to vend services to other apps. For example, the Maps app supports URLs for displaying specific map locations. Learn how to manage such behavior with IOS Native Pro [in this article](https://unionassets.com/ios-native-pro/external-url-calls-642).
+If your app can receive specially formatted URLs, you should register the corresponding URL schemes with the system. Apps often use custom URL schemes to vend services to other apps. For example, the Maps app supports URLs for displaying specific map locations. Learn how to manage such behavior with IOS Native Pro [in this article](https://github.com/StansAssets/com.stansassets.ios-native/wiki/External-URL-Calls).
