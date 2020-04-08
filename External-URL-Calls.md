@@ -23,7 +23,7 @@ Since IOS APP controllers (App Delegate) is started before Unity player, you nee
 
 ### When the application in a background
 
-You also need to subscribe to the **OpenURL** event. In case the external URL request will be received while your app is running.
+You also need to subscribe to the [**OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplicationDelegate.html#SA_iOS_UIKit_ISN_UIApplicationDelegate_OpenURL) event. In case the external URL request will be received while your app is running.
 ```csharp
     namespace SA.iOS.UIKit 
     ...
