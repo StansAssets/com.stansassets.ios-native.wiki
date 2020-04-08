@@ -12,4 +12,4 @@ Contacts Picker allows the user to select one or more contacts (or their propert
         }
     });
 ```
-All loaded contacts will be represented as [ISN_CNContact](https://unionassets.com/ios-native-pro/api-reference-637#isn_cncontact) class instance. 
+All loaded contacts will be represented as [ISN_CNContact](https://api.stansassets.com/ios-native/SA.iOS.Contacts.ISN_CNContact.html) class instance. 
