@@ -1,12 +1,12 @@
 ### Before you begin
 
-*   Make sure That Social API is enabled under the [plugin editor settings](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features).
+*   Make sure That Social API is enabled under the [plugin editor settings](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro#manage-features).
 *   ![Facebook](https://user-images.githubusercontent.com/63166821/78598219-9aa1bc00-7857-11ea-83b5-a98219bb7ee3.png)
-*   Make sure, that [Texture2D](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTexture2D.html) you trying to share is [Readable](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html).
+*   Make sure, that [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html) you trying to share is [Readable](https://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html).
 
 ### Code Snippets
 
-The **ISN_UIActivityViewController** is a view controller that you use to offer standard services from your app.
+The [**ISN_UIActivityViewController**](https://api.stansassets.com/ios-native/SA.iOS.Social.ISN_UIActivityViewController.html) is a view controller that you use to offer standard services from your app.
 
 The system provides several standard services, such as copying items to the pasteboard, posting content to social media sites, sending items via email or SMS, and more. Apps can also define custom services.
 
@@ -14,9 +14,9 @@ Your app is responsible for configuring, presenting, and dismissing this view co
 
 The code snippet below will demonstrate how you configure and present the view controller. Few notes about the example below:
 
-*   Image to share that I will use in this example was retrieved via our custom screenshot tool the **SA_ScreenUtil**. But you may use any approach to get the [Readable](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html) [Texture2D](https://unionassets.com/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTexture2D.html) object you want to share.
+*   Image to share that I will use in this example was retrieved via our custom screenshot tool the **SA_ScreenUtil**. But you may use any approach to get the [Readable](https://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html) [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html) object you want to share.
 *   You may also add multiple images if you wish.
-*   Option to print an image or assign to contacts will be excluded. This is not a requirement, you may exclude any option you want, or not exclude any options at all. The system available options are listed with [ISN_UIActivityType](https://unionassets.com/ios-native-pro/default-sharing-dialog-653#isn_uiactivitytype) class.
+*   Option to print an image or assign to contacts will be excluded. This is not a requirement, you may exclude any option you want, or not exclude any options at all. The system available options are listed with [ISN_UIActivityType](https://api.stansassets.com/ios-native/SA.iOS.Social.ISN_UIActivityType.html) class.
 ```csharp
     using SA.iOS.Social;
     ...
@@ -56,7 +56,7 @@ The operation result will be similar to the picture below:
 
 ![DefaultSharingDialog](https://user-images.githubusercontent.com/63166821/78599148-4992c780-7859-11ea-9684-13402abfec49.png)
 
-### ISN_UIActivityType
+### [ISN_UIActivityType](https://api.stansassets.com/ios-native/SA.iOS.Social.ISN_UIActivityType.html)
 ```csharp
     using SA.iOS.Social
     ...
