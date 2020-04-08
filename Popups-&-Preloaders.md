@@ -1,4 +1,4 @@
-Use the [ISN_UIAlertController](https://unionassets.com/ios-native-pro/api-reference-606#isn_uialertcontroller) class o configure alerts and action sheets with the message that you want to display and the actions from which to choose. After configuring the alert controller with the actions and style you want, present it using the [Present](https://unionassets.com/ios-native-pro/api-reference-606#isn_uialertcontroller) method. UIKit displays alerts and action sheets modally over your app's content. In addition to displaying a message to a user, you can associate actions with your alert controller to give the user a way to respond. For each action, you add using the `[addAction](https://unionassets.com/ios-native-pro/api-reference-606#isn_uialertcontroller)` method, the alert controller configures a button with the action details. When the user taps that action, the alert controller executes the block you provided when creating the action object.
+Use the [ISN_UIAlertController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertController.html) class o configure alerts and action sheets with the message that you want to display and the actions from which to choose. After configuring the alert controller with the actions and style you want, present it using the [Present](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertController.html#SA_iOS_UIKit_ISN_UIAlertController_Present) method. UIKit displays alerts and action sheets modally over your app's content. In addition to displaying a message to a user, you can associate actions with your alert controller to give the user a way to respond. For each action, you add using the [`addAction`](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertController.html#SA_iOS_UIKit_ISN_UIAlertController_AddAction_SA_iOS_UIKit_ISN_UIAlertAction_) method, the alert controller configures a button with the action details. When the user taps that action, the alert controller executes the block you provided when creating the action object.
 
 The code listing below shows how to configure and present a simple alert message:
 ```csharp
@@ -12,7 +12,7 @@ The code listing below shows how to configure and present a simple alert message
     alert.AddAction(defaultAction);
     alert.Present();
 ```
-You may also add an icon to the **ISN_UIAlertAction** using the **SetImage** method see the example below:
+You may also add an icon to the [**ISN_UIAlertAction**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertAction.html) using the [**SetImage**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertAction.html#SA_iOS_UIKit_ISN_UIAlertAction_SetImage_Texture2D_) method see the example below:
 ```csharp
     ISN_UIAlertController alert = new ISN_UIAlertController("My Alert", "granted", ISN_UIAlertControllerStyle.Alert);
     ISN_UIAlertAction defaultAction = new ISN_UIAlertAction("Ok", ISN_UIAlertActionStyle.Default, () => {
@@ -26,7 +26,7 @@ You may also add an icon to the **ISN_UIAlertAction** using the **SetImage** met
     alert.AddAction(defaultAction);
     alert.Present();
 ```
-Please note that the **Texture2D** you provide as an icon has to be [readable](/redirect?url=https%3A%2F%2Fdocs.unity3d.com%2FScriptReference%2FTextureImporter-isReadable.html). The code result will look similar to a screenshot below:
+Please note that the [**Texture2D**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertAction.html#SA_iOS_UIKit_ISN_UIAlertAction_SetImage_Texture2D_) you provide as an icon has to be [readable](https://docs.unity3d.com/ScriptReference/TextureImporter-isReadable.html). The code result will look similar to a screenshot below:
 
 ![Popups Preloaders](https://user-images.githubusercontent.com/63166821/78595673-206f3880-7853-11ea-8734-69a4e56b4876.png)
 
@@ -52,9 +52,9 @@ Next snippet show's hot to make a simple dialog:
     alert.AddAction(noAction);
     alert.Present();
 ```
-Feel free to also use different actions styles from [ISN_UIAlertActionStyle](https://unionassets.com/ios-native-pro/api-reference-606#isn_uialertactionstyle) and alert styles [ISN_UIAlertControllerStyle](https://unionassets.com/ios-native-pro/api-reference-606#isn_uialertcontrollerstyle).
+Feel free to also use different actions styles from [ISN_UIAlertActionStyle](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertActionStyle.html) and alert styles [ISN_UIAlertControllerStyle](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIAlertControllerStyle.html).
 
-If you are looking for popup similar to a picture below, take a look at [Store Review Controller](https://unionassets.com/ios-native-pro/store-review-controller-631).
+If you are looking for popup similar to a picture below, take a look at [Store Review Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Store-Review-Controller).
 
 <img width="250" alt="Popups Preloaders2" src="https://user-images.githubusercontent.com/63166821/78595687-2402bf80-7853-11ea-97ab-09e358d0b2c4.png">
 
