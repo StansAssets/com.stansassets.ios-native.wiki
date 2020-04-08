@@ -95,7 +95,7 @@
 * [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
 * [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
 
-####Knowledge Base
+#### Knowledge Base
 * [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
 
 #### Core Location
