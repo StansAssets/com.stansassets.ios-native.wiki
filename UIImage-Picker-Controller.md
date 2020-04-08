@@ -1,8 +1,8 @@
-The[ISN_UIImagePickerController](http://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller) manages the system interfaces for taking pictures, recording movies, and choosing items from the user's media library.
+The [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) manages the system interfaces for taking pictures, recording movies, and choosing items from the user's media library.
 
-An image picker controller manages user interactions and delivers the results of those interactions. The role and appearance of an image picker controller depend on the [ISN_UIImagePickerControllerSourceType](http://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontrollersourcetype) you assign to it before you present it.
+An image picker controller manages user interactions and delivers the results of those interactions. The role and appearance of an image picker controller depend on the [ISN_UIImagePickerControllerSourceType](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerControllerSourceType.html) you assign to it before you present it.
 
-Before attemptingto use [ISN_UIImagePickerController](http://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller) it's recommended you call IsSourceTypeAvailable method to ensure that the desired source type is available. It returns a boolean value indicating whether the device supports picking media using the specified source type. Because media source may not be present or may be unavailable, devices may not always support all source types. For example, if you attempt to pick an image from the user’s library and the library is empty this method returns false. Similarly, if the camera is already in use, this method returns false.
+Before attemptingto use [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) it's recommended you call IsSourceTypeAvailable method to ensure that the desired source type is available. It returns a boolean value indicating whether the device supports picking media using the specified source type. Because media source may not be present or may be unavailable, devices may not always support all source types. For example, if you attempt to pick an image from the user’s library and the library is empty this method returns false. Similarly, if the camera is already in use, this method returns false.
 ```csharp
     using SA.iOS.UIKit;
     ...
@@ -25,7 +25,7 @@ This isn't required, but could a very good practice to do it, before proceeding 
 
 Before you start working with user photo library or camera, make sure user authorized your application access.
 
-Based on the source you use, you may want to check for [Camera](https://unionassets.com/ios-native-pro/camera-permission-757) or [Photos](https://unionassets.com/ios-native-pro/permissions-request-755) Permissions.
+Based on the source you use, you may want to check for [Camera](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission) or [Photos](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions) Permissions.
 
 ## Use Samples
 
@@ -35,13 +35,13 @@ First of all, let's create one:
 ```csharp
     var picker = new ISN_UIImagePickerController();
 ```
-Prior to running the picker interface, set **SourceType** property value to the desired source type. The source type you set must be [available](https://unionassets.com/ios-native-pro/uiimage-picker-controller-621) and an exception is thrown if it is not. If you change this property while the picker is visible, the picker interface changes to match the new value in this property. The various source types are listed in the [ISN_UIImagePickerControllerSourceType](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontrollersourcetype) enumeration. The default value is [ISN_UIImagePickerControllerSourceType.PhotoLibrary](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontrollersourcetype).
+Prior to running the picker interface, set [**SourceType**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html#SA_iOS_UIKit_ISN_UIImagePickerController_SourceType) property value to the desired source type. The source type you set must be [available](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIImage-Picker-Controller) and an exception is thrown if it is not. If you change this property while the picker is visible, the picker interface changes to match the new value in this property. The various source types are listed in the [ISN_UIImagePickerControllerSourceType](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerControllerSourceType.html) enumeration. The default value is [ISN_UIImagePickerControllerSourceType.PhotoLibrary](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerControllerSourceType.html#fields).
 ```csharp
     picker.SourceType = ISN_UIImagePickerControllerSourceType.Album;
 ```
-**Note:** With [ISN_UIImagePickerController](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller) you may set any picker source listed inside the [ISN_UIImagePickerControllerSourceType](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontrollersourcetype) enum.
+**Note:** With [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) you may set any picker source listed inside the [ISN_UIImagePickerControllerSourceType](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerControllerSourceType.html) enum.
 
-Depending on the media types you assign to this property, the picker displays a dedicated interface for still images or movies or a selection control that lets the user choose the picker interface. Before setting this property, check which media types are available by calling the [ISN_UIImagePickerController.GetAvailableMediaTypes](http://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller) method. If you set this property to an empty array, or to an array in which none of the media types is available for the current source, the system throws an exception.
+Depending on the media types you assign to this property, the picker displays a dedicated interface for still images or movies or a selection control that lets the user choose the picker interface. Before setting this property, check which media types are available by calling the [ISN_UIImagePickerController.GetAvailableMediaTypes](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html#SA_iOS_UIKit_ISN_UIImagePickerController_GetAvailableMediaTypes_SA_iOS_UIKit_ISN_UIImagePickerControllerSourceType_) method. If you set this property to an empty array, or to an array in which none of the media types is available for the current source, the system throws an exception.
 
 For example, if we okay to allow a user to select an image or video:
 ```csharp
@@ -82,9 +82,9 @@ Once picker configuration is done, we only need to present the picker instance a
         }
     });
 ```
-Check out another smaller samples for [ISN_UIImagePickerController](https://unionassets.com/ios-native-pro/api-reference-606#isn_uiimagepickercontroller)
+Check out another smaller samples for [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html)
 
-*   [Pick an Image from Photo Library](https://unionassets.com/ios-native-pro/get-image-or-video-from-albut-624#get-image-from-photo-library)
-*   [Capture an Image from Camera](https://unionassets.com/ios-native-pro/get-image-or-video-from-albut-624#capture-image-from-camera)
-*   [Pick a Video from Photo Library](https://unionassets.com/ios-native-pro/capture-image-from-camera-625#get-video-from-photo-library)
-*   [Capture a Video from Camera](https://unionassets.com/ios-native-pro/capture-image-from-camera-625#capture-video-from-camera)
+*   [Pick an Image from Photo Library](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-an-Image#pick-an-image-from-photo-library)
+*   [Capture an Image from Camera](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-an-Image#capture-an-image-from-camera)
+*   [Pick a Video from Photo Library](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-a-Video#pick-a-video-from-photo-library)
+*   [Capture a Video from Camera](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-a-Video#capture-a-video-from-camera)
