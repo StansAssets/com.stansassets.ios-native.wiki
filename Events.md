@@ -10,11 +10,11 @@ You can set some of the details include:
 
 *   The event’s recurrence rule, if it is a repeating event, with the `recurrenceRules` parameter.
 
-To add `alarm` parameter to your event you need to create new `ISN_AlarmDataRequest` and set there `dueDate` or `timeStamp` like this for example:
+To add `alarm` parameter to your event you need to create new [`ISN_EKAlarmDataRequest`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKAlarmDataRequest.html) and set there [`dueDate`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKAlarmDataRequest.html#SA_iOS_EventKit_ISN_EKAlarmDataRequest__ctor_DateTime_) or [`timeStamp`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKAlarmDataRequest.html#SA_iOS_EventKit_ISN_EKAlarmDataRequest__ctor_System_Int64_) like this for example:
 ```csharp
     ISN_AlarmDataRequest alarm = new ISN_AlarmDataRequest(System.DateTime.Now);
 ```
-To add `recurrenceRules` parameter to your event you need to create new `ISN_RecurrenceRuleRequest` and set there `frequency` and `interval` also you can set `endDate` like this for example:
+To add `recurrenceRules` parameter to your event you need to create new [`ISN_EKRecurrenceRuleRequest`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKRecurrenceRuleRequest.html) and set there `frequency` and `interval` also you can set `endDate` like this for example:
 ```csharp
     ISN_RecurrenceRuleRequest recurrenceRule = new ISN_RecurrenceRuleRequest(ISN_RecurrenceFrequencies.Monthly, 2);
 ```
@@ -32,4 +32,4 @@ Next to save event you need to call `EKEventStore.Instance.SaveEvent()` method:
         }
     });
 ```
-This request will return `ISN_EventKitSaveResult` object that contains `Identifier` of created event or error. You can use this Identifier for removing this event, to do this you need to call `EKEventStore.Instance.RemoveEvent()` method like this:
+This request will return [`ISN_EKSaveResult`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKSaveResult.html) object that contains [`Identifier`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKSaveResult.html#SA_iOS_EventKit_ISN_EKSaveResult_Identifier) of created event or error. You can use this Identifier for removing this event, to do this you need to call [`EKEventStore.Instance.RemoveEvent()`](https://api.stansassets.com/ios-native/SA.iOS.EventKit.ISN_EKEventStore.html#SA_iOS_EventKit_ISN_EKEventStore_RemoveEvent_System_String_Action_SA_Result__) method like this:
