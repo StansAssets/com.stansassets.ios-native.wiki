@@ -1,6 +1,6 @@
 You can ask users to rate and review your app at appropriate times throughout the user experience. Make the request when users are most likely to feel satisfaction with your app, such as when they’ve completed an action, level, or task. Make sure not to interrupt their activity.
 
-To give users an easy way to provide feedback on the App Store without leaving your app, use the [ISN_SKStoreReviewController](https://unionassets.com/ios-native-pro/api-reference-610#script-reference). You can prompt for ratings up to three times in a 365-day period. Users will submit a rating through the standardized prompt, and can authenticate with Touch ID to write and submit a review.
+To give users an easy way to provide feedback on the App Store without leaving your app, use the [ISN_SKStoreReviewController](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKStoreReviewController.html). You can prompt for ratings up to three times in a 365-day period. Users will submit a rating through the standardized prompt, and can authenticate with Touch ID to write and submit a review.
 
 Ensure that your support contact information is easy to find in your app and on your App Store product page. It gives users a direct way to reach you if they encounter difficulties, and gives you an opportunity to resolve negative experiences that may otherwise lead to poor reviews.
 
