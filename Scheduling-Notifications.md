@@ -153,14 +153,14 @@ If you need to remove already delivered notification. You may use the [**RemoveD
     //or multiple ids
     ISN_UNUserNotificationCenter.RemoveDeliveredNotifications(10, 101, 504);
 ```
-Or you can remove all of the delivered notifications with the **RemoveAllDeliveredNotifications** method.
+Or you can remove all of the delivered notifications with the [**RemoveAllDeliveredNotifications**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemoveAllDeliveredNotifications) method.
 ```csharp
     using SA.CrossPlatform.Notifications;
     ...
 
     ISN_UNUserNotificationCenter.RemoveAllDeliveredNotifications();
 ```
-To cancel an individual notification before it is delivered, or to cancel a repeating notification, call the **RemovePendingNotificationRequests** method of [ISN_UNUserNotificationCenter](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html). The notification being canceled must have an **identifier** assigned to its [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object. use [**RemovePendingNotification(int Identifier)**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemovePendingNotificationRequests_SA_iOS_UserNotifications_ISN_UNNotificationRequest___) method
+To cancel an individual notification before it is delivered, or to cancel a repeating notification, call the [**RemovePendingNotificationRequests**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemovePendingNotificationRequests_SA_iOS_UserNotifications_ISN_UNNotificationRequest___) method of [ISN_UNUserNotificationCenter](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html). The notification being canceled must have an [**identifier**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html#SA_iOS_UserNotifications_ISN_UNNotificationRequest_Identifier) assigned to its [ISN_UNNotificationRequest](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationRequest.html) object. use [**RemovePendingNotification(int Identifier)**](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RemovePendingNotificationRequests_SA_iOS_UserNotifications_ISN_UNNotificationRequest___) method
 ```csharp
     using SA.iOS.UserNotifications;;
     ...
