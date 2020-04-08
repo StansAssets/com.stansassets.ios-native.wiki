@@ -16,20 +16,20 @@ Remote notifications are appropriate when some or all of the app’s data is man
 
 ## Enable User Notifications Support
 
-When you are ready to add remove or local notifications to your application, activate the User Notifications framework, under the [IOS Native Editor window](https://unionassets.com/ios-native-pro/how-to-use-603#manage-features). See the image below:
+When you are ready to add remove or local notifications to your application, activate the User Notifications framework, under the [IOS Native Editor window](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro#manage-features). See the image below:
 
 <img width="500" alt="UserNotifications" src="https://user-images.githubusercontent.com/63166821/78607752-579c1480-7868-11ea-8a48-2e6bf6aaec0c.png">
 
 
-**Note:** Enabling User Notification, will also enable [App Delegate](https://unionassets.com/ios-native-pro/manual#app-delegate).
+**Note:** Enabling User Notification, will also enable App Delegate.
 
 ## Requesting Authorization to Interact with the User
 
 In iOS, tvOS, and watchOS, apps must have authorization to display alerts, play sounds, or badge the app’s icon in response to incoming notifications. Requesting authorization puts control of those interactions in the hands of the user, who can grant or deny your request. The user can also change the authorization settings for your app later in the system settings.
 
-To request authorization, call the [RequestAuthorization](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter) method of the [ISN_`UNUserNotificationCenter`](https://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter) class.
+To request authorization, call the [RequestAuthorization](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_RequestAuthorization_System_Int32_Action_SA_Result__) method of the [`ISN_UNUserNotificationCenter`](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html) class.
 
-If the local or remote notifications of your app interact with the user in any way, you must call this method to request authorization for those interactions. The first time your app ever calls the method, the system prompts the user to authorize the requested options. The user may respond by granting or denying authorization, and the system stores the user’s response so that subsequent calls to this method do not prompt the user again. The user may change the allowed interactions at any time. Use the [GetNotificationSettings](http://unionassets.com/ios-native-pro/api-reference-614#isn_unusernotificationcenter) method to determine what your app is allowed to do. After determining the authorization status, the user notification center object executes the block you provide in the **callback** parameter. Use that block to make any adjustments in your app. For example, if authorization was denied, you might notify a remote notification server not to send notifications to the user’s device. Always call this method before scheduling any local notifications and before registering with the Apple Push Notification Service. Typically, you call this method at launch time when configuring your app's notification support. However, you may call it at another time in your app's life cycle, providing that you call it before performing any other notification-related tasks.
+If the local or remote notifications of your app interact with the user in any way, you must call this method to request authorization for those interactions. The first time your app ever calls the method, the system prompts the user to authorize the requested options. The user may respond by granting or denying authorization, and the system stores the user’s response so that subsequent calls to this method do not prompt the user again. The user may change the allowed interactions at any time. Use the [GetNotificationSettings](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_GetNotificationSettings_Action_SA_iOS_UserNotifications_ISN_UNNotificationSettings__) method to determine what your app is allowed to do. After determining the authorization status, the user notification center object executes the block you provide in the **callback** parameter. Use that block to make any adjustments in your app. For example, if authorization was denied, you might notify a remote notification server not to send notifications to the user’s device. Always call this method before scheduling any local notifications and before registering with the Apple Push Notification Service. Typically, you call this method at launch time when configuring your app's notification support. However, you may call it at another time in your app's life cycle, providing that you call it before performing any other notification-related tasks.
 ```csharp
     using SA.iOS.UserNotifications;
     ...
@@ -47,6 +47,6 @@ Example of determining the authorization status:
         Debug.Log(setting.AuthorizationStatus.ToString());
     });
 ```
-The notification settings as represented as [ISN_UNNotificationSettings](https://unionassets.com/ios-native-pro/api-reference-614#isn_unnotificationsettings) object.
+The notification settings as represented as [ISN_UNNotificationSettings](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationSettings.html) object.
 
 Once your app is authorized, you may feel free to implement notifications you want.
