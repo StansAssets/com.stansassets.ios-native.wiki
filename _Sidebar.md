@@ -87,33 +87,33 @@
 * [Responding to Notification](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Responding-to-Notification)
 * [Remote Notifications](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Notifications)
 
-####MediaPlayer
+#### MediaPlayer
 * [Remote Command Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Command-Center)
 * [Music Player](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Music-Player)
 
-####XCode
+#### XCode
 * [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
 * [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
 
 ####Knowledge Base
 * [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
 
-####Core Location
+#### Core Location
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
 * [Availability](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Availability)
 * [Location Updates](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Updates)
 * [Location Delegate](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate)
 
-####AdSupport
+#### AdSupport
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(AdSupport))
 * [ASIdentifierManager API.](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ASIdentifierManager-API.)
 
-####EventKit
+#### EventKit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(EventKit))
 * [Accessing the Event Store](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Accessing-the-Event-Store)
 * [Events](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Events)
 * [Reminders](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Reminders)
 
-####Authentication Services
+#### Authentication Services
 * [Sign in with Apple](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Sign-in-with-Apple)
 
