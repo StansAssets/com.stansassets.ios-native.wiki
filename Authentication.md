@@ -108,6 +108,12 @@ So what should you do if the user specifically requested some GC related feature
 
 The only thing you can do is to show the dialog with the explanation that the user has to sing in the system GC application. You may also launch a setting app for the user and open it on the GC page (but that's app to you)
 
+
+
+
+
+
+
 **TL; DR;**
 
 User need to leave your application and sing using iOS settings app, or restart your app (fold/unfold would work as well)
@@ -265,7 +271,7 @@ Invoke this method to verify the identity of the local player. Use the following
 
     *   The [`playerID`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKPlayer.html#SA_iOS_GameKit_ISN_GKPlayer_PlayerID) parameter in UTF-8 format
 
-    *   The `bundleID` parameter in UTF-8 format
+    *   The [`bundleID`](https://developer.apple.com/documentation/appstoreconnectapi/bundle_ids) parameter in UTF-8 format
 
     *   The [`timestamp`](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKIdentityVerificationSignatureResult.html#SA_iOS_GameKit_ISN_GKIdentityVerificationSignatureResult_Timestamp) parameter in Big-Endian UInt-64 format
 
