@@ -7,10 +7,10 @@ When you add leaderboards to your game, you define what a score means in your ga
 To add leaderboards to your game, you need to take the following steps:
 
 1.  Before you add leaderboards, add code to [authenticate](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication) the local player.
-2.  Decide how you want to use leaderboards in your game. You choose how many leaderboards to use and how each leaderboard interprets its score data. You are free to design a different scoring mechanism for each leaderboard. See [Leaderboards Require a Scoring Mechanism](https://unionassets.com/ios-native-pro/leaderboards-660#leaderboards-require-a-scoring-mechanism).
-3.  Go to iTunes Connect and configure the leaderboards for your game. For each leaderboard, you configure the kind of score recorded and how the score is formatted for display. Leaderboard formatting can be localized for different languages and regions. See [Working with Leaderboards in iTunes Connect](/redirect?url=https%3A%2F%2Fdeveloper.apple.com%2Flibrary%2Fcontent%2Fdocumentation%2FNetworkingInternet%2FConceptual%2FGameKit_Guide%2FAchievements%2FAchievements.html%23%2F%2Fapple_ref%2Fdoc%2Fuid%2FTP40008304-CH7-SW10).
-4.  Add code to report scores to Game Center. See [Reporting Scores to Game Center](https://unionassets.com/ios-native-pro/leaderboards-660#reporting-scores-to-game-center).
-5.  Optionally, you can retrieve score data from Game Center and use it to create your own custom leaderboard user interface. See [Retrieving Score Data](https://unionassets.com/ios-native-pro/leaderboards-660#retrieving-score-data).
+2.  Decide how you want to use leaderboards in your game. You choose how many leaderboards to use and how each leaderboard interprets its score data. You are free to design a different scoring mechanism for each leaderboard. See [Leaderboards Require a Scoring Mechanism](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Leaderboards#leaderboards-require-a-scoring-mechanism).
+3.  Go to iTunes Connect and configure the leaderboards for your game. For each leaderboard, you configure the kind of score recorded and how the score is formatted for display. Leaderboard formatting can be localized for different languages and regions. See [Working with Leaderboards in iTunes Connect](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/GameKit_Guide/Achievements/Achievements.html#//apple_ref/doc/uid/TP40008304-CH7-SW10).
+4.  Add code to report scores to Game Center. See [Reporting Scores to Game Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Leaderboards#reporting-scores-to-game-center).
+5.  Optionally, you can retrieve score data from Game Center and use it to create your own custom leaderboard user interface. See [Retrieving Score Data](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Leaderboards#retrieving-score-data).
 
 ## Getting Leaderboards info
 
@@ -56,7 +56,7 @@ The initial value for the default leaderboard is the value you assign in iTunes 
 
 ## Reporting Scores to Game Center
 
-Your game transmits scores to Game Center by creating an array of [ISN_GKScore](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkscore) objects, whether you are reporting a single score or multiple scores. A score object has properties for the player that earned the score, the date and time the score was earned, the identifier for the leaderboard the score should be reported to, and the actual score that was earned. You allocate and initialize a new score object for each score, configure their properties, and then call the **ReportScores** method to send the data to Game Center.
+Your game transmits scores to Game Center by creating an array of [ISN_GKScore](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html) objects, whether you are reporting a single score or multiple scores. A score object has properties for the player that earned the score, the date and time the score was earned, the identifier for the leaderboard the score should be reported to, and the actual score that was earned. You allocate and initialize a new score object for each score, configure their properties, and then call the [**ReportScores**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_ReportScores_List_SA_iOS_GameKit_ISN_GKScore__Action_SA_Result__) method to send the data to Game Center.
 
 The score object is initialized with the leaderboard ID for the leaderboard it reports its score to and then your score reporting method sets the value property to the score the player earned. The leaderboard ID must be the identifier for a leaderboard you configured in iTunes Connect. The player who earned the score and the time the score was earned are set automatically when the score object was created. Scores are always reported for the local player.
 
@@ -76,7 +76,7 @@ Your game should create the score object and report the score to Game Center imm
         }
     });
 ```
-**Note:** The **Context** property is stored and returned to your game, but is otherwise ignored by Game Center. It allows your game to associate an arbitrary 64-bit unsigned integer value with the score data reported to Game Center. You decide how this integer value is interpreted by your game. For example, you might use the **Context** property to store flags that provide game-specific details about a player’s score, or you might use the context as a key to other data stored on the device or on your own server. The context is most useful when your game displays a custom leaderboard user interface.
+**Note:** The [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property is stored and returned to your game, but is otherwise ignored by Game Center. It allows your game to associate an arbitrary 64-bit unsigned integer value with the score data reported to Game Center. You decide how this integer value is interpreted by your game. For example, you might use the [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property to store flags that provide game-specific details about a player’s score, or you might use the context as a key to other data stored on the device or on your own server. The context is most useful when your game displays a custom leaderboard user interface.
 
 You may also submit the whole array of scores. see the example below:
 ```csharp
@@ -109,7 +109,7 @@ When you design a game that reports scores to Game Center, you should also consi
 
 ## Displaying the Standard Leaderboard
 
-In addition to sending scores to Game Center, you should also allow players to view scores within your game. The simplest way to do this is with a [ISN_GKGameCenterViewController](https://unionassets.com/ios-native-pro/api-reference-656#isn_gkgamecenterviewcontroller) object. You can adjust the behavior of a Game Center view controller so the initial content it displays is the leaderboard page. Configure the other properties to show the leaderboard page, displaying only scores earned in the last day. You then present the view controller. Display the view controller, as described in [Displaying Game Center User Interface Elements](https://unionassets.com/ios-native-pro/game-center-ui-661#leaderboards-page)
+In addition to sending scores to Game Center, you should also allow players to view scores within your game. The simplest way to do this is with a [ISN_GKGameCenterViewController](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKGameCenterViewController.html) object. You can adjust the behavior of a Game Center view controller so the initial content it displays is the leaderboard page. Configure the other properties to show the leaderboard page, displaying only scores earned in the last day. You then present the view controller. Display the view controller, as described in [Displaying Game Center User Interface Elements](https://unionassets.com/ios-native-pro/game-center-ui-661#leaderboards-page)
 
 ## Retrieving Score Data
 
