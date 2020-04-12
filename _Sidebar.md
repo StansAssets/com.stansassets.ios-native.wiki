@@ -1,10 +1,9 @@
 #### About
-* [How to use IOS Native Pro](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro)
-* [How to update](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-update)
+* [How to use](https://github.com/StansAssets/com.stansassets.ios-native/wiki/How-to-use-IOS-Native-Pro)
 * [Compatibility](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Compatibility)
 
 #### Foundation
-* [iCloud Key-Value Storage](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iCloud-Key-Value-Storage)
+* [iCloud Key-Value](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iCloud-Key-Value-Storage)
 * [BuildInfo](https://github.com/StansAssets/com.stansassets.ios-native/wiki/BuildInfo)
 * [Time Zone](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Time-Zone)
 * [Permissions](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Permissions)
@@ -36,10 +35,10 @@
 * [Date Time Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Date-Time-Picker)
 * [Calendar](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Calendar)
 * [Using URL Schemes](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Using-URL-Schemes)
-* [ApplicationIcon Badge Number](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ApplicationIcon-Badge-Number)
+* [App Badges Number](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ApplicationIcon-Badge-Number)
 * [Popups & Preloaders](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Popups-&-Preloaders)
 * [Device Info](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Device-Info)
-* [UIImage Picker Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIImage-Picker-Controller)
+* [UIImage Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIImage-Picker-Controller)
 * [Save to Camera Roll](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Save-to-Camera-Roll)
 * [Pick or Capture an Image](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-an-Image)
 * [Pick or Capture a Video](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-a-Video)
@@ -68,7 +67,7 @@
 
 #### AVKit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(AVKit))
-* [AVPlayerViewController](https://github.com/StansAssets/com.stansassets.ios-native/wiki/AVPlayerViewController)
+* [AVPlayer View](https://github.com/StansAssets/com.stansassets.ios-native/wiki/AVPlayerViewController)
 
 #### Photos
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Photos))
@@ -106,11 +105,11 @@
 
 #### AdSupport
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(AdSupport))
-* [ASIdentifierManager API.](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ASIdentifierManager-API.)
+* [ASIdentifierManager](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ASIdentifierManager-API.)
 
 #### EventKit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(EventKit))
-* [Accessing the Event Store](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Accessing-the-Event-Store)
+* [Event Store](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Accessing-the-Event-Store)
 * [Events](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Events)
 * [Reminders](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Reminders)
 
