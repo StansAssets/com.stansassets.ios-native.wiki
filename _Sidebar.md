@@ -30,7 +30,7 @@
 * [Store Review Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Store-Review-Controller)
 * [Storefront API](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Storefront-API)
 
-#### UIKit
+#### UI Kit
 * [UIApplication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIApplication)
 * [Date Time Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Date-Time-Picker)
 * [Calendar](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Calendar)
@@ -94,9 +94,6 @@
 * [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
 * [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
 
-#### Knowledge Base
-* [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
-
 #### Core Location
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
 * [Availability](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Availability)
@@ -116,3 +113,5 @@
 #### Authentication Services
 * [Sign in with Apple](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Sign-in-with-Apple)
 
+#### Knowledge Base
+* [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
