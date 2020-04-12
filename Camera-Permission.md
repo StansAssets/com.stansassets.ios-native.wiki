@@ -2,23 +2,24 @@ Camera usage always requires explicit permission from the user. Your app must pr
 
 The following code snippet requests the user’s camera permission.
 ```csharp
-    using SA.iOS.AVFoundation;
-    ...
-    ISN_AVCaptureDevice.RequestAccess(ISN_AVMediaType.Video, (status) => {
-        if(status == ISN_AVAuthorizationStatus.Authorized) {
-            Debug.Log("user has granted camera permission");
-        } else {
-        	Debug.Log("uAVMediaType.Video Permission declined");
-        }
-    });
+using SA.iOS.AVFoundation;
+...
+ISN_AVCaptureDevice.RequestAccess(ISN_AVMediaType.Video, (status) => {
+    if(status == ISN_AVAuthorizationStatus.Authorized) {
+        Debug.Log("user has granted camera permission");
+    } else {
+    	Debug.Log("uAVMediaType.Video Permission declined");
+    }
+});
 ```
 You can always check current authorization status as shown on a snippet below:
 ```csharp
-    using SA.iOS.AVFoundation;
-    ...
-    ISN_AVAuthorizationStatus status;
-    status = ISN_AVCaptureDevice.GetAuthorizationStatus(ISN_AVMediaType.Video);
-    Debug.Log("Camera Authorization Status: " + status);
+using SA.iOS.AVFoundation;
+...
+
+ISN_AVAuthorizationStatus status;
+status = ISN_AVCaptureDevice.GetAuthorizationStatus(ISN_AVMediaType.Video);
+Debug.Log("Camera Authorization Status: " + status);
 ```
 The **NSCameraUsageDescription** canbe provided with the IOS Native Settings editor. See the picture below:
 
