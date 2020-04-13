@@ -90,10 +90,6 @@
 * [Remote Command Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Command-Center)
 * [Music Player](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Music-Player)
 
-#### XCode
-* [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
-* [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
-
 #### Core Location
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
 * [Availability](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Availability)
@@ -112,6 +108,10 @@
 
 #### Authentication Services
 * [Sign in with Apple](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Sign-in-with-Apple)
+
+#### XCode
+* [Overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Overview)
+* [Entitlements File](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Entitlements-File)
 
 #### Knowledge Base
 * [Launch URLs for Popular Apps](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Launch-URLs-for-Popular-Apps)
