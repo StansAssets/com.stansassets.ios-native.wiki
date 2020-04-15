@@ -30,49 +30,49 @@ Make sure that AuthenticationServices is enabled in the plugin settings before y
 
 Code snippet how to start sign-in flow below. You can begin sing-in as soon as the user clicks on the sing in button in your app.
 ```csharp
-    using SA.iOS.UIKit;
-    using SA.iOS.AuthenticationServices;
-    ...
+using SA.iOS.UIKit;
+using SA.iOS.AuthenticationServices;
+...
 
-    var provider = new ISN_ASAuthorizationAppleIDProvider();
-    var request = provider.CreateRequest();
+var provider = new ISN_ASAuthorizationAppleIDProvider();
+var request = provider.CreateRequest();
 
-    var requests = new ISN_ASAuthorizationRequest[] { request };
-    var authorizationController = new ISN_ASAuthorizationController(requests);
+var requests = new ISN_ASAuthorizationRequest[] { request };
+var authorizationController = new ISN_ASAuthorizationController(requests);
 
-    var @delegate = new AuthorizationDelegateExample();
-    authorizationController.SetDelegate(@delegate);
-    authorizationController.PerformRequests();
+var @delegate = new AuthorizationDelegateExample();
+authorizationController.SetDelegate(@delegate);
+authorizationController.PerformRequests();
 ```
 The result delivered into the delegate you set to [**ISN_ASAuthorizationController**](https://api.stansassets.com/ios-native/SA.iOS.AuthenticationServices.ISN_ASAuthorizationController.html). Here is [**AuthorizationDelegateExample**](https://api.stansassets.com/ios-native/SA.iOS.AuthenticationServices.ISN_IASAuthorizationControllerDelegate.html) class implementation that was used as a delegate instance in the previous snippet.
 ```csharp
-    using SA.Foundation.Templates;
-    using SA.iOS.AuthenticationServices;
-    using UnityEngine;
+using SA.Foundation.Templates;
+using SA.iOS.AuthenticationServices;
+using UnityEngine;
 
-    public class AuthorizationDelegateExample : ISN_IASAuthorizationControllerDelegate
+public class AuthorizationDelegateExample : ISN_IASAuthorizationControllerDelegate
+{
+    public void DidCompleteWithAuthorization(ISN_ASAuthorizationAppleIDCredential credential)
     {
-        public void DidCompleteWithAuthorization(ISN_ASAuthorizationAppleIDCredential credential)
-        {
-            Debug.LogError("Apple Sing In Completed: ");
-            Debug.Log("credential.User: " + credential.User);
-            Debug.Log("credential.Email: " + credential.Email);
-            Debug.Log("credential.State: " + credential.State);
+        Debug.LogError("Apple Sing In Completed: ");
+        Debug.Log("credential.User: " + credential.User);
+        Debug.Log("credential.Email: " + credential.Email);
+        Debug.Log("credential.State: " + credential.State);
 
-            Debug.Log("credential.AuthorizationCode: " + credential.AuthorizationCode);
-            Debug.Log("credential.IdentityToken: " + credential.IdentityToken);
+        Debug.Log("credential.AuthorizationCode: " + credential.AuthorizationCode);
+        Debug.Log("credential.IdentityToken: " + credential.IdentityToken);
 
-            Debug.Log("credential.FullName.Nickname: " + credential.FullName.Nickname);
-            Debug.Log("credential.FullName.FamilyName: " + credential.FullName.FamilyName);
-            Debug.Log("credential.FullName.GivenName: " + credential.FullName.GivenName);
-            Debug.Log("credential.FullName.MiddleName: " + credential.FullName.MiddleName);
-            Debug.Log("credential.FullName.NamePrefix: " + credential.FullName.NamePrefix);
-            Debug.Log("credential.FullName.NameSuffix: " + credential.FullName.NameSuffix);
-        }
-
-        public void DidCompleteWithError(SA_Error error)
-        {
-            Debug.LogError("Apple Sing In Failed: " + error.FullMessage);
-        }
+        Debug.Log("credential.FullName.Nickname: " + credential.FullName.Nickname);
+        Debug.Log("credential.FullName.FamilyName: " + credential.FullName.FamilyName);
+        Debug.Log("credential.FullName.GivenName: " + credential.FullName.GivenName);
+        Debug.Log("credential.FullName.MiddleName: " + credential.FullName.MiddleName);
+        Debug.Log("credential.FullName.NamePrefix: " + credential.FullName.NamePrefix);
+        Debug.Log("credential.FullName.NameSuffix: " + credential.FullName.NameSuffix);
     }
+
+    public void DidCompleteWithError(SA_Error error)
+    {
+        Debug.LogError("Apple Sing In Failed: " + error.FullMessage);
+    }
+}
 ```
