@@ -22,23 +22,23 @@ To start a Guided Access session, follow these steps:
 
 The IOS Native plugin allows to check if Guided Access was enabled or not as showed with the code snippet below.
 ```csharp
-    using SA.iOS.UIKit;
-    ...
+using SA.iOS.UIKit;
+...
 
-    if(ISN_Accessibility.UIAccessibilityIsGuidedAccessEnabled) {
-    	Debug.Log("Guided Access Enabled");
-    } else {
-    	Debug.Log("Guided Access Disabled");
-    }
+if(ISN_Accessibility.UIAccessibilityIsGuidedAccessEnabled) {
+    Debug.Log("Guided Access Enabled");
+} else {
+    Debug.Log("Guided Access Disabled");
+}
 ```
 if Guided Access is Enabled, you can start/stop Guided Access Session:
 ```csharp
-    using SA.iOS.UIKit;
-    ...
+using SA.iOS.UIKit;
+...
 
-    bool enabled = true;
-    ISN_Accessibility.UIAccessibilityRequestGuidedAccessSession(enabled, result =>
-    {
-        Debug.Log("Guided Access Session Request Result: " + result.IsSucceeded);
-    });
+bool enabled = true;
+ISN_Accessibility.UIAccessibilityRequestGuidedAccessSession(enabled, result =>
+{
+    Debug.Log("Guided Access Session Request Result: " + result.IsSucceeded);
+});
 ```
