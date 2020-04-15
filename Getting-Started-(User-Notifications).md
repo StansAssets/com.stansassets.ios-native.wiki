@@ -31,21 +31,21 @@ To request authorization, call the [RequestAuthorization](https://api.stansasset
 
 If the local or remote notifications of your app interact with the user in any way, you must call this method to request authorization for those interactions. The first time your app ever calls the method, the system prompts the user to authorize the requested options. The user may respond by granting or denying authorization, and the system stores the user’s response so that subsequent calls to this method do not prompt the user again. The user may change the allowed interactions at any time. Use the [GetNotificationSettings](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNUserNotificationCenter.html#SA_iOS_UserNotifications_ISN_UNUserNotificationCenter_GetNotificationSettings_Action_SA_iOS_UserNotifications_ISN_UNNotificationSettings__) method to determine what your app is allowed to do. After determining the authorization status, the user notification center object executes the block you provide in the **callback** parameter. Use that block to make any adjustments in your app. For example, if authorization was denied, you might notify a remote notification server not to send notifications to the user’s device. Always call this method before scheduling any local notifications and before registering with the Apple Push Notification Service. Typically, you call this method at launch time when configuring your app's notification support. However, you may call it at another time in your app's life cycle, providing that you call it before performing any other notification-related tasks.
 ```csharp
-    using SA.iOS.UserNotifications;
-    ...
-    int options = ISN_UNAuthorizationOptions.Alert | ISN_UNAuthorizationOptions.Sound;
-    ISN_UNUserNotificationCenter.RequestAuthorization(options, (result) => {
-        Debug.Log("RequestAuthorization: " + result.IsSucceeded);
-    });
+using SA.iOS.UserNotifications;
+...
+int options = ISN_UNAuthorizationOptions.Alert | ISN_UNAuthorizationOptions.Sound;
+ISN_UNUserNotificationCenter.RequestAuthorization(options, (result) => {
+    Debug.Log("RequestAuthorization: " + result.IsSucceeded);
+});
 ```
 Example of determining the authorization status:
 ```csharp
-    using SA.iOS.UserNotifications;
-    ...
-    ISN_UNUserNotificationCenter.GetNotificationSettings((setting) => {
-        Debug.Log("Notification Settings:");
-        Debug.Log(setting.AuthorizationStatus.ToString());
-    });
+using SA.iOS.UserNotifications;
+...
+ISN_UNUserNotificationCenter.GetNotificationSettings((setting) => {
+    Debug.Log("Notification Settings:");
+    Debug.Log(setting.AuthorizationStatus.ToString());
+});
 ```
 The notification settings as represented as [ISN_UNNotificationSettings](https://api.stansassets.com/ios-native/SA.iOS.UserNotifications.ISN_UNNotificationSettings.html) object.
 
