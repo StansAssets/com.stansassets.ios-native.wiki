@@ -14,21 +14,21 @@ When the app is installed or updated, iOS will check which websites are acceptab
 
 Here’s an example of the apple-app-site-association file:
 ```csharp
-    {
-        “applinks”: {
-            “apps”: [],
-            “details”: [
-                {
-                    “appID”: “9JA89QQLNQ.com.my.bundle.id“,
-                    “paths”: [ “/myPath1”, “/myPath2/*” ]
-                },
-                {
-                    “appID”: “TeamID.BundleID2”,
-                    “paths”: [ “*” ]
-                }
-            ]
-        }
+{
+    “applinks”: {
+        “apps”: [],
+        “details”: [
+            {
+                “appID”: “9JA89QQLNQ.com.my.bundle.id“,
+                “paths”: [ “/myPath1”, “/myPath2/*” ]
+            },
+            {
+                “appID”: “TeamID.BundleID2”,
+                “paths”: [ “*” ]
+            }
+        ]
     }
+}
 ```
 The “apps” key in the apple-app-site-association file must be present and its value must be an empty array.
 
@@ -69,20 +69,20 @@ Open Settings: _Stan's Assets -> iOS -> Services -> App delegate -> On_
 
 Since IOS APP controllers (App Delegate) are started before Unity player, you need to check if an app was launched by a Universal Link. See the code snippet below:
 ```csharp
-    namespace SA.iOS.UIKit 
-    ...
-    string url = ISN_UIApplication.ApplicationDelegate.GetLaunchUniversalLink();
-    if(!string.IsNullOrEmpty(url)) {
-        Debug.Log("ALaunch Universal Link Detecetd: " + url);
-    }
+namespace SA.iOS.UIKit 
+...
+string url = ISN_UIApplication.ApplicationDelegate.GetLaunchUniversalLink();
+if(!string.IsNullOrEmpty(url)) {
+    Debug.Log("ALaunch Universal Link Detecetd: " + url);
+}
 ```
 To handle app restored from a background with Universal Link you need to subscribe to [**OnContinueUserActivity**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplicationDelegate.html#SA_iOS_UIKit_ISN_UIApplicationDelegate_ContinueUserActivity) action.
 ```csharp
-    namespace SA.iOS.UIKit 
-    ...
-    ISN_UIApplication.ApplicationDelegate.ContinueUserActivity.AddListener((string url) => {
-        Debug.Log("Universal Link Detecetd: " + url);
-    });
+namespace SA.iOS.UIKit 
+...
+ISN_UIApplication.ApplicationDelegate.ContinueUserActivity.AddListener((string url) => {
+    Debug.Log("Universal Link Detecetd: " + url);
+});
 ```
 ### Testing
 
