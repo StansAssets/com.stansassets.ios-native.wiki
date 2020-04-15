@@ -2,12 +2,12 @@ You can obtain build version and number using the [ISN_NSBundle](https://api.sta
 
 See the code snippet below:
 ```csharp
-    SA.iOS.Foundation
-    ...
+SA.iOS.Foundation
+...
 
-    ISN_NSBuildInfo buildInfo = ISN_NSBundle.BuildInfo;
-    Debug.Log("AppVersion: " + buildInfo.AppVersion);
-    Debug.Log("BuildNumber: " + buildInfo.BuildNumber);
+ISN_NSBuildInfo buildInfo = ISN_NSBundle.BuildInfo;
+Debug.Log("AppVersion: " + buildInfo.AppVersion);
+Debug.Log("BuildNumber: " + buildInfo.BuildNumber);
 ```
 ## App Environment
 
@@ -15,7 +15,7 @@ In case you need to know if your app was downloaded by a real user from App Stor
 
 This may be useful, for example, when you add to your testers some "extra gold" so it will be much easier for them to test your app. The code snippet below shows how to check the app environment:
 ```csharp
-    if (ISN_NSBundle.IsRunningInAppStoreEnvironment) {
-        Debug.Log("This app was downloaded from an AppStore");
-    }
+if (ISN_NSBundle.IsRunningInAppStoreEnvironment) {
+    Debug.Log("This app was downloaded from an AppStore");
+}
 ```
