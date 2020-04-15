@@ -39,17 +39,17 @@ Each time your app launches, it must register with APNs. The methods to use diff
 
 See the code snippets showing these steps:
 ```csharp
-    using SA.iOS.UIKit;
-    ...
-    ISN_UIApplication.RegisterForRemoteNotifications();
-    ISN_UIApplication.ApplicationDelegate.DidRegisterForRemoteNotifications.AddListener((result) => {
-        if(result.IsSucceeded) {
-            var token = result.DeviceTokenUTF8;
-            Debug.Log("ANS token string:" + token);
-        } else {
-            Debug.Log("Error: " + result.Error.Message);
-        }
-    });
+using SA.iOS.UIKit;
+...
+ISN_UIApplication.RegisterForRemoteNotifications();
+ISN_UIApplication.ApplicationDelegate.DidRegisterForRemoteNotifications.AddListener((result) => {
+    if(result.IsSucceeded) {
+        var token = result.DeviceTokenUTF8;
+        Debug.Log("ANS token string:" + token);
+    } else {
+        Debug.Log("Error: " + result.Error.Message);
+    }
+});
 ```
 An app-specific device token is globally unique and identifies one app-device combination. Upon receiving a device token from APNs in your app, it is your responsibility to open a network connection to your provider. It is also your responsibility, in your app, to forward then the device token along with any other relevant data you want to send to the provider. When the provider later sends remote notification requests to APNs, it must include the device token, along with the notification payload. For more on this, see [APNs Overview](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html#//apple_ref/doc/uid/TP40008194-CH8-SW1).
 
