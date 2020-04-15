@@ -8,9 +8,9 @@ If your app uses notifications extensively, you may want to create and post to y
 
 The code snippet below shows how to get an instance of the default notification center:
 ```csharp
-    using SA.iOS.Foundation;
-    ...
-    var center = ISN_NSNotificationCenter.DefaultCenter;
+using SA.iOS.Foundation;
+...
+var center = ISN_NSNotificationCenter.DefaultCenter;
 ```
 ## Add Observer
 
@@ -20,14 +20,14 @@ The name of the notification for which to register the observer; that is, only n
 
 For example, here how can I subscribe to the media player playback notifications:
 ```csharp
-    using SA.iOS.Foundation;
-    using SA.iOS.MediaPlayer;
-    ...
+using SA.iOS.Foundation;
+using SA.iOS.MediaPlayer;
+...
 
-    var center = ISN_NSNotificationCenter.DefaultCenter;
-    center.AddObserverForName(ISN_MPMusicPlayerController.NowPlayingItemDidChange, 
-        (ISN_NSNotification notification) => {
-            UpdatePlayerStateUI();
-            Debug.Log("MusicPlayer Now Playing Item Did Change");
-    });
+var center = ISN_NSNotificationCenter.DefaultCenter;
+center.AddObserverForName(ISN_MPMusicPlayerController.NowPlayingItemDidChange, 
+    (ISN_NSNotification notification) => {
+        UpdatePlayerStateUI();
+        Debug.Log("MusicPlayer Now Playing Item Did Change");
+});
 ```
