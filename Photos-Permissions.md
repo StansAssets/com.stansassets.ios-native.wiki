@@ -4,23 +4,23 @@ Accessing the Photos library always requires explicit permission from the user. 
 
 The following code snippet requests the user’s photo library permission.
 ```csharp
-    using SA.iOS.Photos;
-    ...
-    ISN_PHPhotoLibrary.RequestAuthorization((status) => {
-        if(status == ISN_PHAuthorizationStatus.Authorized) {
-            Debug.Log("Permission granted");
-        } else {
-            Debug.Log("Permission denied");
-        }
-    });
+using SA.iOS.Photos;
+...
+ISN_PHPhotoLibrary.RequestAuthorization((status) => {
+    if(status == ISN_PHAuthorizationStatus.Authorized) {
+        Debug.Log("Permission granted");
+    } else {
+        Debug.Log("Permission denied");
+    }
+});
 ```
 You can always check current authorization status as shown on a snippet below:
 ```csharp
-    using SA.iOS.Photos;
-    ...
-    ISN_PHAuthorizationStatus status;
-    status = ISN_PHPhotoLibrary.AuthorizationStatus;
-    Debug.Log("Photo Library Authorization Status: " + status);
+using SA.iOS.Photos;
+...
+ISN_PHAuthorizationStatus status;
+status = ISN_PHPhotoLibrary.AuthorizationStatus;
+Debug.Log("Photo Library Authorization Status: " + status);
 ```
 The **NSPhotoLibraryUsageDescription** canbe provided with the IOS Native Settings editor. See the picture below:
 
