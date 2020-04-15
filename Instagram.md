@@ -9,23 +9,23 @@
 
 The code snippet below will demonstrate Instagram posting example:
 ```csharp
-    using SA.iOS.Social;
-    ...
-    ISN_Instagram.Post(screenshot);
+using SA.iOS.Social;
+...
+ISN_Instagram.Post(screenshot);
 ```
 We can also find out posting result
 ```csharp
-    using SA.iOS.Social;
-    ...
-    ISN_Instagram.Post(screenshot, HandleOnInstagramPostResult);
+using SA.iOS.Social;
+...
+ISN_Instagram.Post(screenshot, HandleOnInstagramPostResult);
 
-    void HandleOnInstagramPostResult(SA_Result result) {
-        if (result.IsSucceeded) {
-            Debug.Log("Post Success!");
-        } else {
-            Debug.Log("Post Failed! Error code: " + result.Error.Code);
-        }
+void HandleOnInstagramPostResult(SA_Result result) {
+    if (result.IsSucceeded) {
+        Debug.Log("Post Success!");
+    } else {
+        Debug.Log("Post Failed! Error code: " + result.Error.Code);
     }
+}
 ```
 In case if an error has occurred, the **result.Error.Code** will contain one of the following error codes:
 
