@@ -8,13 +8,13 @@
 
 **Text sharing:**
 ```csharp
-    using SA.iOS.Social;
-    ...
-    ISN_Whatsapp.Post("my text");
+using SA.iOS.Social;
+...
+ISN_Whatsapp.Post("my text");
 ```
 **Image sharing:**
 ```csharp
-    using SA.iOS.Social;
-    ...
-    ISN_Whatsapp.Post(screenshot);
+using SA.iOS.Social;
+...
+ISN_Whatsapp.Post(screenshot);
 ```
