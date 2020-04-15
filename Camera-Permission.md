@@ -5,11 +5,11 @@ The following code snippet requests the user’s camera permission.
 using SA.iOS.AVFoundation;
 ...
 ISN_AVCaptureDevice.RequestAccess(ISN_AVMediaType.Video, (status) => {
-    if(status == ISN_AVAuthorizationStatus.Authorized) {
-        Debug.Log("user has granted camera permission");
-    } else {
-    	Debug.Log("uAVMediaType.Video Permission declined");
-    }
+if(status == ISN_AVAuthorizationStatus.Authorized) {
+    Debug.Log("user has granted camera permission");
+} else {
+    Debug.Log("uAVMediaType.Video Permission declined");
+}
 });
 ```
 You can always check current authorization status as shown on a snippet below:
