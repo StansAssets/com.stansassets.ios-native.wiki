@@ -6,17 +6,17 @@ If you start this service and your app is suspended, the system stops the delive
 
 In addition to your delegate object implementing the [`DidUpdateLocations`](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didupdatelocations) method, it should also implement the [DidFailWithError](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Location-Delegate#didfailwitherror) method to respond to potential errors.
 ```csharp
-    using SA.iOS.CoreLocation;
-    ... 
+using SA.iOS.CoreLocation;
+... 
 
-    ISN_CLLocationManager.StartUpdatingLocation();
+ISN_CLLocationManager.StartUpdatingLocation();
 ```
 Call [`StopUpdatingLocation`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_StopUpdatingLocation) method whenever your code no longer needs to receive location-related events. Disabling event delivery gives the receiver the option of disabling the appropriate hardware (and thereby saving power) when no clients need location data. You can always restart the generation of location updates by calling the [`StartUpdatingLocation`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_StartUpdatingLocation) method again.
 ```csharp
-    using SA.iOS.CoreLocation;
-    ... 
+using SA.iOS.CoreLocation;
+... 
 
-    ISN_CLLocationManager.StopUpdatingLocation();
+ISN_CLLocationManager.StopUpdatingLocation();
 ```
 ### Request Location
 
@@ -40,8 +40,8 @@ After a pause occurs, it is your responsibility to restart location services aga
 
 The default value of this property is `true`. You may chnage value to `false`, but that most likely will reduse battery life while your application is in use.
 ```csharp
-    using SA.iOS.CoreLocation;
-    ... 
+using SA.iOS.CoreLocation;
+... 
 
-    ISN_CLLocationManager.PausesLocationUpdatesAutomatically = false;
+ISN_CLLocationManager.PausesLocationUpdatesAutomatically = false;
 ```
