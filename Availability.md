@@ -16,10 +16,10 @@ Before using any specific location service, check the availability of that servi
 
 Tells whether you can get the geographic coordinate for the user's current location. This service is generally available on all devices.
 ```csharp
-    using SA.iOS.CoreLocation;
-    ...
+using SA.iOS.CoreLocation;
+...
 
-    Debug.Log("LocationServicesEnabled: " + ISN_CLLocationManager.LocationServicesEnabled);
+Debug.Log("LocationServicesEnabled: " + ISN_CLLocationManager.LocationServicesEnabled);
 ```
 **Note**
 
