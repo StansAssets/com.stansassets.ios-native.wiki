@@ -8,24 +8,24 @@
 
 The code snippet below will demonstrate Facebook posting example:
 ```csharp
-    using SA.iOS.Social;
-    ...
-    ISN_Facebook.Post("My app Screenshot", screenshot);
+using SA.iOS.Social;
+...
+ISN_Facebook.Post("My app Screenshot", screenshot);
 ```
 We can also find out posting result:
 ```csharp
-    using SA.iOS.Social;
-    ...
+using SA.iOS.Social;
+...
 
-    public void PostScreenshot() {
-        ISN_Facebook.Post("My app Screenshot", screenshot, HandleOnFacebookPostResult);       
-    }
+public void PostScreenshot() {
+    ISN_Facebook.Post("My app Screenshot", screenshot, HandleOnFacebookPostResult);       
+}
 
-    private void HandleOnFacebookPostResult(SA_Result result) {
-        if(result.IsSucceeded) {
-            Debug.Log("Post Success!");
-        } else {
-            Debug.Log("Post Failed!");
-        }
+private void HandleOnFacebookPostResult(SA_Result result) {
+    if(result.IsSucceeded) {
+        Debug.Log("Post Success!");
+    } else {
+        Debug.Log("Post Failed!");
     }
+}
 ```
