@@ -26,54 +26,54 @@ It is up to you to decide how and when users can save a game. If you want your p
 
 After the player creates a newly saved game file, use the [**SavedGame**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_SavedGame_System_String_System_Byte___Action_SA_iOS_GameKit_ISN_GKSavedGameSaveResult__) method of [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) class to save the game data to iCloud. If there is already a saved game object with the same name, the new saved game data overwrites the old saved game data. Otherwise, a new [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) object is created and saved.
 ```csharp
-    using SA.IOSNative.GameKit;
-    ...
-    byte[] data = Encoding.UTF8.GetBytes("data A");
-    ISN_GKLocalPlayer.SavedGame("file_name", data, (ISN_GKSavedGameSaveResult result) => {
-        if (result.IsSucceeded) {
-            Debug.Log(result.SavedGame.Name);
-            Debug.Log(result.SavedGame.DeviceName);
-            Debug.Log(result.SavedGame.ModificationDate);
-        } else {
-            Debug.Log("SavedGame is failed! With: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
-    });
+using SA.IOSNative.GameKit;
+...
+byte[] data = Encoding.UTF8.GetBytes("data A");
+ISN_GKLocalPlayer.SavedGame("file_name", data, (ISN_GKSavedGameSaveResult result) => {
+    if (result.IsSucceeded) {
+        Debug.Log(result.SavedGame.Name);
+        Debug.Log(result.SavedGame.DeviceName);
+        Debug.Log(result.SavedGame.ModificationDate);
+    } else {
+        Debug.Log("SavedGame is failed! With: " + result.Error.Code + " and description: " + result.Error.Message);
+    }
+});
 ```
 ## Retrieving a saved game
 
 Players want to continue to play games they have saved, whether they saved the game on their current device or another device. To retrieve the list of games the player has saved from a device, your app calls the [**FetchSavedGames**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_FetchSavedGames_Action_SA_iOS_GameKit_ISN_GKSavedGameFetchResult__) method to retrieve the list of games for the player. This method returns a list of [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) objects that contains the identifying information for each saved game. Before presenting the list of saved games to the player, you must ensure that none of the saved games have the same name. If more than one saved game has the same name, you must resolve the name conflict before you present the list of saved games to the player.
 ```csharp
-    using SA.IOSNative.GameKit;
-    ...
-    ISN_GKLocalPlayer.FetchSavedGames((ISN_GKSavedGameFetchResult result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Loaded " + result.SavedGames.Count + " saved games");
-            foreach (ISN_GKSavedGame game in result.SavedGames) {
-                Debug.Log(game.Name);
-                Debug.Log(game.DeviceName);
-                Debug.Log(game.ModificationDate);
-            }
+using SA.IOSNative.GameKit;
+...
+ISN_GKLocalPlayer.FetchSavedGames((ISN_GKSavedGameFetchResult result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Loaded " + result.SavedGames.Count + " saved games");
+        foreach (ISN_GKSavedGame game in result.SavedGames) {
+            Debug.Log(game.Name);
+            Debug.Log(game.DeviceName);
+            Debug.Log(game.ModificationDate);
         }
-        else {
-            Debug.Log("Fetching saved games is failed! " +
-            "With: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
-    });
+    }
+    else {
+        Debug.Log("Fetching saved games is failed! " +
+        "With: " + result.Error.Code + " and description: " + result.Error.Message);
+    }
+});
 ```
 After you have resolved any conflicts, present the list of saved games to the player, if applicable. The player then selects the saved game file they wish to continue playing. Call the [**LoadGameData**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_LoadGameData_SA_iOS_GameKit_ISN_GKSavedGame_Action_SA_iOS_GameKit_ISN_GKSavedGameLoadResult__) method to retrieve the data associated with the [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) object chosen by the player.
 ```csharp
-    using SA.IOSNative.GameKit;
-    ...
-    ISN_GKSavedGame game = GetUserPickedSave();
-    ISN_GKLocalPlayer.LoadGameData(game, (ISN_GKSavedGameLoadResult result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Loading game data is succeeded! " +
-                      "StringData = " + result.StringData + " " +
-                      "byte array length " + result.BytesArrayData.Length);
-        } else {
-            Debug.Log("Loading game data is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
-    });
+using SA.IOSNative.GameKit;
+...
+ISN_GKSavedGame game = GetUserPickedSave();
+ISN_GKLocalPlayer.LoadGameData(game, (ISN_GKSavedGameLoadResult result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Loading game data is succeeded! " +
+                  "StringData = " + result.StringData + " " +
+                  "byte array length " + result.BytesArrayData.Length);
+    } else {
+        Debug.Log("Loading game data is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+    }
+});
 ```
 ## Conflicting saved games
 
@@ -81,62 +81,62 @@ With users having multiple devices, it is not unusual for a player to be playing
 
 After determining that there is a conflict between saved games, you need to create an array containing only the [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) objects for the conflicting games. You then send the array to the [**ResolveConflictingSavedGames**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_ResolveConflictingSavedGames_List_System_String__System_Byte___Action_SA_iOS_GameKit_ISN_GKSavedGameFetchResult__) method. This method resolves any saved game conflicts and modifies the array so that it does not contain any saved game conflicts.
 ```csharp
-    ISN_GKLocalPlayer.ResolveConflictingSavedGames(m_conflictedSavedGames, data, (ISN_GKSavedGameFetchResult result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Resolve Conflicted Saved Games is succeeded!");
-        } else {
-            Debug.Log("Resolve Conflicted Saved Games is failed!");
-        }
-    });
+ISN_GKLocalPlayer.ResolveConflictingSavedGames(m_conflictedSavedGames, data, (ISN_GKSavedGameFetchResult result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Resolve Conflicted Saved Games is succeeded!");
+    } else {
+        Debug.Log("Resolve Conflicted Saved Games is failed!");
+    }
+});
 ```
 ## Saved Games Events
 
 It's recommended that you handle and subscribe to the saved game's events that can occur during your app lifetime. See the code snippet below:
 ```csharp
-    using SA.IOSNative.GameKit;
-    ...
-    ISN_GKLocalPlayerListener.DidModifySavedGame.AddListener(DidModifySavedGame);
-    ISN_GKLocalPlayerListener.HasConflictingSavedGames.AddListener(HasConflictingSavedGames);
+using SA.IOSNative.GameKit;
+...
+ISN_GKLocalPlayerListener.DidModifySavedGame.AddListener(DidModifySavedGame);
+ISN_GKLocalPlayerListener.HasConflictingSavedGames.AddListener(HasConflictingSavedGames);
 
-    /// <summary>
-    /// Indicates that saved game data was modified.
-    /// This method is usually called when a game is saved on device other than the device currently in use.
-    /// </summary>
-    private void DidModifySavedGame(ISN_GKSavedGameSaveResult result) {
-        Debug.Log("DidModifySavedGame! Device name = " + result.SavedGame.DeviceName + " | game name = " + result.SavedGame.Name + " | modification Date = " + result.SavedGame.ModificationDate.ToString());
+/// <summary>
+/// Indicates that saved game data was modified.
+/// This method is usually called when a game is saved on device other than the device currently in use.
+/// </summary>
+private void DidModifySavedGame(ISN_GKSavedGameSaveResult result) {
+    Debug.Log("DidModifySavedGame! Device name = " + result.SavedGame.DeviceName + " | game name = " + result.SavedGame.Name + " | modification Date = " + result.SavedGame.ModificationDate.ToString());
+}
+
+/// <summary>
+/// Invoked when a conflict arises between different versions of the same saved game.
+/// Saved game files conflict when multiple devices write to the same saved game file while one or more of the devices are offline.
+/// The app must determine which saved game data is the correct data to use and then call the ResolveConflicts <see cref="ISN_GKLocalPlayer"/>
+/// </summary>
+private void HasConflictingSavedGames(ISN_GKSavedGameFetchResult result) {
+    foreach(ISN_GKSavedGame game in result.SavedGames) {
+        m_conflictedSavedGames.Add(game.Id);
     }
 
-    /// <summary>
-    /// Invoked when a conflict arises between different versions of the same saved game.
-    /// Saved game files conflict when multiple devices write to the same saved game file while one or more of the devices are offline.
-    /// The app must determine which saved game data is the correct data to use and then call the ResolveConflicts <see cref="ISN_GKLocalPlayer"/>
-    /// </summary>
-    private void HasConflictingSavedGames(ISN_GKSavedGameFetchResult result) {
-        foreach(ISN_GKSavedGame game in result.SavedGames) {
-            m_conflictedSavedGames.Add(game.Id);
-        }
-
-        foreach (ISN_GKSavedGame game in result.SavedGames) {
-            Debug.Log("HasConflictingSavedGames! Device name = " 
-                      + game.DeviceName + " | game name = " 
-                      + game.Name + " | modification Date = " 
-                      + game.ModificationDate.ToString());
-        }
+    foreach (ISN_GKSavedGame game in result.SavedGames) {
+        Debug.Log("HasConflictingSavedGames! Device name = " 
+                  + game.DeviceName + " | game name = " 
+                  + game.Name + " | modification Date = " 
+                  + game.ModificationDate.ToString());
     }
+}
 ```
 ## Delete Saved Game
 
 When you need to delete a saved game, simply call the DeleteSavedGame method as shown on example below:
 ```csharp
-    using SA.IOSNative.GameKit;
-    ...
-    var game = GetGameSaveToDelete();
-    ISN_GKLocalPlayer.DeleteSavedGame(game, (SA_Result result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("DeleteSavedGame is succeeded!");
-        }
-        else {
-            Debug.Log("DeleteSavedGame is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
-    });
+using SA.IOSNative.GameKit;
+...
+var game = GetGameSaveToDelete();
+ISN_GKLocalPlayer.DeleteSavedGame(game, (SA_Result result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("DeleteSavedGame is succeeded!");
+    }
+    else {
+        Debug.Log("DeleteSavedGame is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+    }
+});
 ```
