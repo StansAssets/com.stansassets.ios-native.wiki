@@ -13,21 +13,21 @@ In order to register URL schemes for your app. Follow the steps bellow
 
 Since IOS APP controllers (App Delegate) is started before Unity player, you need to check if an app was started via URL in your game / app initialization script. See the code snippet below:
 ```csharp
-    namespace SA.iOS.UIKit 
-    ...
-    string url = ISN_UIApplication.ApplicationDelegate.GetLaunchURL();
-    if(!string.IsNullOrEmpty(url)) {
-        Debug.Log("App is launched via external url");
-    }
+namespace SA.iOS.UIKit 
+...
+string url = ISN_UIApplication.ApplicationDelegate.GetLaunchURL();
+if(!string.IsNullOrEmpty(url)) {
+    Debug.Log("App is launched via external url");
+}
 ```
 
 ### When the application in a background
 
 You also need to subscribe to the [**OpenURL**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplicationDelegate.html#SA_iOS_UIKit_ISN_UIApplicationDelegate_OpenURL) event. In case the external URL request will be received while your app is running.
 ```csharp
-    namespace SA.iOS.UIKit 
-    ...
-    ISN_UIApplication.ApplicationDelegate.OpenURL.AddListener((string url) => {
-        Debug.Log("URL request received: " + url);
-    });
+namespace SA.iOS.UIKit 
+...
+ISN_UIApplication.ApplicationDelegate.OpenURL.AddListener((string url) => {
+    Debug.Log("URL request received: " + url);
+});
 ```
