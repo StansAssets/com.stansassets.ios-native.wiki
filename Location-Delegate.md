@@ -1,76 +1,76 @@
 In order to respond to the location manager events, you must implement the `ISN_iCLLocationManagerDelegate` , and set your delegate instance to the location manager using the [`SetDelegate`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_SetDelegate_SA_iOS_CoreLocation_ISN_ICLLocationManagerDelegate_) method. See the sample delegate implementation below:
 ```csharp
-    using UnityEngine;
-    using SA.iOS.CoreLocation;
-    using SA.Foundation.Templates;
-    using SA.iOS.UIKit;
+using UnityEngine;
+using SA.iOS.CoreLocation;
+using SA.Foundation.Templates;
+using SA.iOS.UIKit;
 
-    public class ISN_CoreLocationDelegateExample : ISN_iCLLocationManagerDelegate
+public class ISN_CoreLocationDelegateExample : ISN_iCLLocationManagerDelegate
+{
+    public void DidChangeAuthorizationStatus(ISN_CLAuthorizationStatus authorizationStatus)
     {
-        public void DidChangeAuthorizationStatus(ISN_CLAuthorizationStatus authorizationStatus)
-        {
-            ShowMessage("Authorization Status Changed", "CLAuthorizationStatus: " + authorizationStatus);
-        }
-
-        public void DidUpdateLocations(ISN_CLLocationArray locations)
-        {
-            var locationsInfo = string.Empty;
-            foreach (var location in locations.Locations)
-            {
-                locationsInfo += string.Format("Coordinate: Latitude - {0}, Longitude  - {1}",
-                    location.Coordinate.Latitude,
-                    location.Coordinate.Longitude);
-                locationsInfo += "\n";
-
-                //We will print rest of info as debug log:
-                Debug.Log("location.Floor: " + location.Floor);
-                Debug.Log("location.Speed: " + location.Speed);
-                Debug.Log("location.Course: " + location.Course);
-                Debug.Log("location.Altitude: " + location.Altitude);
-                Debug.Log("location.Timestamp: " + location.Timestamp.ToString("yyyyMMddHHmmss"));
-                Debug.Log("location.Coordinate.Latitude: " + location.Coordinate.Latitude);
-                Debug.Log("location.Coordinate.Longitude: " + location.Coordinate.Longitude);
-            }
-            ShowMessage("DidUpdateLocations ", locationsInfo);
-        }
-
-        public void DidFailWithError(SA_Error error)
-        {
-            ShowMessage("DidFailWithError ", error.FullMessage);
-        }
-
-        public void DidFinishDeferredUpdatesWithError(SA_Error error)
-        {
-            ShowMessage("DidFailWithError ", error.FullMessage);
-        }
-
-        public void DidPauseLocationUpdates()
-        {
-            ShowMessage("DidPauseLocationUpdates ", "DidPauseLocationUpdates event received");
-        }
-
-        public void DidResumeLocationUpdates()
-        {
-            ShowMessage("DidResumeLocationUpdates ", "DidResumeLocationUpdates event received");
-        }
-
-        private void ShowMessage(string title, string message)
-        {
-            var alert = new ISN_UIAlertController(title, message, ISN_UIAlertControllerStyle.Alert);
-            var yesAction = new ISN_UIAlertAction("Ok", ISN_UIAlertActionStyle.Default, () => {});
-            alert.AddAction(yesAction);
-
-            alert.Present();
-        }
+        ShowMessage("Authorization Status Changed", "CLAuthorizationStatus: " + authorizationStatus);
     }
+
+    public void DidUpdateLocations(ISN_CLLocationArray locations)
+    {
+        var locationsInfo = string.Empty;
+        foreach (var location in locations.Locations)
+        {
+            locationsInfo += string.Format("Coordinate: Latitude - {0}, Longitude  - {1}",
+                location.Coordinate.Latitude,
+                location.Coordinate.Longitude);
+            locationsInfo += "\n";
+
+            //We will print rest of info as debug log:
+            Debug.Log("location.Floor: " + location.Floor);
+            Debug.Log("location.Speed: " + location.Speed);
+            Debug.Log("location.Course: " + location.Course);
+            Debug.Log("location.Altitude: " + location.Altitude);
+            Debug.Log("location.Timestamp: " + location.Timestamp.ToString("yyyyMMddHHmmss"));
+            Debug.Log("location.Coordinate.Latitude: " + location.Coordinate.Latitude);
+            Debug.Log("location.Coordinate.Longitude: " + location.Coordinate.Longitude);
+        }
+        ShowMessage("DidUpdateLocations ", locationsInfo);
+    }
+
+    public void DidFailWithError(SA_Error error)
+    {
+        ShowMessage("DidFailWithError ", error.FullMessage);
+    }
+
+    public void DidFinishDeferredUpdatesWithError(SA_Error error)
+    {
+        ShowMessage("DidFailWithError ", error.FullMessage);
+    }
+
+    public void DidPauseLocationUpdates()
+    {
+        ShowMessage("DidPauseLocationUpdates ", "DidPauseLocationUpdates event received");
+    }
+
+    public void DidResumeLocationUpdates()
+    {
+        ShowMessage("DidResumeLocationUpdates ", "DidResumeLocationUpdates event received");
+    }
+
+    private void ShowMessage(string title, string message)
+    {
+        var alert = new ISN_UIAlertController(title, message, ISN_UIAlertControllerStyle.Alert);
+        var yesAction = new ISN_UIAlertAction("Ok", ISN_UIAlertActionStyle.Default, () => {});
+        alert.AddAction(yesAction);
+
+        alert.Present();
+    }
+}
 ```
 And the example of how to set the delegate to the [`ISN_CLLocationManager`](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html)
 ```csharp
-    using SA.iOS.CoreLocation;
-    ...
+using SA.iOS.CoreLocation;
+...
 
-    var @delegate = new ISN_CoreLocationDelegateExample();
-    ISN_CLLocationManager.SetDelegate(@delegate);
+var @delegate = new ISN_CoreLocationDelegateExample();
+ISN_CLLocationManager.SetDelegate(@delegate);
 ```
 ### DidChangeAuthorizationStatus
 
