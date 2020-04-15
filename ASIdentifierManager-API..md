@@ -5,12 +5,12 @@ In order to get [`advertisingIdentifier`](https://api.stansassets.com/ios-native
 
 Check whether advertising tracking is limited using the [`advertisingTrackingEnabled`](https://api.stansassets.com/ios-native/SA.iOS.AdSupport.ISN_ASIdentifierManager.html#SA_iOS_AdSupport_ISN_ASIdentifierManager_AdvertisingTrackingEnabled) property.
 ```csharp
-    ISN_ASIdentifierManager.SharedManager.AdvertisingTrackingEnabled
+ISN_ASIdentifierManager.SharedManager.AdvertisingTrackingEnabled
 ```
 ### Advertising Identifier
 
 Get the advertising identifier using the [`advertisingIdentifier`](https://api.stansassets.com/ios-native/SA.iOS.AdSupport.ISN_ASIdentifierManager.html#SA_iOS_AdSupport_ISN_ASIdentifierManager_AdvertisingIdentifier) property (note that when ad tracking is limited, the value of the advertising identifier is `00000000-0000-0000-0000-000000000000`).
 ```csharp
-    ISN_ASIdentifierManager.SharedManager.AdvertisingIdentifier
+ISN_ASIdentifierManager.SharedManager.AdvertisingIdentifier
 ```
 Unlike the [`identifierForVendor`](https://unionassets.com/iosnative/advertising-identifier-550) property of the [`UIDevice`](https://unionassets.com/iosnative/device-info-510), the same value is returned to all vendors. This identifier may change—for example, if the user erases the device—so you should not cache it.
