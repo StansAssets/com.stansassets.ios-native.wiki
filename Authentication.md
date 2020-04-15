@@ -41,14 +41,14 @@ If the authentication process failed, the [ISN_GKLocalPlayer](https://api.stansa
 
 See an example of how to authenticate the local player:
 ```csharp
-    ISN_GKLocalPlayer.Authenticate((SA_Result result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Authenticate is succeeded!");
-        }
-        else {
-            Debug.Log("Authenticate is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
-    });
+ISN_GKLocalPlayer.Authenticate((SA_Result result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Authenticate is succeeded!");
+    }
+    else {
+        Debug.Log("Authenticate is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+    }
+});
 ```
 Two common errors that can be received by your game are worth describing in more detail:
 
@@ -57,15 +57,15 @@ Two common errors that can be received by your game are worth describing in more
 
 **Warning**: The Authenticate method above is deprecated. Use the [**setAuthenticateHandler**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) instead.
 ```csharp
-    ISN_GKLocalPlayer.setAuthenticateHandler(HandlerUserAuthentication);
+ISN_GKLocalPlayer.setAuthenticateHandler(HandlerUserAuthentication);
 
-    private void HandlerUserAuthentication(SA_Result result) {
-        if (result.IsSucceeded) {
-            Debug.Log("Authenticate is succeeded!");
-        } else {
-            Debug.Log("Authenticate is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
-        }
+private void HandlerUserAuthentication(SA_Result result) {
+    if (result.IsSucceeded) {
+        Debug.Log("Authenticate is succeeded!");
+    } else {
+        Debug.Log("Authenticate is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
     }
+}
 ```
 The reason it was changed is the following.
 
@@ -225,29 +225,29 @@ That's about it.
 
 After successful authentication, you may use any of the local player fileds. The local player is represented as [ISN_GKLocalPlayer](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html) singleton object. See the example below how to print local player info after authentication:
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKLocalPlayer player = ISN_GKLocalPlayer.LocalPlayer;
-    Debug.Log(player.PlayerID);
-    Debug.Log(player.Alias);
-    Debug.Log(player.DisplayName);
-    Debug.Log(player.Authenticated);
-    Debug.Log(player.Underage);
+using SA.iOS.GameKit;
+...
+ISN_GKLocalPlayer player = ISN_GKLocalPlayer.LocalPlayer;
+Debug.Log(player.PlayerID);
+Debug.Log(player.Alias);
+Debug.Log(player.DisplayName);
+Debug.Log(player.Authenticated);
+Debug.Log(player.Underage);
 ```
 ### Player Photo
 
 You can also grab the player photo using the [**LoadPhoto**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKPlayer.html#SA_iOS_GameKit_ISN_GKPlayer_LoadPhoto_SA_iOS_GameKit_GKPhotoSize_Action_SA_iOS_GameKit_ISN_GKImageLoadResult__) method. See the example below:
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKLocalPlayer player = ISN_GKLocalPlayer.LocalPlayer;
-    player.LoadPhoto(GKPhotoSize.Normal, (result) => {
-        if(result.IsSucceeded) {
-            Debug.Log("Player photo: " + result.Image);
-        } else {
-            Debug.Log("Failed to load player's photo: " + result.Error.FullMessage);
-        }
-    });
+using SA.iOS.GameKit;
+...
+ISN_GKLocalPlayer player = ISN_GKLocalPlayer.LocalPlayer;
+player.LoadPhoto(GKPhotoSize.Normal, (result) => {
+    if(result.IsSucceeded) {
+        Debug.Log("Player photo: " + result.Image);
+    } else {
+        Debug.Log("Failed to load player's photo: " + result.Error.FullMessage);
+    }
+});
 ```
 ### Third party server authentication
 
@@ -285,14 +285,14 @@ If the generated and retrieved signatures match, the local player has been authe
 
 See the example below
 ```csharp
-    player.GenerateIdentityVerificationSignatureWithCompletionHandler((signatureResult) => {
-        if(result.IsSucceeded) {
-            Debug.Log("signatureResult.PublicKeyUrl: " + signatureResult.PublicKeyUrl);
-            Debug.Log("signatureResult.Timestamp: " + signatureResult.Timestamp);
-            Debug.Log("signatureResult.Salt.Length: " + signatureResult.Salt.Length);
-            Debug.Log("signatureResult.Signature.Length: " + signatureResult.Signature.Length);
-        } else {
-            Debug.Log("IdentityVerificationSignature has failed: " + signatureResult.Error.FullMessage);
-        }
-    });
+player.GenerateIdentityVerificationSignatureWithCompletionHandler((signatureResult) => {
+    if(result.IsSucceeded) {
+        Debug.Log("signatureResult.PublicKeyUrl: " + signatureResult.PublicKeyUrl);
+        Debug.Log("signatureResult.Timestamp: " + signatureResult.Timestamp);
+        Debug.Log("signatureResult.Salt.Length: " + signatureResult.Salt.Length);
+        Debug.Log("signatureResult.Signature.Length: " + signatureResult.Signature.Length);
+    } else {
+        Debug.Log("IdentityVerificationSignature has failed: " + signatureResult.Error.FullMessage);
+    }
+});
 ```
