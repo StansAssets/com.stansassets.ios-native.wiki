@@ -6,11 +6,11 @@ You typically work with system time zones rather than creating time zones by ide
 
 See the code snippet below:
 ```csharp
-    using SA.iOS.Foundation;
-    ...
+using SA.iOS.Foundation;
+...
 
-    var zone = ISN_NSTimeZone.LocalTimeZone;
-    Debug.Log("zone.Name: " + zone.Name);
-    Debug.Log("zone.Description: " + zone.Description);
-    Debug.Log("zone.SecondsFromGMT: " + zone.SecondsFromGMT);
+var zone = ISN_NSTimeZone.LocalTimeZone;
+Debug.Log("zone.Name: " + zone.Name);
+Debug.Log("zone.Description: " + zone.Description);
+Debug.Log("zone.SecondsFromGMT: " + zone.SecondsFromGMT);
 ```
