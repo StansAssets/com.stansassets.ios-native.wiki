@@ -2,26 +2,26 @@ The [**ISN_MPRemoteCommandCenter**](https://api.stansassets.com/ios-native/SA.iO
 
 See the example how to listen for most popular events below:
 ```csharp
-    using SA.iOS.MediaPlayer;
-    ...
+using SA.iOS.MediaPlayer;
+...
 
-    ISN_MPRemoteCommandCenter.OnPlayCommand.AddListener(() => {
-        Debug.Log("OnPlayCommand");
-    });
+ISN_MPRemoteCommandCenter.OnPlayCommand.AddListener(() => {
+    Debug.Log("OnPlayCommand");
+});
 
-    ISN_MPRemoteCommandCenter.OnPauseCommand.AddListener(() => {
-        Debug.Log("OnPauseCommand");
-    });
+ISN_MPRemoteCommandCenter.OnPauseCommand.AddListener(() => {
+    Debug.Log("OnPauseCommand");
+});
 
-    ISN_MPRemoteCommandCenter.OnStopCommand.AddListener(() => {
-        Debug.Log("OnStopCommand");
-    });
+ISN_MPRemoteCommandCenter.OnStopCommand.AddListener(() => {
+    Debug.Log("OnStopCommand");
+});
 
-    ISN_MPRemoteCommandCenter.OnNextTrackCommand.AddListener(() => {
-        Debug.Log("OnNextTrackCommand");
-    });
+ISN_MPRemoteCommandCenter.OnNextTrackCommand.AddListener(() => {
+    Debug.Log("OnNextTrackCommand");
+});
 
-    ISN_MPRemoteCommandCenter.OnPreviousTrackCommand.AddListener(() => {
-        Debug.Log("OnPreviousTrackCommand");
-    });
+ISN_MPRemoteCommandCenter.OnPreviousTrackCommand.AddListener(() => {
+    Debug.Log("OnPreviousTrackCommand");
+});
 ```
