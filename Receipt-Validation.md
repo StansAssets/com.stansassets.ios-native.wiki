@@ -12,11 +12,11 @@ Communication with the App Store is structured as JSON dictionaries, as defined 
 
 To retrieve the receipt data, use the [AppStoreReceipt](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html) property of [ISN_SKPaymentQueue](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html) to locate the app’s receipt, and then read the entire file. Send this data to your server—as with all interactions with your server, the details are your responsibility.
 ```csharp
-    using SA.iOS.StoreKit;
-    ...
-    var receipt = ISN_SKPaymentQueue.AppStoreReceipt;
-    Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
-    Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
+using SA.iOS.StoreKit;
+...
+var receipt = ISN_SKPaymentQueue.AppStoreReceipt;
+Debug.Log("Receipt loaded, byte array length: " + receipt.Data.Length);
+Debug.Log("Receipt As Base64 String" + receipt.AsBase64String);
 ```
 Learn [here](https://developer.apple.com/library/archive/releasenotes/General/ValidateAppStoreReceipt/Chapters/ValidateRemotely.html) how to properly build the communication between your and apple server after you have obtained the receipt.
 
@@ -28,29 +28,29 @@ For the available receipt properties, see the values of [ISN_SKReceiptProperty](
 
 Use example for sandbox environment:
 ```csharp
-    using SA.iOS.StoreKit;
-    ...
-    var properties = new ISN_SKReceiptDictionary();
-    properties.Add(ISN_SKReceiptProperty.IsExpired, 0);
-    properties.Add(ISN_SKReceiptProperty.IsRevoked, 1);
+using SA.iOS.StoreKit;
+...
+var properties = new ISN_SKReceiptDictionary();
+properties.Add(ISN_SKReceiptProperty.IsExpired, 0);
+properties.Add(ISN_SKReceiptProperty.IsRevoked, 1);
 
-    var request = new ISN_SKReceiptRefreshRequest(properties);
-    request.Start((result) => {
-        Debug.Log("Receipt Refresh Result: " + result.IsSucceeded);
-        if(result.HasError) {
-            Debug.Log(result.Error.Code + " / " + result.Error.Message);
-        }
-    }); 
+var request = new ISN_SKReceiptRefreshRequest(properties);
+request.Start((result) => {
+    Debug.Log("Receipt Refresh Result: " + result.IsSucceeded);
+    if(result.HasError) {
+        Debug.Log(result.Error.Code + " / " + result.Error.Message);
+    }
+}); 
 ```
 Use example for production environment:
 ```csharp
-    using SA.iOS.StoreKit;
-    ...
-    var request = new ISN_SKReceiptRefreshRequest(null);
-    request.Start((result) => {
-        Debug.Log("Receipt Refresh Result: " + result.IsSucceeded);
-        if(result.HasError) {
-            Debug.Log(result.Error.Code + " / " + result.Error.Message);
-        }
-    });
+using SA.iOS.StoreKit;
+...
+var request = new ISN_SKReceiptRefreshRequest(null);
+request.Start((result) => {
+    Debug.Log("Receipt Refresh Result: " + result.IsSucceeded);
+    if(result.HasError) {
+        Debug.Log(result.Error.Code + " / " + result.Error.Message);
+    }
+});
 ```
