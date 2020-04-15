@@ -2,32 +2,32 @@ The storefront information tells you the device's App Store region. You can use 
 
 The storefront is represented as [**ISN_SKStorefront:**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKStorefront.html)
 ```csharp
-    public class ISN_SKStorefront
+public class ISN_SKStorefront
+{
+    /// <summary>
+    /// The three-letter code representing the country associated with the App Store storefront.
+    /// This property uses the ISO 3166-1 Alpha-3 country code representation.
+    /// </summary>
+    public string CountryCode
     {
-        /// <summary>
-        /// The three-letter code representing the country associated with the App Store storefront.
-        /// This property uses the ISO 3166-1 Alpha-3 country code representation.
-        /// </summary>
-        public string CountryCode
-        {
-            get { return m_CountryCode; }
-        }
-
-        /// <summary>
-        /// A value defined by Apple that uniquely identifies an App Store storefront.
-        /// </summary>
-        public string Identifier
-        {
-            get { return m_Identifier; }
-        }
+        get { return m_CountryCode; }
     }
+
+    /// <summary>
+    /// A value defined by Apple that uniquely identifies an App Store storefront.
+    /// </summary>
+    public string Identifier
+    {
+        get { return m_Identifier; }
+    }
+}
 ```
 And can be retrieved using the [**ISN_SKPaymentQueue**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKPaymentQueue.html)
 ```csharp
-    using SA.iOS.StoreKit;
-    ...
+using SA.iOS.StoreKit;
+...
 
-    var storefront = ISN_SKPaymentQueue.Storefront;
+var storefront = ISN_SKPaymentQueue.Storefront;
 ```
 The [**ISN_SKStorefront**](https://api.stansassets.com/ios-native/SA.iOS.StoreKit.ISN_SKStorefront.html) object containing the location and unique identifier of an Apple App Store storefront.  
 
