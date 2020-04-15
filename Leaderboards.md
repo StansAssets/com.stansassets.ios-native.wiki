@@ -16,19 +16,19 @@ To add leaderboards to your game, you need to take the following steps:
 
 Use the class method to retrieve the list of leaderboards you configured on iTunes Connect.
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKLeaderboard.LoadLeaderboards((result) => {
-        if (result.IsSucceeded) {
-            foreach(var leaderboards in result.Leaderboards) {
-                Debug.Log(leaderboards.Identifier);
-                Debug.Log(leaderboards.GroupIdentifier);
-                Debug.Log(leaderboards.Title);
-            }
-        } else {
-            Debug.Log("Load Leaderboards failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+using SA.iOS.GameKit;
+...
+ISN_GKLeaderboard.LoadLeaderboards((result) => {
+    if (result.IsSucceeded) {
+        foreach(var leaderboards in result.Leaderboards) {
+            Debug.Log(leaderboards.Identifier);
+            Debug.Log(leaderboards.GroupIdentifier);
+            Debug.Log(leaderboards.Title);
         }
-    });
+    } else {
+        Debug.Log("Load Leaderboards failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 ## Leaderboards Require a Scoring Mechanism
 
@@ -62,43 +62,43 @@ The score object is initialized with the leaderboard ID for the leaderboard it r
 
 Your game should create the score object and report the score to Game Center immediately after the score is earned. This sets the date and time accurately and ensures that the score is reported correctly. If for some reason the score could not be reported because of a network error, Game Kit automatically resends the data when the network becomes available.
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKScore scoreReporter= new ISN_GKScore("itunes.leaderboard.id");
-    scoreReporter.Value = 100;
-    scoreReporter.Context = 1;
+using SA.iOS.GameKit;
+...
+ISN_GKScore scoreReporter= new ISN_GKScore("itunes.leaderboard.id");
+scoreReporter.Value = 100;
+scoreReporter.Context = 1;
 
-    scoreReporter.Report((result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Score Report Success");
-        } else {
-            Debug.Log("Score Report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-        }
-    });
+scoreReporter.Report((result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Score Report Success");
+    } else {
+        Debug.Log("Score Report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 **Note:** The [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property is stored and returned to your game, but is otherwise ignored by Game Center. It allows your game to associate an arbitrary 64-bit unsigned integer value with the score data reported to Game Center. You decide how this integer value is interpreted by your game. For example, you might use the [**Context**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKScore.html#SA_iOS_GameKit_ISN_GKScore_Context) property to store flags that provide game-specific details about a player’s score, or you might use the context as a key to other data stored on the device or on your own server. The context is most useful when your game displays a custom leaderboard user interface.
 
 You may also submit the whole array of scores. see the example below:
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKScore scoreReporter1 = new ISN_GKScore("itunes.leaderboard.id.1");
-    scoreReporter1.Value = 100;
-    scoreReporter1.Context = 1;
+using SA.iOS.GameKit;
+...
+ISN_GKScore scoreReporter1 = new ISN_GKScore("itunes.leaderboard.id.1");
+scoreReporter1.Value = 100;
+scoreReporter1.Context = 1;
 
-    ISN_GKScore scoreReporter2 = new ISN_GKScore("itunes.leaderboard.id.2");
-    scoreReporter2.Value = 100;
-    scoreReporter2.Context = 1;
+ISN_GKScore scoreReporter2 = new ISN_GKScore("itunes.leaderboard.id.2");
+scoreReporter2.Value = 100;
+scoreReporter2.Context = 1;
 
-    var scores = new List<ISN_GKScore>() {scoreReporter1, scoreReporter2};
+var scores = new List<ISN_GKScore>() {scoreReporter1, scoreReporter2};
 
-    ISN_GKScore.ReportScores(scores, (result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Score Report Success");
-        } else {
-            Debug.Log("Score Report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-        }
-    });
+ISN_GKScore.ReportScores(scores, (result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Score Report Success");
+    } else {
+        Debug.Log("Score Report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 ### Security and Score Reporting
 
@@ -117,36 +117,36 @@ There are times when you want to retrieve score data from Game Center. The most 
 
 See the example how to query the leaderboard score:
 ```csharp
-    using SA.iOS.GameKit;
-    using SA.iOS.Foundation;
-    ...
-    var leaderboardRequest = new ISN_GKLeaderboard();
-    leaderboardRequest.Identifier = "itunes.leaderboard.id";
-    leaderboardRequest.PlayerScope = ISN_GKLeaderboardPlayerScope.Global;
-    leaderboardRequest.TimeScope = ISN_GKLeaderboardTimeScope.AllTime;
-    leaderboardRequest.Range = new ISN_NSRange(1, 10);
-    leaderboardRequest.LoadScores((result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Score Load Success");
-            foreach(var score in result.Scores) {
-                Debug.Log(score.Value);
-                Debug.Log(score.Context);
-                Debug.Log(score.Date);
-                Debug.Log(score.Rank);
-                Debug.Log(score.Player.PlayerID);
-                Debug.Log(score.Player.DisplayName);
-                Debug.Log(score.Player.Alias);
-            }
-
-            Debug.Log(leaderboardRequest.MaxRange);
-            Debug.Log(leaderboardRequest.LocalPlayerScore.Value);
-            Debug.Log(leaderboardRequest.LocalPlayerScore.Context);
-            Debug.Log(leaderboardRequest.LocalPlayerScore.Date);
-            Debug.Log(leaderboardRequest.LocalPlayerScore.Rank);
-        } else {
-            Debug.Log("Score Load failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+using SA.iOS.GameKit;
+using SA.iOS.Foundation;
+...
+var leaderboardRequest = new ISN_GKLeaderboard();
+leaderboardRequest.Identifier = "itunes.leaderboard.id";
+leaderboardRequest.PlayerScope = ISN_GKLeaderboardPlayerScope.Global;
+leaderboardRequest.TimeScope = ISN_GKLeaderboardTimeScope.AllTime;
+leaderboardRequest.Range = new ISN_NSRange(1, 10);
+leaderboardRequest.LoadScores((result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Score Load Success");
+        foreach(var score in result.Scores) {
+            Debug.Log(score.Value);
+            Debug.Log(score.Context);
+            Debug.Log(score.Date);
+            Debug.Log(score.Rank);
+            Debug.Log(score.Player.PlayerID);
+            Debug.Log(score.Player.DisplayName);
+            Debug.Log(score.Player.Alias);
         }
-    });
+
+        Debug.Log(leaderboardRequest.MaxRange);
+        Debug.Log(leaderboardRequest.LocalPlayerScore.Value);
+        Debug.Log(leaderboardRequest.LocalPlayerScore.Context);
+        Debug.Log(leaderboardRequest.LocalPlayerScore.Date);
+        Debug.Log(leaderboardRequest.LocalPlayerScore.Rank);
+    } else {
+        Debug.Log("Score Load failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 ## Extending Leaderboards Using Score Contexts
 
