@@ -15,10 +15,10 @@ If you want to add and handle similar menu items for your app, you need to compl
 
 You can check if the application has been launched with shortcut item by checking [**GetAppOpenShortcutItem**](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIApplicationDelegate.html#SA_iOS_UIKit_ISN_UIApplicationDelegate_GetAppOpenShortcutItem) value. (if a value is empty, an application has been launched normally)
 ```csharp
-    namespace SA.iOS.UIKit 
-    ...
-    var iteam = ISN_UIApplication.ApplicationDelegate.GetAppOpenShortcutItem();
-    if(iteam != null) {
-        Debug.Log(iteam.Type);
-    }
+namespace SA.iOS.UIKit 
+...
+var iteam = ISN_UIApplication.ApplicationDelegate.GetAppOpenShortcutItem();
+if(iteam != null) {
+    Debug.Log(iteam.Type);
+}
 ```
