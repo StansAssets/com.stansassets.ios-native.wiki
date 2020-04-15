@@ -24,9 +24,9 @@ It's not possible to open or check if an app is installed by application bundle 
 
 For example, [Facebook](https://itunes.apple.com/us/app/facebook/id284882215?mt=8) app has **fb://** Custom URL Scheme. And here is an example how you can check if this scheme is registered on a current device.
 ```csharp
-    using SA.iOS.UIKit;
-    ...
-    bool result = ISN_UIApplication.CanOpenURL("fb://");
+using SA.iOS.UIKit;
+...
+bool result = ISN_UIApplication.CanOpenURL("fb://");
 ```
 If the result is _TRUE,_ it means that application that supports this scheme is currently installed on a device. And you can query this application by a URL scheme.
 
@@ -36,9 +36,9 @@ When you want to send data to an app that implements a custom URL scheme, create
 
 The following code fragment illustrates how one app can ask the Facebook app to open a feed page.
 ```csharp
-    using SA.iOS.UIKit;
-    ...
-    ISN_UIApplication.OpenURL("fb://feed");
+using SA.iOS.UIKit;
+...
+ISN_UIApplication.OpenURL("fb://feed");
 ```
 **Note:** There is no callback: full control passes to the app you query. And there is no way to find out what is happening or happened inside that app after a query is sent.
 
@@ -67,7 +67,7 @@ You can specify phone links explicitly in both web and native iOS apps using the
 
 Example:
 ```csharp
-    ISN_UIApplication.OpenURL("tel:" + number);
+ISN_UIApplication.OpenURL("tel:" + number);
 ```
 [Link for Apple documentation on the tel: url scheme](https://developer.apple.com/library/ios/featuredarticles/iPhoneURLScheme_Reference/PhoneLinks/PhoneLinks.html)
 
