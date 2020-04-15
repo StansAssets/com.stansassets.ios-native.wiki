@@ -8,21 +8,21 @@
 
 Use the following methods of [ISN_TextMessage](https://api.stansassets.com/ios-native/SA.iOS.Social.ISN_TextMessage.html) for composing and sending text message.
 ```csharp
-    void Send(string body, string recipient, Action<TextMessageComposeResult> callback = null);
-    void Send(string body, string recipient, Texture2D image, Action<TextMessageComposeResult> callback = null);
-    void Send(string body, string recipient, Texture2D[] images, Action<TextMessageComposeResult> callback = null);
-    void Send(string body, string[] recipients, Action<TextMessageComposeResult> callback = null);
-    void Send(string body, string[] recipients, Texture2D image, Action<TextMessageComposeResult> callback = null);
-    void Send(string body, string[] recipients, Texture2D[] images, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string recipient, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string recipient, Texture2D image, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string recipient, Texture2D[] images, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string[] recipients, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string[] recipients, Texture2D image, Action<TextMessageComposeResult> callback = null);
+void Send(string body, string[] recipients, Texture2D[] images, Action<TextMessageComposeResult> callback = null);
 ```
 See the sending example below:
 ```csharp
-    using SA.iOS.Social;
-    ...
+using SA.iOS.Social;
+...
 
-    ISN_TextMessage.Send("Hello Google", "+18773555787", HandleOnTextMessageResult);
+ISN_TextMessage.Send("Hello Google", "+18773555787", HandleOnTextMessageResult);
 
-    void HandleOnTextMessageResult(TextMessageComposeResult result) {
-        Debug.Log("Message result: " + result);
-    }
+void HandleOnTextMessageResult(TextMessageComposeResult result) {
+    Debug.Log("Message result: " + result);
+}
 ```
