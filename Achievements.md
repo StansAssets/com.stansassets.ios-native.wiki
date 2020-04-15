@@ -44,58 +44,58 @@ When designing a game that uses Game Center achievements, you need to balance th
 
 See the example how to report a single achievement progress in a code snippet below:
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKAchievement achievement = new ISN_GKAchievement("itunes.achievement.id");
-    achievement.PercentComplete = 50.0f;
-    achievement.Report((result) => {
-    	if(result.IsSucceeded) {
-    		Debug.Log("Achievement reported");
-    	} else {
-    		Debug.Log("Achievement report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-    	}
-    });
+using SA.iOS.GameKit;
+...
+ISN_GKAchievement achievement = new ISN_GKAchievement("itunes.achievement.id");
+achievement.PercentComplete = 50.0f;
+achievement.Report((result) => {
+    if(result.IsSucceeded) {
+        Debug.Log("Achievement reported");
+    } else {
+        Debug.Log("Achievement report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 Whenever you need to submit more achievement updates at the same time, you may use the [**ReportAchievements**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_ReportAchievements_List_SA_iOS_GameKit_ISN_GKAchievement__Action_SA_Result__) method. Calling this method reports each of the achievements in the array Processing multiple achievements at once allows the entire operation to be processed more efficiently.
 
 See the example below:
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKAchievement achievement1 = new ISN_GKAchievement("itunes.achievement.id.1");
-    achievement.PercentComplete = 50.0f;
+using SA.iOS.GameKit;
+...
+ISN_GKAchievement achievement1 = new ISN_GKAchievement("itunes.achievement.id.1");
+achievement.PercentComplete = 50.0f;
 
-    ISN_GKAchievement achievement2 = new ISN_GKAchievement("itunes.achievement.id.2");
-    achievement.PercentComplete = 70.0f;
+ISN_GKAchievement achievement2 = new ISN_GKAchievement("itunes.achievement.id.2");
+achievement.PercentComplete = 70.0f;
 
-    var achievements = new List<ISN_GKAchievement>() { achievement1, achievement2 };
+var achievements = new List<ISN_GKAchievement>() { achievement1, achievement2 };
 
-    ISN_GKAchievement.ReportAchievements(achievements, (result) => {
-        if (result.IsSucceeded) {
-            Debug.Log("Achievements reported");
-        } else {
-            Debug.Log("Achievements report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-        }
-    });
+ISN_GKAchievement.ReportAchievements(achievements, (result) => {
+    if (result.IsSucceeded) {
+        Debug.Log("Achievements reported");
+    } else {
+        Debug.Log("Achievements report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 ## Loading Achievement Progress
 
 You load the local player’s current progress information from Game Center by calling the [**LoadAchievements**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html#SA_iOS_GameKit_ISN_GKAchievement_LoadAchievements_Action_SA_iOS_GameKit_ISN_GKAchievementsResult__) method. If the operation completes successfully, it returns an array of [ISN_GKAchievement](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKAchievement.html) objects, one object for each achievement your game previously reported progress for.
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKAchievement.LoadAchievements((result) => {
-    	if(result.IsSucceeded) {
-    		foreach(ISN_GKAchievement achievement in result.Achievements) {
-    			Debug.Log(achievement.Identifier);
-    			Debug.Log(achievement.PercentComplete);
-    			Debug.Log(achievement.LastReportedDate);
-    			Debug.Log(achievement.Completed);
-    		}
-    	} else {
-    		Debug.Log("LoadAchievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-    	}
-    });
+using SA.iOS.GameKit;
+...
+ISN_GKAchievement.LoadAchievements((result) => {
+    if(result.IsSucceeded) {
+        foreach(ISN_GKAchievement achievement in result.Achievements) {
+            Debug.Log(achievement.Identifier);
+            Debug.Log(achievement.PercentComplete);
+            Debug.Log(achievement.LastReportedDate);
+            Debug.Log(achievement.Completed);
+        }
+    } else {
+        Debug.Log("LoadAchievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+    }
+});
 ```
 ### Resetting Achievement Progress
 
@@ -103,13 +103,13 @@ You may want to allow the player to reset their progress on achievements in your
 
 When your game resets a player’s progress on achievements, all progress information is lost. Hidden achievements, if previously shown, are hidden again until your game reports progress on them. For example, if the only reason those achievements were originally hidden was that they were associated with an In-App Purchase, then you would reveal those achievements again.
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKAchievement.ResetAchievements((result) => {
-         if (result.IsSucceeded) {
-            Debug.Log("Reset Achievements Success");
-         } else {
-            Debug.Log("Reset Achievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
-         }
-    });
+using SA.iOS.GameKit;
+...
+ISN_GKAchievement.ResetAchievements((result) => {
+     if (result.IsSucceeded) {
+        Debug.Log("Reset Achievements Success");
+     } else {
+        Debug.Log("Reset Achievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+     }
+});
 ```
