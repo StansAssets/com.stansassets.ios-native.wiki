@@ -8,29 +8,29 @@
 
 ![](data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw==)The code snippet below demonstrates E-mail posting example:
 ```csharp
-    using SA.iOS.Social;
-    ...
+using SA.iOS.Social;
+...
 
-    ISN_Mail.Send("Mail Subject", "Mail Body", "mail@gmail.com", screenshot);
+ISN_Mail.Send("Mail Subject", "Mail Body", "mail@gmail.com", screenshot);
 ```
 We can also find out posting result
 ```csharp
-    using SA.iOS.Social;
-    ...
+using SA.iOS.Social;
+...
 
-    ISN_Mail.Send("Mail Subject", "Mail Body", "mail@gmail.com", screenshot, HandleOnMailPostResult);
+ISN_Mail.Send("Mail Subject", "Mail Body", "mail@gmail.com", screenshot, HandleOnMailPostResult);
 
-    void HandleOnMailPostResult(SA_Result result) {
-        if(result.IsSucceeded) {
-            Debug.Log("Mail Sent");
-        } else {
-            Debug.Log("Mail Failed");
-        }
+void HandleOnMailPostResult(SA_Result result) {
+    if(result.IsSucceeded) {
+        Debug.Log("Mail Sent");
+    } else {
+        Debug.Log("Mail Failed");
     }
+}
 ```
 **Note**: You can also use HTML format for your e-mail. See the example below:
 ```csharp
-    using SA.IOSNative.Social;
-    ...
-    ISN_Mail.Send("Mail Subject", "Mail Body  <strong> text html </strong> ", "mail@gmail.com", screenshot);
+using SA.IOSNative.Social;
+...
+ISN_Mail.Send("Mail Subject", "Mail Body  <strong> text html </strong> ", "mail@gmail.com", screenshot);
 ```
