@@ -19,15 +19,15 @@ Any device running your app, and attached to a user’s iCloud account, can uplo
 The following code snippet shows how to prepare your app to use the iCloud key-value store. Place code like this within your app initialization flow:
 
 ```csharp
-    SA.iOS.Foundation
-    ...
+SA.iOS.Foundation
+...
 
-    ISN_NSUbiquitousKeyValueStore.StoreDidChangeExternallyNotification.AddListener((notification) => {
-        // get changes that might have happened while this
-        // instance of your app wasn't running
-    });
+ISN_NSUbiquitousKeyValueStore.StoreDidChangeExternallyNotification.AddListener((notification) => {
+    // get changes that might have happened while this
+    // instance of your app wasn't running
+});
 
-    ISN_NSUbiquitousKeyValueStore.Synchronize();
+ISN_NSUbiquitousKeyValueStore.Synchronize();
 ```
 
 In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSStoreDidChangeExternallyNotification.html) notification, examine the user info dictionary and determine if you want to write the changes to your app’s local user defaults database. It’s important to decide deliberately whether or not to change your app’s settings based on iCloud-originated changes, as explained next.
@@ -37,10 +37,10 @@ In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](http
 Early in your app launch process check for iCloud availability by getting the value of the UbiquityIdentityToken.
 
 ```csharp
-    using SA.IOSNative.Foundation;
-    ...
-    string token =  ISN_NSFileManager.UbiquityIdentityToken;
-    Debug.Log(token);
+using SA.IOSNative.Foundation;
+...
+string token =  ISN_NSFileManager.UbiquityIdentityToken;
+Debug.Log(token);
 ```
 Access this property from your app’s main thread. The value of the property is a unique token representing the currently active iCloud account. You can compare tokens to detect if the current account is different from the previously used one
 
@@ -67,56 +67,56 @@ Similar to Unity [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPr
 And you can get [ISN_NSKeyValueObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSKeyValueObject.html) with the [KeyValueStoreObjectForKey](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_KeyValueStoreObjectForKey_System_String_) method. See some read / write examples below:
 
 ```csharp
-    SA.IOSNative.Foundation
-    ...
+SA.IOSNative.Foundation
+...
 
-    //string
-    ISN_NSUbiquitousKeyValueStore.SetString("string_key", "string value");
-    ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("string_key");
-    Debug.Log("key: " + kvObject.Key + " value: " + kvObject.StringValue);
+//string
+ISN_NSUbiquitousKeyValueStore.SetString("string_key", "string value");
+ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("string_key");
+Debug.Log("key: " + kvObject.Key + " value: " + kvObject.StringValue);
 
-    //float
-    ISN_NSUbiquitousKeyValueStore.SetFloat("float_key", 3.14f);
-    ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("float_key");
-    Debug.Log("key: " + kvObject.Key + " value: " + kvObject.FloatValue);
+//float
+ISN_NSUbiquitousKeyValueStore.SetFloat("float_key", 3.14f);
+ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("float_key");
+Debug.Log("key: " + kvObject.Key + " value: " + kvObject.FloatValue);
 
-    //bytes
-    byte[] data = Encoding.UTF8.GetBytes("bytes value");
-    ISN_NSUbiquitousKeyValueStore.SetBytes("bytes_key", data);
-    ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("bytes_key");
-    Debug.Log("key: " + kvObject.Key + " value: " + kvObject.BytesArrayValue);
+//bytes
+byte[] data = Encoding.UTF8.GetBytes("bytes value");
+ISN_NSUbiquitousKeyValueStore.SetBytes("bytes_key", data);
+ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("bytes_key");
+Debug.Log("key: " + kvObject.Key + " value: " + kvObject.BytesArrayValue);
 ```
 It's also interesting how you can use [SetObject](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html#SA_iOS_Foundation_ISN_NSUbiquitousKeyValueStore_SetObject_System_String_System_Object_) method. Let's say we have a PlayerInfo class that holds basic information about out current player:
 
 ```csharp
-    [Serializable]
-    class PlayerInfo
-    {
-       public string Name;
-       public int PlayerLevel;
-       public List<string> PlaterFreinds;
-    }
+[Serializable]
+class PlayerInfo
+{
+   public string Name;
+   public int PlayerLevel;
+   public List<string> PlaterFreinds;
+}
 ```
 We can save and load a whole class with the [ISN_NSUbiquitousKeyValueStore](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSUbiquitousKeyValueStore.html), see the example
 
 ```csharp
-    SA.iOS.Foundation
-    ...
+SA.iOS.Foundation
+...
 
-    PlayerInfo player  = new PlayerInfo();
-    ISN_NSUbiquitousKeyValueStore.SetObject("player", player);
-    ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("player");
-    player = kvObject.GetObject<PlayerInfo >("player");
-    Debug.Log("Player name: " + player.Name);
+PlayerInfo player  = new PlayerInfo();
+ISN_NSUbiquitousKeyValueStore.SetObject("player", player);
+ISN_NSKeyValueObject kvObject = ISN_NSUbiquitousKeyValueStore.KeyValueStoreObjectForKey("player");
+player = kvObject.GetObject<PlayerInfo >("player");
+Debug.Log("Player name: " + player.Name);
 ```
 Consider this as the replacement to [setArray](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/1417721-setarray?language=objc) & [setDictionary](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore/1417155-setdictionary?language=objc) method of Apple [NSUbiquitousKeyValueStore](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore?language=objc) class.
 
 You may also remove all the values from the iCloud Storage with the **Reset()** method. Use with caution.
 
 ```csharp
-    SA.iOS.Foundation
-    ...
-    ISN_NSUbiquitousKeyValueStore.Reset();
+SA.iOS.Foundation
+...
+ISN_NSUbiquitousKeyValueStore.Reset();
 ```
 ## Data Size Limits for Key-Value Storage
 
