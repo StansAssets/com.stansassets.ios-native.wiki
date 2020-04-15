@@ -6,9 +6,9 @@ Ensure that your support contact information is easy to find in your app and on 
 
 See the example below:
 ```csharp
-    using SA.iOS.StoreKit;
-    ...
-    ISN_SKStoreReviewController.RequestReview();
+using SA.iOS.StoreKit;
+...
+ISN_SKStoreReviewController.RequestReview();
 ```
 The result will be a popup similar to the one on a picture below:
 
@@ -20,8 +20,8 @@ You can't get the result of the review request, or find out how many stars user 
 
 To enable a user to initiate a review as a result of an action in the UI use a deep link to the App Store page for your app with the query parameter `action=write-review` appended to the URL.
 ```csharp
-    using SA.iOS.UIKit;
-    ...
-    string writeReviewURL = "https://itunes.apple.com/app/idXXXXXXXXXX?action=write-review";
-    ISN_UIApplication.OpenURL(writeReviewURL);
+using SA.iOS.UIKit;
+...
+string writeReviewURL = "https://itunes.apple.com/app/idXXXXXXXXXX?action=write-review";
+ISN_UIApplication.OpenURL(writeReviewURL);
 ```
