@@ -8,35 +8,35 @@ There are few configurations you can use to display the Game Center view control
 
 ### Achievements Page
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
-    viewController.ViewState = ISN_GKGameCenterViewControllerState.Achievements;
-    viewController.Show();
+using SA.iOS.GameKit;
+...
+ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
+viewController.ViewState = ISN_GKGameCenterViewControllerState.Achievements;
+viewController.Show();
 ```
 ### Challenges Page
 ```csharp
-    ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
-    viewController.ViewState = ISN_GKGameCenterViewControllerState.Challenges;
-    viewController.Show();
+ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
+viewController.ViewState = ISN_GKGameCenterViewControllerState.Challenges;
+viewController.Show();
 ```
 ### Leaderboards Page
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
-    viewController.ViewState = ISN_GKGameCenterViewControllerState.Leaderboards;
-    viewController.Show();
+using SA.iOS.GameKit;
+...
+ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
+viewController.ViewState = ISN_GKGameCenterViewControllerState.Leaderboards;
+viewController.Show();
 ```
 ### Leaderboard
 ```csharp
-    using SA.iOS.GameKit;
-    ...
-    ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
-    viewController.ViewState = ISN_GKGameCenterViewControllerState.Leaderboards;
-    viewController.LeaderboardIdentifier = "itunes.leaderboard.id";
-    viewController.LeaderboardTimeScope = ISN_GKLeaderboardTimeScope.Today;
-    viewController.Show();
+using SA.iOS.GameKit;
+...
+ISN_GKGameCenterViewController viewController = new ISN_GKGameCenterViewController();
+viewController.ViewState = ISN_GKGameCenterViewControllerState.Leaderboards;
+viewController.LeaderboardIdentifier = "itunes.leaderboard.id";
+viewController.LeaderboardTimeScope = ISN_GKLeaderboardTimeScope.Today;
+viewController.Show();
 ```
 ## Banner
 
