@@ -4,25 +4,25 @@ The [**CurrentLocale**](https://api.stansassets.com/ios-native/SA.iOS.Foundation
 
 See the code snippet below:
 ```csharp
-    using SA.iOS.Foundation;
-    ...
-    var currentLocale = ISN_NSLocale.CurrentLocale;
-    Debug.Log("currentLocale.Identifier: " + currentLocale.Identifier);
-    Debug.Log("currentLocale.CountryCode: " + currentLocale.CountryCode);
-    Debug.Log("currentLocale.CurrencyCode: " + currentLocale.CurrencyCode);
-    Debug.Log("currentLocale.LanguageCode: " + currentLocale.LanguageCode);
-    Debug.Log("currentLocale.CurrencySymbol: " + currentLocale.CurrencySymbol);
+using SA.iOS.Foundation;
+...
+var currentLocale = ISN_NSLocale.CurrentLocale;
+Debug.Log("currentLocale.Identifier: " + currentLocale.Identifier);
+Debug.Log("currentLocale.CountryCode: " + currentLocale.CountryCode);
+Debug.Log("currentLocale.CurrencyCode: " + currentLocale.CurrencyCode);
+Debug.Log("currentLocale.LanguageCode: " + currentLocale.LanguageCode);
+Debug.Log("currentLocale.CurrencySymbol: " + currentLocale.CurrencySymbol);
 ```
 If you want a local instance that always reflects the current configuration, use the one provided by the [**AutoupdatingCurrentLocale**](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSLocale.html#SA_iOS_Foundation_ISN_NSLocale_AutoUpdatingCurrentLocale) property instead.
 ```csharp
-    using SA.iOS.Foundation;
-    ...
-    var locale = ISN_NSLocale.AutoUpdatingCurrentLocale;
-    Debug.Log("Identifier: " + locale.Identifier);
-    Debug.Log("CountryCode: " + locale.CountryCode);
-    Debug.Log("CurrencyCode: " + locale.CurrencyCode);
-    Debug.Log("LanguageCode: " + locale.LanguageCode);
-    Debug.Log("CurrencySymbol: " + locale.CurrencySymbol);
+using SA.iOS.Foundation;
+...
+var locale = ISN_NSLocale.AutoUpdatingCurrentLocale;
+Debug.Log("Identifier: " + locale.Identifier);
+Debug.Log("CountryCode: " + locale.CountryCode);
+Debug.Log("CurrencyCode: " + locale.CurrencyCode);
+Debug.Log("LanguageCode: " + locale.LanguageCode);
+Debug.Log("CurrencySymbol: " + locale.CurrencySymbol);
 ```
 #### System Language
 
@@ -32,19 +32,19 @@ Users choose a primary language when configuring a device, as described in [Revi
 
 For more information about language localization in your app, see [Language and Locale IDs](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/LanguageandLocaleIDs/LanguageandLocaleIDs.html#//apple_ref/doc/uid/10000171i-CH15).
 ```csharp
-    using SA.iOS.Foundation;
-    ...
+using SA.iOS.Foundation;
+...
 
-    var preferredLanguage = ISN_NSLocale.PreferredLanguage;
-    Debug.Log("preferredLanguage : " + preferredLanguage );
+var preferredLanguage = ISN_NSLocale.PreferredLanguage;
+Debug.Log("preferredLanguage : " + preferredLanguage );
 ```
 #### Preferred Language
 
 Use preffered localization
 ```csharp
-    using SA.iOS.Foundation;
-    ...
+using SA.iOS.Foundation;
+...
 
-    var preferredLocalization = ISN_NSBundle.MainBundle.PreferredLocalization;
-    Debug.Log("PreferredLocalization: " + preferredLocalization);
+var preferredLocalization = ISN_NSBundle.MainBundle.PreferredLocalization;
+Debug.Log("PreferredLocalization: " + preferredLocalization);
 ```
