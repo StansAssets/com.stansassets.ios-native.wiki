@@ -1,4 +1,4 @@
-Many games offer scoring systems that measure how well a player does in the game. Scores are not just a way for players to measure their own progress; they also provide a way for players to compare their skills with those of other players. In Game Center, a leaderboard is a database of score data. Your game posts scores to a leaderboard so that the player can later view those scores.
+Many games offer scoring systems that measure how well a player does in the game. Scores are not just a way for players to measure their own progress; they also provide a way for players to compare their skills with those of other players. In `GameCenter`, a leaderboard is a database of score data. Your game posts scores to a leaderboard so that the player can later view those scores.
 
 When you add leaderboards to your game, you define what a score means in your game and how score data is formatted for display.
 
@@ -53,6 +53,7 @@ When you design a scoring mechanism, make sure that you consider the range of po
 When you define your leaderboards in iTunes Connect, one leaderboard is designated as the _default leaderboard_. When your game performs a leaderboard task without specifying a leaderboard, the default leaderboard is automatically chosen.
 
 The initial value for the default leaderboard is the value you assign in iTunes Connect. However, as a player plays your game, you can set a different default leaderboard for that player. You can change the default leaderboard automatically when reporting a new score or you can change the default leaderboard independent of score reporting. For example, if your game has multiple sequential levels and a leaderboard for each level, you can change the default leaderboard each time the local player advances to a higher level. That way, future scores (or displayed leaderboards) automatically show the best level the player has played.
+[Learn more about Default Leaderboard](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Default-Leaderboard)
 
 ## Reporting Scores to Game Center
 
