@@ -19,6 +19,7 @@
 * [Authentication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication)
 * [Game Center UI](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Game-Center-UI)
 * [Leaderboards](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Leaderboards)
+* [Default Leaderboard](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Default-Leaderboard)
 * [Achievements](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Achievements)
 * [Saving A Game](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Saving-A-Game)
 
