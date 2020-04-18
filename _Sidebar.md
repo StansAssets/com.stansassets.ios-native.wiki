@@ -90,6 +90,7 @@
 #### MediaPlayer
 * [Remote Command Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Remote-Command-Center)
 * [Music Player](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Music-Player)
+* [Displaying a Media Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Displaying-a-Media-Picker)
 
 #### Core Location
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started-(Core-Location))
