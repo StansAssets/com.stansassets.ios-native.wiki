@@ -16,92 +16,33 @@ Create an instance of a music player to play media items in your app. There are 
 
 ### Use Example
 
-First of all, you need to create an instance of ISN_MPMusicPlayerController, you can use one of the 3 options, based on your application needs. The ISN_MPMusicPlayerController class is based on iOS [MPMusicPlayerController](https://developer.apple.com/documentation/mediaplayer/mpmusicplayercontroller?language=objc) class. Let us know if there is some feature that you are missing comparing to full iOS API
+First of all, you need to create an instance of [ISN_MPMusicPlayerController](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html), you can use one of the 3 options, based on your application needs. The [ISN_MPMusicPlayerController](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html) class is based on iOS [MPMusicPlayerController](https://developer.apple.com/documentation/mediaplayer/mpmusicplayercontroller?language=objc) class. Let us know if there is some feature that you are missing comparing to full iOS API
 
-**_System music player_**
+### System music player
 ```csharp
 using SA.iOS.MediaPlayer;
 ...
 
 var player = ISN_MPMusicPlayerController.SystemMusicPlayer;
 ```
-**_Application music player_**
+### Application music player
 ```csharp
 using SA.iOS.MediaPlayer;
 ...
 
 var player = ISN_MPMusicPlayerController.ApplicationMusicPlayer;
 ```
-**_Application queue player_**
+### Application queue player
 ```csharp
 using SA.iOS.MediaPlayer;
 ...
 
 var player = ISN_MPMusicPlayerController.ApplicationQueuePlayer;
 ```
-Once you have an [**ISN_MPMusicPlayerController**](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html) instance you can control playback using the class available methods:
-```csharp
-public class ISN_MPMusicPlayerController {
+Once you have an [ISN_MPMusicPlayerController](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html) instance you can control playback using the class available methods.
 
-    //--------------------------------------
-    // Public Methods
-    //--------------------------------------
-
-    /// <summary>
-    /// Play current player track
-    /// </summary>
-    public void Play();
-
-    /// <summary>
-    /// Stop current player track
-    /// </summary>
-    public void Stop();
-
-    /// <summary>
-    /// Pause current player track
-    /// </summary>
-    public void Pause();
-
-    /// <summary>
-    /// Starts playback of the next media item in the playback queue; 
-    /// or, the music player is not playing, designates the next media item as the next to be played.
-    /// </summary>
-    public void SkipToNextItem();
-
-    /// <summary>
-    /// Starts playback of the previous media item in the playback queue; 
-    /// or, the music player is not playing, designates the previous media item as the next to be played.
-    /// </summary>
-    public void SkipToPreviousItem();
-
-    /// <summary>
-    /// Sets a music player's playback queue using with media items identified by the store identifiers.
-    /// </summary>
-    /// <param name="storeIDs">An array of store identifiers associated with the media items to be added to the queue.</param>
-    public void SetQueueWithStoreIDs(params string[] storeIDs);
-
-    //--------------------------------------
-    // Get / Set
-    //--------------------------------------
-
-    /// <summary>
-    /// You determine a music player’s state by checking the playbackState property. 
-    /// Depending on the property’s value, 
-    /// you can update your application’s user interface or take other appropriate action.
-    /// </summary>
-    public ISN_MPMusicPlaybackState PlaybackState {get;}
-
-    /// <summary>
-    /// The currently-playing media item, or the media item, 
-    /// within a queue, that you have designated to begin playback with.
-    /// </summary>
-    public ISN_MPMediaItem NowPlayingItem  {get;}
-
-}  
-```
-### Current Track Info
-
-The current track info is represented as [ISN_MPMediaItem](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMediaItem.html) object which is based on [MPMediaItem](https://developer.apple.com/documentation/mediaplayer/mpmediaitem?language=objc) native class. Let us know if there is some feature that you are missing compared to [MPMediaItem](https://developer.apple.com/documentation/mediaplayer/mpmediaitem?language=objc). The code snippet below shows ho yo retrieve information of current track from the player.
+## Current Track Info
+The current track info is represented as [ISN_MPMediaItem](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMediaItem.html) object which is based on [MPMediaItem](https://developer.apple.com/documentation/mediaplayer/mpmediaitem?language=objc) native class. Let us know if there is some feature that you are missing compared to [MPMediaItem](https://developer.apple.com/documentation/mediaplayer/mpmediaitem?language=objc). The code snippet below shows ho yo retrieve information of the current track from the player.
 ```csharp
 using SA.iOS.MediaPlayer;
 ...
@@ -118,7 +59,7 @@ Debug.Log("item.Lyrics: " + item.Lyrics);
 ```
 ### Playback Notifications
 
-You can subscribe to the media player playback notification via the [Notification Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Notification-Center). You also might want to begin generating playback notifications using the [**BeginGeneratingPlaybackNotifications**](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_BeginGeneratingPlaybackNotifications) method. The code snippet below dementates hot to subscribe to the [**NowPlayingItemDidChange**](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_NowPlayingItemDidChange) and [**PlaybackStateDidChange**](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_PlaybackStateDidChange) player events.
+You can subscribe to the media player playback notification via the [Notification Center](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Notification-Center). You also might want to begin generating playback notifications using the [BeginGeneratingPlaybackNotifications](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_BeginGeneratingPlaybackNotifications) method. The code snippet below dementates hot to subscribe to the [NowPlayingItemDidChange](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_NowPlayingItemDidChange) and [PlaybackStateDidChange](https://api.stansassets.com/ios-native/SA.iOS.MediaPlayer.ISN_MPMusicPlayerController.html#SA_iOS_MediaPlayer_ISN_MPMusicPlayerController_PlaybackStateDidChange) player events.
 ```csharp
 using SA.iOS.Foundation;
 using SA.iOS.MediaPlayer;
