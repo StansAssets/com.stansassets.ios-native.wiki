@@ -33,7 +33,7 @@ PHFetchOptions *fetchOptions = [PHFetchOptions new];
 fetchOptions.sortDescriptors = @[[NSSortDescriptor sortDescriptorWithKey:@"creationDate" ascending:false]];
 PHFetchResult *result = [PHAsset fetchAssetsWithMediaType:PHAssetMediaTypeImage options:fetchOptions];
 
- NSString *localIdentifier = assetToShare.localIdentifier;
+NSString *localIdentifier = assetToShare.localIdentifier;
 NSString *urlString = [NSString stringWithFormat:@"instagram://library?LocalIdentifier=%@",localIdentifier];
 NSURL *instagramURL = [NSURL URLWithString:urlString];
 if ([[UIApplication sharedApplication] canOpenURL: instagramURL])
