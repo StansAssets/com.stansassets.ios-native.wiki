@@ -13,7 +13,7 @@ To enable your app to respond to user input, adopt the [ISN_IMPMediaPickerContro
 ```csharp
 class MyMediaPickerDelegate : ISN_IMPMediaPickerControllerDelegate
 {
-    ....
+    ...
 }
 ```
 
