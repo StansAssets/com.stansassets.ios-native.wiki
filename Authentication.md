@@ -242,12 +242,12 @@ After successful authentication, you may use any of the local player fileds. The
 ```csharp
 using SA.iOS.GameKit;
 ...
-ISN_GKLocalPlayer player = ISN_GKLocalPlayer.LocalPlayer;
-Debug.Log(player.PlayerID);
-Debug.Log(player.Alias);
-Debug.Log(player.DisplayName);
-Debug.Log(player.Authenticated);
-Debug.Log(player.Underage);
+var player = ISN_GKLocalPlayer.LocalPlayer;
+Debug.Log($"player id: {player.PlayerID}");
+Debug.Log($"player Alias: {player.Alias}");
+Debug.Log($"player DisplayName: {player.DisplayName}");
+Debug.Log($"player Authenticated: {player.Authenticated}");
+Debug.Log($"player Underage: {player.Underage}");
 ```
 ### Player Photo
 
