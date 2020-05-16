@@ -300,14 +300,14 @@ If the generated and retrieved signatures match, the local player has been authe
 
 See the example below
 ```csharp
-player.GenerateIdentityVerificationSignatureWithCompletionHandler((signatureResult) => {
-    if(result.IsSucceeded) {
-        Debug.Log("signatureResult.PublicKeyUrl: " + signatureResult.PublicKeyUrl);
-        Debug.Log("signatureResult.Timestamp: " + signatureResult.Timestamp);
-        Debug.Log("signatureResult.Salt.Length: " + signatureResult.Salt.Length);
-        Debug.Log("signatureResult.Signature.Length: " + signatureResult.Signature.Length);
+player.GenerateIdentityVerificationSignatureWithCompletionHandler(signatureResult => {
+    if(signatureResult.IsSucceeded) {
+        Debug.Log($"signatureResult.PublicKeyUrl: {signatureResult.PublicKeyUrl}");
+        Debug.Log($"signatureResult.Timestamp: {signatureResult.Timestamp}");
+        Debug.Log($"signatureResult.Salt.Length: {signatureResult.Salt.Length}");
+        Debug.Log($"signatureResult.Signature.Length: {signatureResult.Signature.Length}");
     } else {
-        Debug.Log("IdentityVerificationSignature has failed: " + signatureResult.Error.FullMessage);
+        Debug.LogError($"IdentityVerificationSignature has failed: {signatureResult.Error.FullMessage}");
     }
 });
 ```
