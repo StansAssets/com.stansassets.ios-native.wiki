@@ -87,13 +87,13 @@ using SA.iOS.GameKit;
 ISN_GKAchievement.LoadAchievements((result) => {
     if(result.IsSucceeded) {
         foreach(ISN_GKAchievement achievement in result.Achievements) {
-            Debug.Log(achievement.Identifier);
-            Debug.Log(achievement.PercentComplete);
-            Debug.Log(achievement.LastReportedDate);
-            Debug.Log(achievement.Completed);
+            Debug.Log($"achievement id: {achievement.Identifier}");
+            Debug.Log($"achievement PercentComplete: {achievement.PercentComplete}");
+            Debug.Log($"achievement LastReportedDate: {achievement.LastReportedDate}");
+            Debug.Log($"achievement Completed: {achievement.Completed}");
         }
     } else {
-        Debug.Log("LoadAchievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+        Debug.LogError($"LoadAchievements failed! Code: {result.Error.Code} Message: {result.Error.Message}");
     }
 });
 ```
@@ -109,7 +109,7 @@ ISN_GKAchievement.ResetAchievements((result) => {
      if (result.IsSucceeded) {
         Debug.Log("Reset Achievements Success");
      } else {
-        Debug.Log("Reset Achievements failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+        Debug.LogError($"Reset Achievements failed! Code: {result.Error.Code} Message: {result.Error.Message}");
      }
 });
 ```
