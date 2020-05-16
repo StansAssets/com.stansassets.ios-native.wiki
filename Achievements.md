@@ -52,7 +52,7 @@ achievement.Report((result) => {
     if(result.IsSucceeded) {
         Debug.Log("Achievement reported");
     } else {
-        Debug.Log("Achievement report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+        Debug.LogError($"Achievement report failed! Code: {result.Error.Code} Message: {result.Error.Message}");
     }
 });
 ```
