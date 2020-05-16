@@ -31,9 +31,9 @@ using SA.IOSNative.GameKit;
 byte[] data = Encoding.UTF8.GetBytes("data A");
 ISN_GKLocalPlayer.SavedGame("file_name", data, (ISN_GKSavedGameSaveResult result) => {
     if (result.IsSucceeded) {
-        Debug.Log(result.SavedGame.Name);
-        Debug.Log(result.SavedGame.DeviceName);
-        Debug.Log(result.SavedGame.ModificationDate);
+        Debug.Log($"Saved game name: {result.SavedGame.Name}");
+        Debug.Log($"Saved game device name: {result.SavedGame.DeviceName}");
+        Debug.Log($"Saved game modification date: {result.SavedGame.ModificationDate}");
     } else {
         Debug.Log("SavedGame is failed! With: " + result.Error.Code + " and description: " + result.Error.Message);
     }
