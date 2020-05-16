@@ -57,15 +57,30 @@ Two common errors that can be received by your game are worth describing in more
 
 **Warning**: The Authenticate method above is deprecated. Use the [**setAuthenticateHandler**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) instead.
 ```csharp
-ISN_GKLocalPlayer.setAuthenticateHandler(HandlerUserAuthentication);
-
-private void HandlerUserAuthentication(SA_Result result) {
+ISN_GKLocalPlayer.SetAuthenticateHandler(result => {
     if (result.IsSucceeded) {
         Debug.Log("Authenticate is succeeded!");
-    } else {
-        Debug.Log("Authenticate is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+        var player = ISN_GKLocalPlayer.LocalPlayer;
+        Debug.Log($"player id: {player.PlayerID}");
+        Debug.Log($"player Alias: {player.Alias}");
+        Debug.Log($"player DisplayName: {player.DisplayName}");
+        Debug.Log($"player Authenticated: {player.Authenticated}");
+        Debug.Log($"player Underage: {player.Underage}");
+        player.GenerateIdentityVerificationSignatureWithCompletionHandler(signatureResult => {
+            if(signatureResult.IsSucceeded) {
+                Debug.Log($"signatureResult.PublicKeyUrl: {signatureResult.PublicKeyUrl}");
+                Debug.Log($"signatureResult.Timestamp: {signatureResult.Timestamp}");
+                Debug.Log($"signatureResult.Salt.Length: {signatureResult.Salt.Length}");
+                Debug.Log($"signatureResult.Signature.Length: {signatureResult.Signature.Length}");
+            } else {
+                Debug.LogError($"IdentityVerificationSignature has failed: {signatureResult.Error.FullMessage}");
+            }
+        });
     }
-}
+    else {
+        Debug.LogError($"Authenticate is failed! Error with code: {result.Error.Code} and description: {result.Error.Message}");
+    }
+});
 ```
 The reason it was changed is the following.
 
