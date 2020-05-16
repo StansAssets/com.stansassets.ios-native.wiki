@@ -141,7 +141,7 @@ Nex scenario.
 4.  User exists your app (without closing)
 5.  User opens your app again -> the GC sing in the dialog will be present
 
-You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Authg HAndler, you will get an update every time it happens.
+You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Auth Handler, you will get an update every time it happens.
 
 So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
@@ -210,7 +210,7 @@ The only thing you can do is to show the dialog with the explanation that the us
 4.  User exists your app (without closing)
 5.  User opens your app again -> the GC sing in the dialog will be present
 
-You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Authg HAndler, you will get an update every time it happens.
+You don't need to do anything in order to implement this case. If the user wasn't singed with GC, every time he will open your application, the GC sing in the dialog will show up. And since you already subscribed to Auth Handler, you will get an update every time it happens.
 
 So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
