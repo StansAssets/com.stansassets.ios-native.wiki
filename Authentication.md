@@ -98,13 +98,13 @@ You should never call setAuthenticateHandler again during the application sessio
 
 But user status may change, so expect the callback you set with using setAuthenticateHandler method will be called several times (in case user auth status is changed) and you need to react accordingly (update your UI, set code flags, whatever else you need to update based on the user GC auth state)
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is succeeded.
 3.  All Good
 
 This is the most common scenario and the most simple one. Let's now talk about a few more complicated items.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User clicks Leaderboards button (any other piece of GC related UI in your game)
@@ -135,7 +135,7 @@ User need to leave your application and sing using iOS settings app, or restart 
 
 Nex scenario.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User exists your app (without closing)
@@ -145,14 +145,14 @@ You don't need to do anything in order to implement this case. If the user wasn'
 
 So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User exists your app (without closing)
 5.  User sing in into GC using the settings app.
 6.  User opens your app -> You are getting auth callback with success state.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  User auth is succeeded.
 3.  The user plays the game.
 4.  User exists your app (without closing)
@@ -175,13 +175,13 @@ You should never call setAuthenticateHandler again during the application sessio
 
 But user status may change, so expect the callback you set with using setAuthenticateHandler method will be called several times (in case user auth status is changed) and you need to react accordingly (update your UI, set code flags, whatever else you need to update based on the user GC auth state)
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is succeeded.
 3.  All Good
 
 This is the most common scenario and the most simple one. Let's now talk about a few more complicated items.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User clicks Leaderboards button (any other piece of GC related UI in your game)
@@ -204,7 +204,7 @@ The only thing you can do is to show the dialog with the explanation that the us
 
 **Nex scenario.**
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User exists your app (without closing)
@@ -214,14 +214,14 @@ You don't need to do anything in order to implement this case. If the user wasn'
 
 So you only need to be aware that [**HandlerUserAuthentication**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_setAuthenticateHandler_Action_SA_Result__) (see the snippet above) may be called several times per session and act accordingly.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  The user auth is failed.
 3.  The user plays the game without GC.
 4.  User exists your app (without closing)
 5.  User sing in into GC using the settings app.
 6.  User opens your app -> You are getting auth callback with success state.
 
-1.  Game lunched and setAuthenticateHandler called.
+1.  Game launched and setAuthenticateHandler called.
 2.  User auth is succeeded.
 3.  The user plays the game.
 4.  User exists your app (without closing)
