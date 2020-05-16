@@ -74,7 +74,7 @@ ISN_GKAchievement.ReportAchievements(achievements, (result) => {
     if (result.IsSucceeded) {
         Debug.Log("Achievements reported");
     } else {
-        Debug.Log("Achievements report failed! Code: " + result.Error.Code + " Message: " + result.Error.Message);
+        Debug.LogError($"Achievements report failed! Code: {result.Error.Code} Message: {result.Error.Message}");
     }
 });
 ```
