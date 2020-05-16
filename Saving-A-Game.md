@@ -35,7 +35,7 @@ ISN_GKLocalPlayer.SavedGame("file_name", data, (ISN_GKSavedGameSaveResult result
         Debug.Log($"Saved game device name: {result.SavedGame.DeviceName}");
         Debug.Log($"Saved game modification date: {result.SavedGame.ModificationDate}");
     } else {
-        Debug.Log("SavedGame is failed! With: " + result.Error.Code + " and description: " + result.Error.Message);
+        Debug.LogError($"SavedGame is failed! With: {result.Error.Code} and description: {result.Error.Message}");
     }
 });
 ```
@@ -45,18 +45,18 @@ Players want to continue to play games they have saved, whether they saved the g
 ```csharp
 using SA.IOSNative.GameKit;
 ...
-ISN_GKLocalPlayer.FetchSavedGames((ISN_GKSavedGameFetchResult result) => {
+ISN_GKLocalPlayer.FetchSavedGames(result => {
     if (result.IsSucceeded) {
-        Debug.Log("Loaded " + result.SavedGames.Count + " saved games");
-        foreach (ISN_GKSavedGame game in result.SavedGames) {
-            Debug.Log(game.Name);
-            Debug.Log(game.DeviceName);
-            Debug.Log(game.ModificationDate);
+        Debug.Log($"Loaded {result.SavedGames.Count} saved games");
+        foreach (var game in result.SavedGames) {
+            Debug.Log($"saved game name: {game.Name}");
+            Debug.Log($"saved game DeviceName: {game.DeviceName}");
+            Debug.Log($"saved game ModificationDate: {game.ModificationDate}");
         }
+        m_fetchedSavedGames = result.SavedGames;
     }
     else {
-        Debug.Log("Fetching saved games is failed! " +
-        "With: " + result.Error.Code + " and description: " + result.Error.Message);
+        Debug.LogError($"Fetching saved games is failed! With: {result.Error.Code} and description: {result.Error.Message}");
     }
 });
 ```
@@ -65,13 +65,16 @@ After you have resolved any conflicts, present the list of saved games to the pl
 using SA.IOSNative.GameKit;
 ...
 ISN_GKSavedGame game = GetUserPickedSave();
-ISN_GKLocalPlayer.LoadGameData(game, (ISN_GKSavedGameLoadResult result) => {
+ISN_GKLocalPlayer.LoadGameData(game, result => {
     if (result.IsSucceeded) {
-        Debug.Log("Loading game data is succeeded! " +
-                  "StringData = " + result.StringData + " " +
-                  "byte array length " + result.BytesArrayData.Length);
+        Debug.Log($"Loading game data is succeeded! StringData = {result.StringData} byte array length: {result.BytesArrayData.Length}");
+        var myButes = string.Empty;
+        foreach(var b in result.BytesArrayData) {
+            myButes += b.ToString() + ",";
+        }
+        Debug.Log($"BytesArrayData: {myButes}");
     } else {
-        Debug.Log("Loading game data is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+        Debug.LogError($"Loading game data is failed! Error with code: {result.Error.Code} and description: {result.Error.Message}");
     }
 });
 ```
@@ -81,11 +84,12 @@ With users having multiple devices, it is not unusual for a player to be playing
 
 After determining that there is a conflict between saved games, you need to create an array containing only the [ISN_GKSavedGame](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKSavedGame.html) objects for the conflicting games. You then send the array to the [**ResolveConflictingSavedGames**](https://api.stansassets.com/ios-native/SA.iOS.GameKit.ISN_GKLocalPlayer.html#SA_iOS_GameKit_ISN_GKLocalPlayer_ResolveConflictingSavedGames_List_System_String__System_Byte___Action_SA_iOS_GameKit_ISN_GKSavedGameFetchResult__) method. This method resolves any saved game conflicts and modifies the array so that it does not contain any saved game conflicts.
 ```csharp
-ISN_GKLocalPlayer.ResolveConflictingSavedGames(m_conflictedSavedGames, data, (ISN_GKSavedGameFetchResult result) => {
+ISN_GKLocalPlayer.ResolveConflictingSavedGames(m_conflictedSavedGames, data, result => {
     if (result.IsSucceeded) {
         Debug.Log("Resolve Conflicted Saved Games is succeeded!");
-    } else {
-        Debug.Log("Resolve Conflicted Saved Games is failed!");
+    }
+    else {
+        Debug.LogError("Resolve Conflicted Saved Games is failed!");
     }
 });
 ```
@@ -103,7 +107,8 @@ ISN_GKLocalPlayerListener.HasConflictingSavedGames.AddListener(HasConflictingSav
 /// This method is usually called when a game is saved on device other than the device currently in use.
 /// </summary>
 private void DidModifySavedGame(ISN_GKSavedGameSaveResult result) {
-    Debug.Log("DidModifySavedGame! Device name = " + result.SavedGame.DeviceName + " | game name = " + result.SavedGame.Name + " | modification Date = " + result.SavedGame.ModificationDate.ToString());
+    Debug.Log($"DidModifySavedGame! Device name = {result.SavedGame.DeviceName} " +
+        $"| game name = {result.SavedGame.Name} | modification Date = {result.SavedGame.ModificationDate.ToString()}");
 }
 
 /// <summary>
@@ -112,15 +117,12 @@ private void DidModifySavedGame(ISN_GKSavedGameSaveResult result) {
 /// The app must determine which saved game data is the correct data to use and then call the ResolveConflicts <see cref="ISN_GKLocalPlayer"/>
 /// </summary>
 private void HasConflictingSavedGames(ISN_GKSavedGameFetchResult result) {
-    foreach(ISN_GKSavedGame game in result.SavedGames) {
+    foreach(var game in result.SavedGames) {
         m_conflictedSavedGames.Add(game.Id);
     }
-
-    foreach (ISN_GKSavedGame game in result.SavedGames) {
-        Debug.Log("HasConflictingSavedGames! Device name = " 
-                  + game.DeviceName + " | game name = " 
-                  + game.Name + " | modification Date = " 
-                  + game.ModificationDate.ToString());
+    foreach (var game in result.SavedGames) {
+        Debug.Log($"HasConflictingSavedGames! Device name = {game.DeviceName} " +
+             $"| game name = {game.Name} | modification Date = {game.ModificationDate.ToString()}");
     }
 }
 ```
@@ -131,12 +133,12 @@ When you need to delete a saved game, simply call the DeleteSavedGame method as 
 using SA.IOSNative.GameKit;
 ...
 var game = GetGameSaveToDelete();
-ISN_GKLocalPlayer.DeleteSavedGame(game, (SA_Result result) => {
+ISN_GKLocalPlayer.DeleteSavedGame(game, result => {
     if (result.IsSucceeded) {
         Debug.Log("DeleteSavedGame is succeeded!");
     }
     else {
-        Debug.Log("DeleteSavedGame is failed! Error with code: " + result.Error.Code + " and description: " + result.Error.Message);
+        Debug.LogError($"DeleteSavedGame is failed! Error with code: {result.Error.Code} and description: {result.Error.Message}");
     }
 });
 ```
