@@ -29,3 +29,16 @@ using SA.iOS.UIKit;
 ...
 Debug.Log("IdentifierForVendor:" + ISN_UIDevice.CurrentDevice.IdentifierForVendor);
 ```
+
+## Check iOS Version
+The [ISN_UIDevice](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDevice.html) object also contains current [SystemVersion](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDevice.html#SA_iOS_UIKit_ISN_UIDevice_SystemVersion) and [MajorIOSVersion](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIDevice.html#SA_iOS_UIKit_ISN_UIDevice_MajorIOSVersion)
+
+For example if you would like to check if current iOS version is less than `13` here is the code sample how you can do that:
+
+```csharp
+var majorOSVersion = ISN_UIDevice.CurrentDevice.MajorIOSVersion;
+if (majorOSVersion < 13)
+{
+    // Do Something.
+}
+```
