@@ -39,6 +39,7 @@
 * [App Badges Number](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ApplicationIcon-Badge-Number)
 * [Popups & Preloaders](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Popups-&-Preloaders)
 * [Device Info](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Device-Info)
+* [UIView Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIViewController)
 * [UIImage Picker](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIImage-Picker-Controller)
 * [Save to Camera Roll](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Save-to-Camera-Roll)
 * [Pick or Capture an Image](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Pick-or-Capture-an-Image)
