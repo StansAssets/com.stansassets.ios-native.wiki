@@ -23,9 +23,15 @@ This isn't required, but could a very good practice to do it, before proceeding 
 
 ## Access Authorizations
 
-Before you start working with user photo library or camera, make sure user authorized your application access.
+Before you start working with the user photo library or camera, make sure the user authorized your application access.
 
 Based on the source you use, you may want to check for [Camera](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission) or [Photos](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Photos-Permissions) Permissions.
+
+## ModalPresentationStyle
+Modal presentation styles available when presenting view controllers. All available options are listed in the 
+[ISN_UIModalPresentationStyle](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIModalPresentationStyle.html) You can assign the view controller presentation style using the [ISN_UIImagePickerController.ModalPresentationStyle](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html#SA_iOS_UIKit_ISN_UIImagePickerController_ModalPresentationStyle) property.
+
+Please note that `Automatic` option is only available for iOS version 13 or higher. So you might want to check [MajorOSVersion](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Device-Info#check-ios-version) before presenting the view controller.
 
 ## Use Samples
 
