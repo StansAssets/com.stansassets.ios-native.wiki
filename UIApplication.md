@@ -73,5 +73,5 @@ The number currently set as the badge of the app icon in Springboard. Set to 0 (
 using SA.iOS.UIKit;
 ...
 
-ISN_UIApplication.ApplicationBagesNumber = 0;
+ISN_UIApplication.ApplicationIconBadgeNumber = 0;
 ```
