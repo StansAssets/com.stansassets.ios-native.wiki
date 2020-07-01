@@ -1,0 +1,27 @@
+The native iOS menu interface for the Cut, Copy, Paste, Select, Select All, and Delete commands.
+
+We have `ISN_UIMenuController` in `UIKit` for accessing this functionality. For using it have `SharedMenuController` instance.
+```csharp
+using SA.iOS.UIKit;
+```
+This shared instance gives access to the native `UIMenuController` shared controller that referred to as the editing menu. You can provide your own menu items via the `MenuItems` property of `ISN_UIMenuController`.
+```csharp
+var menuItems = new List<string> { "Button 1", "Button 2", "Button 3" };
+ISN_UIMenuController.SharedMenuController.MenuItems = menuItems;
+```
+Then you need to make this menu visible, by calling `ShowMenuFromPosition` method. UIMenuController positions it relative to a target position that you set in this method by setting `float xPos` and `float yPos`.
+```csharp
+var xPos = target.x;
+var yPos = target.y;
+
+ISN_UIMenuController.SharedMenuController.ShowMenuFromPosition(xPos, yPos, result => 
+{
+    if (menuItems.Count > result.ChosenIndex) 
+    {
+        var chosenItem = menuItems[result.ChosenIndex];
+        Debug.Log("User picked item " + chosenItem + " at position " + result.ChosenIndex);
+    }
+});
+```
+When user will pick some `menuItem` it return `ChosenIndex` of this item.
+The menu appears above the target position rectangle or if there is not enough space for it, below it. The menu’s pointer is placed at the center of the top or bottom of the target position, as appropriate.
