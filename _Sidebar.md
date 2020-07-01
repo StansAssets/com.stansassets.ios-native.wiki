@@ -48,6 +48,7 @@
 * [Wheel Picker Dialog](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Wheel-Picker-Dialog)
 * [Guided Access](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Guided-Access)
 * [Dark Mode](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Dark-Mode)
+* [UIMenu Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIMenu-Controller)
 
 #### Social
 * [Facebook](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Facebook)
