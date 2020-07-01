@@ -1,6 +1,6 @@
 The native iOS menu interface for the Cut, Copy, Paste, Select, Select All, and Delete commands.
 
-We have `ISN_UIMenuController` in `UIKit` for accessing this functionality. For using it have `SharedMenuController` instance.
+We have `ISN_UIMenuController` in `UIKit` for accessing this functionality. You can access it through `SharedMenuController` instance.
 ```csharp
 using SA.iOS.UIKit;
 ```
