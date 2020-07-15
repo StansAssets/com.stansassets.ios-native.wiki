@@ -45,4 +45,6 @@ ISN_CLLocationManager.RequestAlwaysAuthorization();
 ```
 Starting from iOS 10 you also need to provide a reason for the user why your application want's to use the location services. You can fill it inside the Core Location settings section:
 
+Use the [SetDelegate](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_CLLocationManager.html#SA_iOS_CoreLocation_ISN_CLLocationManager_SetDelegate_SA_iOS_CoreLocation_ISN_ICLLocationManagerDelegate_) method to assign an instance of [ISN_ICLLocationManagerDelegate](https://api.stansassets.com/ios-native/SA.iOS.CoreLocation.ISN_ICLLocationManagerDelegate.html) if you need to track authorization change status.
+
 ![CoreLocation2](https://user-images.githubusercontent.com/63166821/78680725-86f86300-78f4-11ea-89bb-df5ede4b65fb.jpg)
