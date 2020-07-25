@@ -32,6 +32,45 @@ ISN_NSUbiquitousKeyValueStore.Synchronize();
 
 In your handler method for the [ISN_NSStoreDidChangeExternallyNotification](https://api.stansassets.com/ios-native/SA.iOS.Foundation.ISN_NSStoreDidChangeExternallyNotification.html) notification, examine the user info dictionary and determine if you want to write the changes to your app’s local user defaults database. It’s important to decide deliberately whether or not to change your app’s settings based on iCloud-originated changes, as explained next.
 
+Here is a bit detailed sample. Let's assume we store player current level in the cloud and what to apply to higher-level wins strategy.
+
+```csharp
+ISN_NSUbiquitousKeyValueStore.StoreDidChangeExternallyNotification.AddListener((e) =>
+{
+    // You may defined different strategies for change different reasons
+    Debug.Log($"Reason: {e.Reason}");
+
+    // Let's check which data is changed
+    foreach (var val in e.UpdatedData)
+    {
+        // For example, let' say we store player level using "level" key
+        if (val.Key.Equals("level"))
+        {
+            // our level is represented as an int value:
+            var level = val.IntValue;
+
+            // Now I want to make sure I will take higher level value
+            var currentLevel = GteCurrentPlayerLevel();
+
+            // Nothing to update
+            if(level == currentLevel)
+                continue;
+
+            if (level > currentLevel)
+            {
+                // cloud level is higher. Let's update current player level
+                SetPlayerLevel(level);
+            }
+            else
+            {
+                // Current player has higher level, let's updated cloud value to match.
+                ISN_NSUbiquitousKeyValueStore.SetInt("level", currentLevel);
+            }
+        }
+    }
+});
+```
+
 ## Ubiquity Identity Token
 
 Early in your app launch process check for iCloud availability by getting the value of the UbiquityIdentityToken.
