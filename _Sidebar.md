@@ -113,7 +113,7 @@
 #### CloudKit
 * [CloudKit overview](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CloudKit-overview)
 * [Save, fetch, and delete records.](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CouldKit---save,-fetch-and-delete-records.)
-* [Creating records](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CloudKit-creating-records)
+* [Creating records](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CloudKit-creating-records.)
 
 #### Authentication Services
 * [Sign in with Apple](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Sign-in-with-Apple)
