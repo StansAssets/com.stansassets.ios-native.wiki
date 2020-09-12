@@ -1,4 +1,4 @@
-In order to work with CloudKit, we have `ISN_CKRecord`, this an object that stores data for iCloud, in general, it is a dictionary of key-value pairs that you use to fetch and save your app's data. More about ISN_CKRecord and how you can create and work with them you can find here.
+In order to work with CloudKit, we have `ISN_CKRecord`, this an object that stores data for iCloud, in general, it is a dictionary of key-value pairs that you use to fetch and save your app's data. More about ISN_CKRecord and how you can create and work with them you can find [here](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CloudKit-creating-records.).
 
 Here I'll show you can save, fetch, and delete records. First of all, you need to use the CloudKit API, like this
 ```
@@ -32,7 +32,7 @@ database.SaveRecord(record, callback => {
 as shown above, you save `record` by using `ISN_CKDatabase.SaveRecord(ISN_CKRecord record, Action<ISN_CKResult> callback)` where `record` is a record that you want to save and `callback` is just a callback of time `ISN_CKResult` that you get when an operation will be done. `ISN_CKResult` contains `State`, `Description`, and `Record` properties, where `State` is an enum that can be `Error` or `Success`, if `State` is `Error` then you can get this error description from `Description` property.
 
 ## Fetch records
-You can fetch any record that you want by their recordID, you can find more info about it here.
+You can fetch any record that you want by their recordID, you can find more info about it [here](https://github.com/StansAssets/com.stansassets.ios-native/wiki/CloudKit-creating-records.).
 Here you can see an example of how you can fetch record
 ```
 database.FetchRecordWithID(recordID, callback => {
