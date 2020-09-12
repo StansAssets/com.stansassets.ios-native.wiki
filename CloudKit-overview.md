@@ -10,7 +10,7 @@ Records are at the heart of all data transactions in CloudKit. A record is a dic
 
 ## Turn on CloudKit functionality.
 In order to have access to CloudKit functionality, you need first to turn in on in plugin settings.
-You need to find Stan`s Assets in the menu, then go Stan`s Assets->iOS->Service and in this tab
+You need to find Stan's Assets in the menu, then go Stan's Assets->iOS->Service and in this tab
 
 ![serviceTab](https://lh3.googleusercontent.com/fife/ABSRlIoxpGcBEo1GyTnpUpRuwulg6yMVg8kypWiHPZwJViUkchI5aCHG3f2kTqcusnXdWKW-OKmtz0hpX99aP9vTECWhh4YINopAqZYM6jvdFY_3vDQpdxPt9DmlQQJb6VU_VEmL6TfrWszZuxHKwjHNhpWcRtFlvmgXXFpIf6osyGVIhTk-CTri_8gA-rHeNxcgLt4wZRIiENjfUpMpLcjp3QL0XlljGJUOBxHNJ69qVy33Rmz6YZXIIkJxYHYuHwLUFR_k9XZNivXKSP7uzav0lF0K2I8c0xhP9o3CDCE098emOYIFiypgwJJ63ei0KAdvRhQtI9aC3b-mxaWWRC_ujagl2nQop0YtjiQBioz7BLbeYsEwV4oD32HRF4O9uBGSIChVuxcI9be9UvVrLTw1t-5JeNVZsmo1ei4EXgQst15-Icma2X8JXnV_D3HCUfN3vQfqf0JCZH_VyLQspANZN6A2_20hDo0gzblE0fF_WtR_nzBqzmfiQuwMada599NxRHvEWT89HdD2BTz0m0YUM4q6rxqT5lyK71_ljWN_uLxW-6bRf531AQiI4sHdJUBx06WXXDrmfmdvFKqoUSPaiJiGSmtEiIhcI4YHp0OATmnqZYYGa8QCZ-TB0c8UZ2-MkXePanwLVcQI0vwWn7zbldhMMQRuFqUWcbamZ_KLSeC38ysw6_GZ00ltsge7xRu-RKKVPqXewO1zdXuZJSczR6YuGF8KSoK0GA=w2316-h1724-ft)
 
