@@ -14,6 +14,9 @@
 * [Camera Permission](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Camera-Permission)
 * [Audio Session](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Audio-Session)
 
+#### App Tracking Transparency
+* [ATTrackingManager](https://github.com/StansAssets/com.stansassets.ios-native/wiki/ATTrackingManager)
+
 #### Game Kit
 * [Getting Started](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Getting-Started)
 * [Authentication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Authentication)
