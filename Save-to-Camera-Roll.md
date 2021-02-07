@@ -1,21 +1,21 @@
-Save any texture to camera roll is fairly simple, and can be accomplished with [ISN_UIImagePickerController](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_UIImagePickerController.html) class. The example below adds the specified image to the user’s Camera Roll album. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
+Save any texture to camera roll is fairly simple, and can be accomplished with [ISN_PhotoAlbum](https://api.stansassets.com/ios-native/SA.iOS.UIKit.ISN_PhotoAlbum.html) class. The example below adds the specified image to the user’s Camera Roll album. When used on an iOS device without a camera, this method adds the image to the Saved Photos album rather than to the Camera Roll album.
 ```csharp
 using SA.iOS.UIKit;
 ...
 Texture2D myImage = GetImage();
-ISN_UIImagePickerController.SaveTextureToCameraRoll(myImage, (result) => {
-    if(result.IsSucceeded) {
+ISN_PhotoAlbum.UIImageWriteToSavedPhotosAlbum(image, (result) =>
+{
+    if (result.IsSucceeded)
         Debug.Log("Image saved");
-    } else {
+    else
         Debug.Log("Error: " + result.Error.Message);
-    }
 });
 ```
 There is also an ability to save a screenshot out of the box
 ```csharp
 using SA.iOS.UIKit;
 ...
-ISN_UIImagePickerController.SaveScreenshotToCameraRoll((result) => {
+ISN_PhotoAlbum.SaveScreenshotToCameraRoll((result) => {
     if (result.IsSucceeded) {
         Debug.Log("screenshot saved saved");
     } else {
