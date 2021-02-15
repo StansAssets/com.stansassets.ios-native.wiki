@@ -25,6 +25,7 @@
 * [Default Leaderboard](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Default-Leaderboard)
 * [Achievements](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Achievements)
 * [Saving A Game](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Saving-A-Game)
+* [Access Point](https://github.com/StansAssets/com.stansassets.ios-native/wiki/GK-Access-Point)
 
 #### Store Kit
 * [iTunes Connect Setup](https://github.com/StansAssets/com.stansassets.ios-native/wiki/iTunes-Connect-Setup)
