@@ -34,6 +34,8 @@
 * [Receipt Validation](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Receipt-Validation)
 * [Store Review Controller](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Store-Review-Controller)
 * [Storefront API](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Storefront-API)
+* [Subscription Offers
+](https://github.com/StansAssets/com.stansassets.ios-native/wiki/Subscription-Offers)
 
 #### UI Kit
 * [UIApplication](https://github.com/StansAssets/com.stansassets.ios-native/wiki/UIApplication)
