@@ -26,7 +26,7 @@ Make sure that AuthenticationServices is enabled in the plugin settings before y
 
 <img width="634" alt="SigninwithApple" src="https://user-images.githubusercontent.com/63166821/78688111-93cd8480-78fd-11ea-9442-0aeeb39ad278.png">
 
-## Implement Sing in Flow
+## Request Authorization with Apple ID
 
 Code snippet how to start sign-in flow below. You can begin sing-in as soon as the user clicks on the sing in button in your app.
 ```csharp
@@ -75,4 +75,53 @@ public class AuthorizationDelegateExample : ISN_IASAuthorizationControllerDelega
         Debug.LogError("Apple Sing In Failed: " + error.FullMessage);
     }
 }
+```
+
+## Request Existing Credentials
+
+The code snippet below checks if the user has an existing account by requesting both an Apple ID and an iCloud keychain password. 
+
+```csharp
+var requests = new ISN_ASAuthorizationRequest[]
+{
+    new ISN_ASAuthorizationAppleIDProvider().CreateRequest(),
+    new ISN_ASAuthorizationPasswordProvider().CreateRequest()
+};
+
+var authorizationController = new ISN_ASAuthorizationController(requests);
+var @delegate = new AuthorizationDelegateExample();
+authorizationController.SetDelegate(@delegate);
+authorizationController.PerformRequests();
+```
+
+## Check User Credentials at Launch
+Only show the Sign in with the Apple user interface when necessary. Checks the status of the saved user credentials immediately after launch.
+
+The `GetCredentialStateForUserID` function retrieves the state of the user identifier saved in the keychain. If the user granted authorization for the app (for example, the user is signed into the app with their Apple ID on the device). 
+
+```csharp
+var appleIDProvider = new ISN_ASAuthorizationAppleIDProvider();
+appleIDProvider.GetCredentialStateForUserID(currentUserIdentifier,
+    (credentialState, error) =>
+    {
+        if (error != null)
+        {
+            Debug.LogError(error.FullMessage);
+            return;
+        }
+
+        switch (credentialState)
+        {
+            case ISN_ASAuthorizationAppleIDProviderCredentialState.Authorized:
+                // The Apple ID credential is valid.
+                break;
+            
+            case ISN_ASAuthorizationAppleIDProviderCredentialState.Revoked:
+            case ISN_ASAuthorizationAppleIDProviderCredentialState.NotFound:
+                // The Apple ID credential is either revoked or was not found,
+                // so show the sign-in UI.
+                break;
+        }
+        
+    });
 ```
