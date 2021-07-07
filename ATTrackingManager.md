@@ -12,6 +12,7 @@ Use the **AppTrackingTransparency** framework if your app collects data about en
 3. Call `RequestTrackingAuthorization` to present the app-tracking authorization request to the end-user.
 
 ```csharp
+using SA.CrossPlatform.UI;
 using SA.iOS.AppTrackingTransparency;
 ...
 
